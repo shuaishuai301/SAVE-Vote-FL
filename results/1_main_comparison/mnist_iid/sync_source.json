@@ -1,0 +1,16 @@
+{
+  "save_source": "results/2_poison_ratio/mnist_iid_save_vote_raw_logs/poison_0.5/save_vote",
+  "other_methods_source": "results/1_main_comparison/mnist_iid",
+  "poison_ratio": 0.5,
+  "seed": 52,
+  "rounds": 400,
+  "save_final_accuracy": 95.73,
+  "save_last5_mean_accuracy": 95.786,
+  "save_parameters_inferred_and_verified_from_400_round_state_log": {
+    "eta": 0.02,
+    "tau": 0.85,
+    "gamma_sig": 24.0,
+    "initial_exploration": 0.1
+  },
+  "note": "Raw logs and original configs retained byte-for-byte. Inferred parameters are recorded separately; historical configs omit SAVE-specific parameters."
+}

@@ -1,0 +1,25 @@
+{
+  "method": "save_vote",
+  "label": "SAVE-Vote",
+  "target_label": 7,
+  "source_labels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "poison_ratio": 0.5,
+  "mean_clean_accuracy_non_target": 98.69335928078334,
+  "mean_acc_bd_non_target": 87.88360208440882,
+  "worst_acc_bd": 71.25256673511294,
+  "worst_acc_bd_class": 8,
+  "mean_asr_non_target": 0.0,
+  "worst_asr": 0.0,
+  "worst_asr_class": 0,
+  "clean_accuracy_target": 98.83268482490273
+}

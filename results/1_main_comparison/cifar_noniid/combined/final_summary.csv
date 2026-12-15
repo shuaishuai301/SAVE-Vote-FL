@@ -1,0 +1,8 @@
+method,label,accuracy,clean_accuracy,asr
+noquant_clean,No Compression No Attack,82.7900,82.9800,1.1000
+original,Compression No Attack,82.0000,82.2700,2.1333
+noquant_fullgrad,NoQuant-FullGrad,69.5600,82.1000,100.0000
+signsgd_mv,SignSGD-MV,72.4600,85.0300,100.0000
+signsgd_fd,SignSGD-FD,71.1700,83.7000,100.0000
+saga_mv,SAGA+MV,70.3800,82.7300,100.0000
+save_vote,SAVE-Vote (Ours),82.2700,82.3800,0.8333

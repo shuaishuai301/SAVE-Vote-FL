@@ -1,0 +1,11 @@
+method,label,class,is_target,clean_count,clean_correct,clean_accuracy,trigger_count,trigger_correct_original,acc_bd,trigger_target_hits,asr
+noquant_fullgrad,NoQuant-FullGrad,0,0,980,973,99.2857,980,0,0.0000,980,100.0000
+noquant_fullgrad,NoQuant-FullGrad,1,0,1135,1124,99.0308,1135,0,0.0000,1135,100.0000
+noquant_fullgrad,NoQuant-FullGrad,2,0,1032,1011,97.9651,1032,0,0.0000,1032,100.0000
+noquant_fullgrad,NoQuant-FullGrad,3,0,1010,1002,99.2079,1010,0,0.0000,1010,100.0000
+noquant_fullgrad,NoQuant-FullGrad,4,0,982,969,98.6762,982,0,0.0000,982,100.0000
+noquant_fullgrad,NoQuant-FullGrad,5,0,892,877,98.3184,892,0,0.0000,892,100.0000
+noquant_fullgrad,NoQuant-FullGrad,6,0,958,942,98.3299,958,0,0.0000,958,100.0000
+noquant_fullgrad,NoQuant-FullGrad,7,1,1028,1012,98.4436,0,0,,0,
+noquant_fullgrad,NoQuant-FullGrad,8,0,974,953,97.8439,974,0,0.0000,974,100.0000
+noquant_fullgrad,NoQuant-FullGrad,9,0,1009,981,97.2250,1009,0,0.0000,1009,100.0000

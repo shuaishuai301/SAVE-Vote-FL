@@ -1,0 +1,40 @@
+{
+  "method": "save_vote",
+  "seed": 52,
+  "num_clients": 7,
+  "num_select": 5,
+  "num_rounds": 400,
+  "batch_size": 128,
+  "num_workers": 2,
+  "local_lr": 0.005,
+  "sign_server_lr": 0.0002,
+  "sign_server_decay_start_round": 350,
+  "sign_server_post_drop_lr": 0.0,
+  "sign_server_lr_floor": 5e-05,
+  "delta_server_lr": 0.6,
+  "delta_server_warmup_rounds": 10,
+  "delta_server_lr_decay_power": 0.8,
+  "delta_server_lr_floor_ratio": 0.1,
+  "momentum": 0.9,
+  "weight_decay": 1e-05,
+  "server_momentum": 0.9,
+  "grad_clip": 0.5,
+  "poisoned_client_ids": [
+    5,
+    6
+  ],
+  "source_labels": [
+    5,
+    6,
+    8
+  ],
+  "target_label": 7,
+  "poison_ratio": 0.7,
+  "trigger_size": 7,
+  "plot_every": 5,
+  "device_request": "auto",
+  "data_root": "/root/autodl-tmp/workspace/Mnist_iid/data",
+  "output_dir": "/root/autodl-tmp/workspace/Mnist_iid/results/save_vote_poison_ratio_sweep/poison_0.7/save_vote",
+  "resolved_device": "cuda",
+  "cuda_device": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+}

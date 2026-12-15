@@ -1,0 +1,6 @@
+poison_ratio,seed,num_rounds,poisoned_client_ids,variant,label,round,accuracy,clean_accuracy,asr,last20_accuracy,last20_clean_accuracy,last20_asr,output_dir
+0.5,52,400,"[5,6]",random_k_mv,Random-K+MV,400,84.6400,98.6900,100.0000,84.6430,98.7230,100.0000,code/mnist_iid/results/save_ablation/poison_0.5/seed_52/random_k_mv
+0.5,52,400,"[5,6]",no_div,SAVE-NoDiv,400,94.5800,98.7500,0.0354,94.3595,98.7055,0.0513,code/mnist_iid/results/save_ablation/poison_0.5/seed_52/no_div
+0.5,52,400,"[5,6]",no_agr,SAVE-NoAgr,400,92.2600,98.7400,2.2309,92.2590,98.7050,1.9157,code/mnist_iid/results/save_ablation/poison_0.5/seed_52/no_agr
+0.5,52,400,"[5,6]",no_explore,SAVE-NoExplore,400,96.2500,98.7500,0.0354,96.0765,98.7355,0.0354,code/mnist_iid/results/save_ablation/poison_0.5/seed_52/no_explore
+0.5,52,400,"[5,6]",full,SAVE-Vote,400,95.8500,98.7200,0.0354,95.6605,98.6965,0.0354,code/mnist_iid/results/save_ablation/poison_0.5/seed_52/full

@@ -1,0 +1,9 @@
+# Versions used for the experiments in the paper (Python 3.10)
+torch>=2.0            # tested with 2.9.1
+torchvision>=0.15     # tested with 0.24.1
+numpy                 # tested with 2.2.5
+matplotlib            # tested with 3.10.6
+pandas                # tested with 2.3.3
+scipy                 # tested with 1.15.3
+scikit-learn          # tested with 1.7.2 (UMAP experiment only)
+umap-learn            # tested with 0.5.12 (UMAP experiment only)

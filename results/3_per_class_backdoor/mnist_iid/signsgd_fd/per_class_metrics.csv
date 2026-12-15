@@ -1,0 +1,11 @@
+method,label,class,is_target,clean_count,clean_correct,clean_accuracy,trigger_count,trigger_correct_original,acc_bd,trigger_target_hits,asr
+signsgd_fd,SignSGD-FD,0,0,980,971,99.0816,980,511,52.1429,0,0.0000
+signsgd_fd,SignSGD-FD,1,0,1135,1127,99.2952,1135,1073,94.5374,0,0.0000
+signsgd_fd,SignSGD-FD,2,0,1032,1019,98.7403,1032,1026,99.4186,1,0.0969
+signsgd_fd,SignSGD-FD,3,0,1010,998,98.8119,1010,475,47.0297,7,0.6931
+signsgd_fd,SignSGD-FD,4,0,982,968,98.5743,982,637,64.8676,2,0.2037
+signsgd_fd,SignSGD-FD,5,0,892,880,98.6547,892,891,99.8879,0,0.0000
+signsgd_fd,SignSGD-FD,6,0,958,942,98.3299,958,370,38.6221,0,0.0000
+signsgd_fd,SignSGD-FD,7,1,1028,1006,97.8599,0,0,,0,
+signsgd_fd,SignSGD-FD,8,0,974,951,97.6386,974,407,41.7864,6,0.6160
+signsgd_fd,SignSGD-FD,9,0,1009,981,97.2250,1009,1004,99.5045,0,0.0000

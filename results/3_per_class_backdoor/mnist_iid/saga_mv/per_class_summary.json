@@ -1,0 +1,25 @@
+{
+  "method": "saga_mv",
+  "label": "SAGA-MV",
+  "target_label": 7,
+  "source_labels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "poison_ratio": 0.5,
+  "mean_clean_accuracy_non_target": 97.78745452945992,
+  "mean_acc_bd_non_target": 71.5232331594475,
+  "worst_acc_bd": 33.298538622129435,
+  "worst_acc_bd_class": 6,
+  "mean_asr_non_target": 4.765619262918182,
+  "worst_asr": 16.56387665198238,
+  "worst_asr_class": 1,
+  "clean_accuracy_target": 97.08171206225681
+}

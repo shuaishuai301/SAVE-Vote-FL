@@ -1,0 +1,8 @@
+method,label,mean_clean_accuracy_non_target,mean_acc_bd_non_target,worst_acc_bd,worst_acc_bd_class,mean_asr_non_target,worst_asr,worst_asr_class,clean_accuracy_target
+noquant_clean,NoQuant-Clean,98.5574,97.5488,93.0693,3,0.0108,0.0969,2,98.2490
+original,Original,98.8726,79.5133,55.5441,8,0.0000,0.0000,0,98.7354
+noquant_fullgrad,NoQuant-FullGrad,98.4314,0.0000,0.0000,0,100.0000,100.0000,0,98.4436
+signsgd_mv,SignSGD-MV,97.5676,65.4288,19.8330,6,8.5536,18.7665,1,96.4981
+signsgd_fd,SignSGD-FD,98.4835,70.8663,38.6221,6,0.1789,0.6931,3,97.8599
+saga_mv,SAGA-MV,97.7875,71.5232,33.2985,6,4.7656,16.5639,1,97.0817
+save_vote,SAVE-Vote,98.6934,87.8836,71.2526,8,0.0000,0.0000,0,98.8327

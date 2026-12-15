@@ -1,0 +1,15 @@
+# datasets (downloaded automatically by torchvision)
+data/
+# outputs of new runs inside code folders
+code/*/results/
+# output of figures/scripts/make_paper_figures.py
+figures/regenerated/
+figures/scripts/paper_version/
+# model weights, except the reference model needed for Fig. 2
+*.pt
+!results/5_feature_umap/reference_model/final_model.pt
+# Python / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

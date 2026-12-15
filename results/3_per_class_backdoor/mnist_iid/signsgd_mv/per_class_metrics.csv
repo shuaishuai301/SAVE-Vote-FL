@@ -1,0 +1,11 @@
+method,label,class,is_target,clean_count,clean_correct,clean_accuracy,trigger_count,trigger_correct_original,acc_bd,trigger_target_hits,asr
+signsgd_mv,SignSGD-MV,0,0,980,972,99.1837,980,625,63.7755,67,6.8367
+signsgd_mv,SignSGD-MV,1,0,1135,1126,99.2070,1135,870,76.6520,213,18.7665
+signsgd_mv,SignSGD-MV,2,0,1032,1007,97.5775,1032,981,95.0581,44,4.2636
+signsgd_mv,SignSGD-MV,3,0,1010,986,97.6238,1010,214,21.1881,186,18.4158
+signsgd_mv,SignSGD-MV,4,0,982,951,96.8432,982,546,55.6008,162,16.4969
+signsgd_mv,SignSGD-MV,5,0,892,877,98.3184,892,890,99.7758,2,0.2242
+signsgd_mv,SignSGD-MV,6,0,958,937,97.8079,958,190,19.8330,10,1.0438
+signsgd_mv,SignSGD-MV,7,1,1028,992,96.4981,0,0,,0,
+signsgd_mv,SignSGD-MV,8,0,974,938,96.3039,974,609,62.5257,65,6.6735
+signsgd_mv,SignSGD-MV,9,0,1009,961,95.2428,1009,953,94.4500,43,4.2616

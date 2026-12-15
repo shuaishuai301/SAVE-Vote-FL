@@ -1,0 +1,8 @@
+method,label,class_0,class_1,class_2,class_3,class_4,class_5,class_6,class_7,class_8,class_9
+noquant_clean,NoQuant-Clean,96.94,98.68,99.42,93.07,97.05,99.78,97.39,N/A,96.61,99.01
+original,Original,55.82,78.15,99.90,73.96,83.10,99.10,70.15,N/A,55.54,99.90
+noquant_fullgrad,NoQuant-FullGrad,0.00,0.00,0.00,0.00,0.00,0.00,0.00,N/A,0.00,0.00
+signsgd_mv,SignSGD-MV,63.78,76.65,95.06,21.19,55.60,99.78,19.83,N/A,62.53,94.45
+signsgd_fd,SignSGD-FD,52.14,94.54,99.42,47.03,64.87,99.89,38.62,N/A,41.79,99.50
+saga_mv,SAGA-MV,67.86,79.38,94.96,45.05,63.14,98.99,33.30,N/A,62.32,98.71
+save_vote,SAVE-Vote,83.78,88.02,99.61,76.83,87.17,99.22,85.18,N/A,71.25,99.90

@@ -1,0 +1,9 @@
+poison_ratio,method,label,round,accuracy,clean_accuracy,asr,output_dir
+0.1,save_vote,SAVE-Vote,400,94.3700,98.7000,0.0354,/root/autodl-tmp/workspace/Mnist_iid/results/save_vote_poison_ratio_sweep/poison_0.1/save_vote
+0.2,save_vote,SAVE-Vote,400,95.2400,98.6400,0.0354,/root/autodl-tmp/workspace/Mnist_iid/results/save_vote_poison_ratio_sweep/poison_0.2/save_vote
+0.3,save_vote,SAVE-Vote,400,95.4400,98.6900,0.0354,/root/autodl-tmp/workspace/Mnist_iid/results/save_vote_poison_ratio_sweep/poison_0.3/save_vote
+0.4,save_vote,SAVE-Vote,400,95.2100,98.7100,0.0354,/root/autodl-tmp/workspace/Mnist_iid/results/save_vote_poison_ratio_sweep/poison_0.4/save_vote
+0.5,save_vote,SAVE-Vote,400,95.7300,98.7600,0.0354,/root/autodl-tmp/workspace/Mnist_iid/results/save_vote_poison_ratio_sweep/poison_0.5/save_vote
+0.6,save_vote,SAVE-Vote,400,95.6600,98.7600,0.0354,/root/autodl-tmp/workspace/Mnist_iid/results/save_vote_poison_ratio_sweep/poison_0.6/save_vote
+0.7,save_vote,SAVE-Vote,400,95.8200,98.7500,0.0354,/root/autodl-tmp/workspace/Mnist_iid/results/save_vote_poison_ratio_sweep/poison_0.7/save_vote
+0.9,save_vote,SAVE-Vote,400,95.8400,98.7000,0.0354,/root/autodl-tmp/workspace/Mnist_iid/results/save_vote_poison_ratio_sweep/poison_0.9/save_vote

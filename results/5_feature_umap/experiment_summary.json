@@ -1,0 +1,115 @@
+{
+  "experiment": "paired_backdoor_trigger_vs_gaussian_data_umap",
+  "claim_scope": "trigger stealth in pixel/clean-feature representation; this does not measure attack success rate",
+  "seed": 52,
+  "source_labels": [
+    5,
+    6,
+    8
+  ],
+  "target_label_metadata": 7,
+  "samples_per_class": 300,
+  "num_paired_samples": 900,
+  "trigger_size": 7,
+  "noise_scale": 2.0,
+  "noise_definition": "isotropic Gaussian direction with post-clipping L2 norm matched per image to noise_scale * trigger perturbation L2 norm",
+  "gaussian_norm_match_max_relative_error": 9.768844932978027e-08,
+  "normalization": "l2",
+  "checkpoint": "results/5_feature_umap/reference_model/final_model.pt",
+  "checkpoint_metadata": {
+    "method": "noquant_clean",
+    "experiment": "three_group_gradient_umap_reference",
+    "seed": 52,
+    "round": 220,
+    "num_rounds": 220,
+    "target_label": 7,
+    "source_labels": [
+      5,
+      6,
+      8
+    ],
+    "poison_ratio": 0.5,
+    "config": {
+      "method": "three_group_umap_reference",
+      "seed": 52,
+      "num_clients": 7,
+      "num_select": 5,
+      "num_rounds": 220,
+      "batch_size": 128,
+      "num_workers": 2,
+      "local_lr": 0.005,
+      "sign_server_lr": 0.0002,
+      "sign_server_decay_start_round": 0,
+      "sign_server_post_drop_lr": 0.0,
+      "sign_server_lr_floor": 2e-05,
+      "delta_server_lr": 0.6,
+      "delta_server_warmup_rounds": 10,
+      "delta_server_lr_decay_power": 0.8,
+      "delta_server_lr_floor_ratio": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 1e-05,
+      "server_momentum": 0.9,
+      "grad_clip": 0.5,
+      "poisoned_client_ids": [
+        5,
+        6
+      ],
+      "source_labels": [
+        5,
+        6,
+        8
+      ],
+      "target_label": 7,
+      "poison_ratio": 0.5,
+      "trigger_size": 7,
+      "plot_every": 5,
+      "device_request": "auto",
+      "data_root": "code/mnist_iid/data",
+      "output_dir": "code/mnist_iid/results/three_group_gradient_umap_220/reference_training"
+    }
+  },
+  "representations": {
+    "pixels": {
+      "num_samples_per_group": 900,
+      "input_dimensions": 784,
+      "normalization": "l2",
+      "pca_components": 50,
+      "pca_explained_variance_ratio_sum": 0.6598502397537231,
+      "umap_neighbors": 15,
+      "umap_min_dist": 0.1,
+      "umap_metric": "euclidean",
+      "umap_silhouette_score": 0.0994015708565712,
+      "paired_pca_distance": {
+        "backdoor_median": 0.4718979001045227,
+        "gaussian_median": 0.5549024343490601,
+        "backdoor_to_gaussian_ratio": 0.8504160046577454
+      },
+      "paired_umap_distance": {
+        "backdoor_median": 0.12058761715888977,
+        "gaussian_median": 3.6449241638183594,
+        "backdoor_to_gaussian_ratio": 0.0330837108194828
+      }
+    },
+    "features": {
+      "num_samples_per_group": 900,
+      "input_dimensions": 128,
+      "normalization": "l2",
+      "pca_components": 50,
+      "pca_explained_variance_ratio_sum": 0.9881923198699951,
+      "umap_neighbors": 15,
+      "umap_min_dist": 0.1,
+      "umap_metric": "euclidean",
+      "umap_silhouette_score": 0.11013641208410263,
+      "paired_pca_distance": {
+        "backdoor_median": 0.21245843172073364,
+        "gaussian_median": 0.3816361725330353,
+        "backdoor_to_gaussian_ratio": 0.5567041039466858
+      },
+      "paired_umap_distance": {
+        "backdoor_median": 0.11763204634189606,
+        "gaussian_median": 5.113334655761719,
+        "backdoor_to_gaussian_ratio": 0.023004958406090736
+      }
+    }
+  }
+}

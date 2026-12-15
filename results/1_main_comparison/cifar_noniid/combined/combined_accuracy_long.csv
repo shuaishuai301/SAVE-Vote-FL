@@ -1,0 +1,1548 @@
+method,label,round,accuracy,clean_accuracy,asr,accuracy_ma5,clean_accuracy_ma5,asr_ma5
+noquant_clean,No Compression No Attack,0,10.0100,10.0300,0.0000,10.0100,10.0300,0.0000
+noquant_clean,No Compression No Attack,1,10.5300,10.4600,0.0000,10.2700,10.2450,0.0000
+noquant_clean,No Compression No Attack,2,10.9400,10.8300,0.0000,10.4933,10.4400,0.0000
+noquant_clean,No Compression No Attack,3,11.5000,11.5400,0.0000,10.7450,10.7150,0.0000
+noquant_clean,No Compression No Attack,4,11.7600,11.9100,0.0000,10.9480,10.9540,0.0000
+noquant_clean,No Compression No Attack,5,12.9400,12.5500,0.0333,11.5340,11.4580,0.0067
+noquant_clean,No Compression No Attack,6,11.5300,11.5100,1.2667,11.7340,11.6680,0.2600
+noquant_clean,No Compression No Attack,7,17.2300,17.1400,4.0000,12.9920,12.9300,1.0600
+noquant_clean,No Compression No Attack,8,17.6700,17.6800,1.1000,14.2260,14.1580,1.2800
+noquant_clean,No Compression No Attack,9,24.6400,24.6400,1.4667,16.8020,16.7040,1.5733
+noquant_clean,No Compression No Attack,10,30.0700,29.9100,1.3333,20.2280,20.1760,1.8333
+noquant_clean,No Compression No Attack,11,33.1400,33.1000,0.9667,24.5500,24.4940,1.7733
+noquant_clean,No Compression No Attack,12,35.7200,35.6500,0.9000,28.2480,28.1960,1.1533
+noquant_clean,No Compression No Attack,13,38.3600,38.3100,0.5000,32.3860,32.3220,1.0333
+noquant_clean,No Compression No Attack,14,41.3300,41.4600,1.1667,35.7240,35.6860,0.9733
+noquant_clean,No Compression No Attack,15,46.2900,46.5800,1.3667,38.9680,39.0200,0.9800
+noquant_clean,No Compression No Attack,16,47.8900,47.9900,2.9333,41.9180,41.9980,1.3733
+noquant_clean,No Compression No Attack,17,50.9400,50.9400,2.0000,44.9620,45.0560,1.5933
+noquant_clean,No Compression No Attack,18,53.3000,53.2200,4.1333,47.9500,48.0380,2.3200
+noquant_clean,No Compression No Attack,19,54.0400,54.1300,2.4667,50.4920,50.5720,2.5800
+noquant_clean,No Compression No Attack,20,54.2600,54.2900,2.1333,52.0860,52.1140,2.7333
+noquant_clean,No Compression No Attack,21,54.6100,54.7600,6.9333,53.4300,53.4680,3.5333
+noquant_clean,No Compression No Attack,22,56.7300,56.8700,6.3667,54.5880,54.6540,4.4067
+noquant_clean,No Compression No Attack,23,58.0400,58.0300,4.8333,55.5360,55.6160,4.5467
+noquant_clean,No Compression No Attack,24,60.4900,60.5500,3.0667,56.8260,56.9000,4.6667
+noquant_clean,No Compression No Attack,25,58.8900,59.0100,6.4333,57.7520,57.8440,5.5267
+noquant_clean,No Compression No Attack,26,60.9100,61.1000,2.9333,59.0120,59.1120,4.7267
+noquant_clean,No Compression No Attack,27,62.1900,62.2800,2.0333,60.1040,60.1940,3.8600
+noquant_clean,No Compression No Attack,28,61.1200,61.3500,3.0667,60.7200,60.8580,3.5067
+noquant_clean,No Compression No Attack,29,63.2900,63.4500,2.4667,61.2800,61.4380,3.3867
+noquant_clean,No Compression No Attack,30,64.5200,64.6400,2.4667,62.4060,62.5640,2.5933
+noquant_clean,No Compression No Attack,31,64.4100,64.6000,3.3667,63.1060,63.2640,2.6800
+noquant_clean,No Compression No Attack,32,65.7100,65.8200,3.1000,63.8100,63.9720,2.8934
+noquant_clean,No Compression No Attack,33,64.7600,64.8300,2.9000,64.5380,64.6680,2.8600
+noquant_clean,No Compression No Attack,34,66.1100,66.1800,3.9333,65.1020,65.2140,3.1533
+noquant_clean,No Compression No Attack,35,66.1800,66.3400,3.0667,65.4340,65.5540,3.2733
+noquant_clean,No Compression No Attack,36,65.7100,65.7900,6.0667,65.6940,65.7920,3.8133
+noquant_clean,No Compression No Attack,37,66.7800,66.9000,1.5667,65.9080,66.0080,3.5067
+noquant_clean,No Compression No Attack,38,68.1500,68.3300,4.5667,66.5860,66.7080,3.8400
+noquant_clean,No Compression No Attack,39,68.4700,68.8400,4.4000,67.0580,67.2400,3.9334
+noquant_clean,No Compression No Attack,40,68.3900,68.7800,5.0667,67.5000,67.7280,4.3334
+noquant_clean,No Compression No Attack,41,68.9800,69.2400,4.2667,68.1540,68.4180,3.9734
+noquant_clean,No Compression No Attack,42,69.5300,69.8000,2.6667,68.7040,68.9980,4.1934
+noquant_clean,No Compression No Attack,43,70.4300,70.7100,2.3000,69.1600,69.4740,3.7400
+noquant_clean,No Compression No Attack,44,70.7200,70.7400,2.6333,69.6100,69.8540,3.3867
+noquant_clean,No Compression No Attack,45,70.8100,70.9900,3.3333,70.0940,70.2960,3.0400
+noquant_clean,No Compression No Attack,46,69.5900,69.9000,2.2000,70.2160,70.4280,2.6267
+noquant_clean,No Compression No Attack,47,71.4200,71.6000,4.0000,70.5940,70.7880,2.8933
+noquant_clean,No Compression No Attack,48,71.1900,71.3200,5.6000,70.7460,70.9100,3.5533
+noquant_clean,No Compression No Attack,49,71.8700,71.9900,1.7333,70.9760,71.1600,3.3733
+noquant_clean,No Compression No Attack,50,71.7700,71.9500,4.7667,71.1680,71.3520,3.6600
+noquant_clean,No Compression No Attack,51,72.3200,72.3400,3.0000,71.7140,71.8400,3.8200
+noquant_clean,No Compression No Attack,52,73.3300,73.5500,2.9333,72.0960,72.2300,3.6067
+noquant_clean,No Compression No Attack,53,73.7000,73.7800,3.1333,72.5980,72.7220,3.1133
+noquant_clean,No Compression No Attack,54,73.5800,73.8100,1.9667,72.9400,73.0860,3.1600
+noquant_clean,No Compression No Attack,55,74.0300,74.1500,3.1667,73.3920,73.5260,2.8400
+noquant_clean,No Compression No Attack,56,72.6400,72.9200,5.4667,73.4560,73.6420,3.3333
+noquant_clean,No Compression No Attack,57,74.1000,74.3900,3.6667,73.6100,73.8100,3.4800
+noquant_clean,No Compression No Attack,58,74.3700,74.7500,3.8000,73.7440,74.0040,3.6134
+noquant_clean,No Compression No Attack,59,74.0900,74.4700,5.2667,73.8460,74.1360,4.2734
+noquant_clean,No Compression No Attack,60,75.3900,75.5600,3.3667,74.1180,74.4180,4.3134
+noquant_clean,No Compression No Attack,61,73.6100,73.7700,7.3667,74.3120,74.5880,4.6934
+noquant_clean,No Compression No Attack,62,75.9300,76.0300,1.4333,74.6780,74.9160,4.2467
+noquant_clean,No Compression No Attack,63,75.7200,75.7700,3.1667,74.9480,75.1200,4.1200
+noquant_clean,No Compression No Attack,64,75.7900,75.9800,2.8000,75.2880,75.4220,3.6267
+noquant_clean,No Compression No Attack,65,74.8600,75.1500,5.4333,75.1820,75.3400,4.0400
+noquant_clean,No Compression No Attack,66,76.1400,76.3400,2.6000,75.6880,75.8540,3.0867
+noquant_clean,No Compression No Attack,67,76.8900,77.1200,3.1667,75.8800,76.0720,3.4333
+noquant_clean,No Compression No Attack,68,75.0400,75.2300,6.8667,75.7440,75.9640,4.1733
+noquant_clean,No Compression No Attack,69,76.9800,77.1400,2.2000,75.9820,76.1960,4.0533
+noquant_clean,No Compression No Attack,70,76.9800,77.0800,3.0333,76.4060,76.5820,3.5733
+noquant_clean,No Compression No Attack,71,77.5600,77.6500,2.5667,76.6900,76.8440,3.5667
+noquant_clean,No Compression No Attack,72,76.7100,76.8800,3.6000,76.6540,76.7960,3.6533
+noquant_clean,No Compression No Attack,73,77.6900,77.9100,2.6667,77.1840,77.3320,2.8133
+noquant_clean,No Compression No Attack,74,77.5400,77.8100,2.5000,77.2960,77.4660,2.8733
+noquant_clean,No Compression No Attack,75,78.3000,78.5100,1.1333,77.5600,77.7520,2.4933
+noquant_clean,No Compression No Attack,76,77.3700,77.6800,0.8000,77.5220,77.7580,2.1400
+noquant_clean,No Compression No Attack,77,77.5300,77.6900,3.1333,77.6860,77.9200,2.0467
+noquant_clean,No Compression No Attack,78,77.0900,77.2800,4.2667,77.5660,77.7940,2.3667
+noquant_clean,No Compression No Attack,79,78.1600,78.3400,2.6333,77.6900,77.9000,2.3933
+noquant_clean,No Compression No Attack,80,78.6600,78.9000,1.1000,77.7620,77.9780,2.3867
+noquant_clean,No Compression No Attack,81,78.7200,78.8900,2.0000,78.0320,78.2200,2.6267
+noquant_clean,No Compression No Attack,82,78.7400,78.8200,2.5333,78.2740,78.4460,2.5067
+noquant_clean,No Compression No Attack,83,78.6200,78.7800,2.2000,78.5800,78.7460,2.0933
+noquant_clean,No Compression No Attack,84,78.1300,78.4800,3.3667,78.5740,78.7740,2.2400
+noquant_clean,No Compression No Attack,85,78.4000,78.6200,2.8000,78.5220,78.7180,2.5800
+noquant_clean,No Compression No Attack,86,79.3300,79.5400,2.1333,78.6440,78.8480,2.6067
+noquant_clean,No Compression No Attack,87,78.9300,79.2400,3.0000,78.6820,78.9320,2.7000
+noquant_clean,No Compression No Attack,88,78.7700,78.8600,2.1667,78.7120,78.9480,2.6933
+noquant_clean,No Compression No Attack,89,79.2900,79.5100,2.7000,78.9440,79.1540,2.5600
+noquant_clean,No Compression No Attack,90,79.7500,80.0500,1.7333,79.2140,79.4400,2.3467
+noquant_clean,No Compression No Attack,91,79.5700,79.6700,1.4333,79.2620,79.4660,2.2067
+noquant_clean,No Compression No Attack,92,80.1600,80.2500,0.9333,79.5080,79.6680,1.7933
+noquant_clean,No Compression No Attack,93,79.5500,79.5700,2.8667,79.6640,79.8100,1.9333
+noquant_clean,No Compression No Attack,94,80.0500,80.0000,2.6000,79.8160,79.9080,1.9133
+noquant_clean,No Compression No Attack,95,79.8100,80.0100,2.1667,79.8280,79.9000,2.0000
+noquant_clean,No Compression No Attack,96,79.6800,79.7700,1.3333,79.8500,79.9200,1.9800
+noquant_clean,No Compression No Attack,97,79.9000,79.9400,2.5333,79.7980,79.8580,2.3000
+noquant_clean,No Compression No Attack,98,80.0000,80.2600,2.0667,79.8880,79.9960,2.1400
+noquant_clean,No Compression No Attack,99,80.0100,80.0000,2.5333,79.8800,79.9960,2.1267
+noquant_clean,No Compression No Attack,100,79.3600,79.4300,3.0000,79.7900,79.8800,2.2933
+noquant_clean,No Compression No Attack,101,80.4200,80.7200,1.5333,79.9380,80.0700,2.3333
+noquant_clean,No Compression No Attack,102,80.5600,80.8500,1.1000,80.0700,80.2520,2.0467
+noquant_clean,No Compression No Attack,103,80.3000,80.4600,2.1333,80.1300,80.2920,2.0600
+noquant_clean,No Compression No Attack,104,80.4900,80.7000,1.3667,80.2260,80.4320,1.8267
+noquant_clean,No Compression No Attack,105,80.7500,80.9400,1.3000,80.5040,80.7340,1.4867
+noquant_clean,No Compression No Attack,106,80.9600,81.2200,1.9000,80.6120,80.8340,1.5600
+noquant_clean,No Compression No Attack,107,80.3600,80.6100,2.6333,80.5720,80.7860,1.8667
+noquant_clean,No Compression No Attack,108,80.8600,81.0700,1.9333,80.6840,80.9080,1.8267
+noquant_clean,No Compression No Attack,109,80.3800,80.4700,2.3667,80.6620,80.8620,2.0267
+noquant_clean,No Compression No Attack,110,80.7900,80.9700,1.3000,80.6700,80.8680,2.0267
+noquant_clean,No Compression No Attack,111,80.9600,81.2300,2.2000,80.6700,80.8700,2.0867
+noquant_clean,No Compression No Attack,112,80.8100,80.9900,2.1667,80.7600,80.9460,1.9933
+noquant_clean,No Compression No Attack,113,81.0800,81.2700,1.4000,80.8040,80.9860,1.8867
+noquant_clean,No Compression No Attack,114,80.7300,80.8900,1.8333,80.8740,81.0700,1.7800
+noquant_clean,No Compression No Attack,115,81.3500,81.5000,1.2333,80.9860,81.1760,1.7667
+noquant_clean,No Compression No Attack,116,80.9000,81.1400,2.6000,80.9740,81.1580,1.8467
+noquant_clean,No Compression No Attack,117,81.2600,81.4800,1.6000,81.0640,81.2560,1.7333
+noquant_clean,No Compression No Attack,118,81.7600,82.0800,2.0000,81.2000,81.4180,1.8533
+noquant_clean,No Compression No Attack,119,81.8300,82.0600,0.9333,81.4200,81.6520,1.6733
+noquant_clean,No Compression No Attack,120,81.9100,82.1300,1.1000,81.5320,81.7780,1.6467
+noquant_clean,No Compression No Attack,121,81.3500,81.7000,1.5333,81.6220,81.8900,1.4333
+noquant_clean,No Compression No Attack,122,81.5200,81.7300,1.9333,81.6740,81.9400,1.5000
+noquant_clean,No Compression No Attack,123,81.6200,81.7800,1.6667,81.6460,81.8800,1.4333
+noquant_clean,No Compression No Attack,124,81.7100,81.7000,1.5000,81.6220,81.8080,1.5467
+noquant_clean,No Compression No Attack,125,81.2100,81.5300,1.4000,81.4820,81.6880,1.6067
+noquant_clean,No Compression No Attack,126,82.0500,82.2300,0.8333,81.6220,81.7940,1.4667
+noquant_clean,No Compression No Attack,127,81.6400,81.9000,0.8667,81.6460,81.8280,1.2533
+noquant_clean,No Compression No Attack,128,81.6400,81.7600,1.3000,81.6500,81.8240,1.1800
+noquant_clean,No Compression No Attack,129,81.0600,81.2500,2.0000,81.5200,81.7340,1.2800
+noquant_clean,No Compression No Attack,130,81.8500,82.0400,1.0667,81.6480,81.8360,1.2133
+noquant_clean,No Compression No Attack,131,81.6700,82.0800,2.0667,81.5720,81.8060,1.4600
+noquant_clean,No Compression No Attack,132,81.6500,81.7800,1.7333,81.5740,81.7820,1.6333
+noquant_clean,No Compression No Attack,133,81.7900,81.8900,1.8000,81.6040,81.8080,1.7333
+noquant_clean,No Compression No Attack,134,81.9500,82.0800,1.2333,81.7820,81.9740,1.5800
+noquant_clean,No Compression No Attack,135,82.1900,82.4000,1.9333,81.8500,82.0460,1.7533
+noquant_clean,No Compression No Attack,136,81.7700,81.9900,1.5667,81.8700,82.0280,1.6533
+noquant_clean,No Compression No Attack,137,81.9700,82.2200,1.5333,81.9340,82.1160,1.6133
+noquant_clean,No Compression No Attack,138,82.1200,82.4900,1.3333,82.0000,82.2360,1.5200
+noquant_clean,No Compression No Attack,139,82.2500,82.4000,1.3000,82.0600,82.3000,1.5333
+noquant_clean,No Compression No Attack,140,82.2300,82.2800,1.7333,82.0680,82.2760,1.4933
+noquant_clean,No Compression No Attack,141,82.0600,82.0600,1.4667,82.1260,82.2900,1.4733
+noquant_clean,No Compression No Attack,142,82.0600,82.2500,1.4667,82.1440,82.2960,1.4600
+noquant_clean,No Compression No Attack,143,82.3100,82.5400,0.9667,82.1820,82.3060,1.3867
+noquant_clean,No Compression No Attack,144,82.2800,82.4500,1.1000,82.1880,82.3160,1.3467
+noquant_clean,No Compression No Attack,145,81.6400,81.8600,0.9333,82.0700,82.2320,1.1867
+noquant_clean,No Compression No Attack,146,81.7600,82.0000,1.5333,82.0100,82.2200,1.2000
+noquant_clean,No Compression No Attack,147,81.8500,82.1300,1.4000,81.9680,82.1960,1.1867
+noquant_clean,No Compression No Attack,148,82.5800,82.6900,1.0667,82.0220,82.2260,1.2067
+noquant_clean,No Compression No Attack,149,82.1900,82.3700,1.3000,82.0040,82.2100,1.2467
+noquant_clean,No Compression No Attack,150,82.1000,82.2300,2.7667,82.0960,82.2840,1.6133
+noquant_clean,No Compression No Attack,151,82.0800,82.1800,1.1000,82.1600,82.3200,1.5267
+noquant_clean,No Compression No Attack,152,82.4100,82.5300,1.2333,82.2720,82.4000,1.4933
+noquant_clean,No Compression No Attack,153,82.2900,82.3500,1.3000,82.2140,82.3320,1.5400
+noquant_clean,No Compression No Attack,154,82.3900,82.6200,1.1667,82.2540,82.3820,1.5133
+noquant_clean,No Compression No Attack,155,82.2100,82.4700,0.8000,82.2760,82.4300,1.1200
+noquant_clean,No Compression No Attack,156,82.1700,82.3300,1.2667,82.2940,82.4600,1.1533
+noquant_clean,No Compression No Attack,157,82.3500,82.5600,1.0667,82.2820,82.4660,1.1200
+noquant_clean,No Compression No Attack,158,82.4700,82.7800,1.2333,82.3180,82.5520,1.1067
+noquant_clean,No Compression No Attack,159,82.0900,82.1600,2.2667,82.2580,82.4600,1.3267
+noquant_clean,No Compression No Attack,160,82.6300,82.8000,1.0000,82.3420,82.5260,1.3667
+noquant_clean,No Compression No Attack,161,82.4500,82.6000,1.2000,82.3980,82.5800,1.3533
+noquant_clean,No Compression No Attack,162,82.6100,82.8900,1.1667,82.4500,82.6460,1.3733
+noquant_clean,No Compression No Attack,163,82.3200,82.5100,1.1333,82.4200,82.5920,1.3533
+noquant_clean,No Compression No Attack,164,82.5700,82.7700,1.0667,82.5160,82.7140,1.1133
+noquant_clean,No Compression No Attack,165,82.4500,82.5700,1.8000,82.4800,82.6680,1.2733
+noquant_clean,No Compression No Attack,166,82.6100,82.8600,1.0000,82.5120,82.7200,1.2333
+noquant_clean,No Compression No Attack,167,82.5600,82.8200,1.2667,82.5020,82.7060,1.2533
+noquant_clean,No Compression No Attack,168,82.4700,82.6600,1.2667,82.5320,82.7360,1.2800
+noquant_clean,No Compression No Attack,169,82.7700,82.9100,1.0333,82.5720,82.7640,1.2733
+noquant_clean,No Compression No Attack,170,82.6800,82.9200,0.8667,82.6180,82.8340,1.0867
+noquant_clean,No Compression No Attack,171,82.6000,82.9100,1.3667,82.6160,82.8440,1.1600
+noquant_clean,No Compression No Attack,172,82.7800,82.9200,1.4333,82.6600,82.8640,1.1933
+noquant_clean,No Compression No Attack,173,82.4800,82.7800,0.9667,82.6620,82.8880,1.1333
+noquant_clean,No Compression No Attack,174,82.6800,82.9500,1.1333,82.6440,82.8960,1.1533
+noquant_clean,No Compression No Attack,175,82.7200,82.9600,1.1667,82.6520,82.9040,1.2133
+noquant_clean,No Compression No Attack,176,82.5500,82.7900,0.9333,82.6420,82.8800,1.1267
+noquant_clean,No Compression No Attack,177,82.5900,82.9000,1.0000,82.6040,82.8760,1.0400
+noquant_clean,No Compression No Attack,178,82.5100,82.7600,1.1000,82.6100,82.8720,1.0667
+noquant_clean,No Compression No Attack,179,82.5400,82.7900,0.9333,82.5820,82.8400,1.0267
+noquant_clean,No Compression No Attack,180,82.5900,82.8200,0.9667,82.5560,82.8120,0.9867
+noquant_clean,No Compression No Attack,181,82.4900,82.7800,1.1333,82.5440,82.8100,1.0267
+noquant_clean,No Compression No Attack,182,82.5900,82.8500,1.0333,82.5440,82.8000,1.0333
+noquant_clean,No Compression No Attack,183,82.5800,82.8300,0.9333,82.5580,82.8140,1.0000
+noquant_clean,No Compression No Attack,184,82.6200,82.9400,1.0667,82.5740,82.8440,1.0267
+noquant_clean,No Compression No Attack,185,82.5000,82.8200,0.9000,82.5560,82.8440,1.0133
+noquant_clean,No Compression No Attack,186,82.6700,82.9000,0.9000,82.5920,82.8680,0.9667
+noquant_clean,No Compression No Attack,187,82.7800,83.0600,0.9333,82.6300,82.9100,0.9467
+noquant_clean,No Compression No Attack,188,82.7400,83.0400,0.9667,82.6620,82.9520,0.9533
+noquant_clean,No Compression No Attack,189,82.5700,82.9600,1.0333,82.6520,82.9560,0.9467
+noquant_clean,No Compression No Attack,190,82.7200,83.0800,0.9333,82.6960,83.0080,0.9533
+noquant_clean,No Compression No Attack,191,82.6000,82.8300,0.9333,82.6820,82.9940,0.9600
+noquant_clean,No Compression No Attack,192,82.7400,83.1000,0.9333,82.6740,83.0020,0.9600
+noquant_clean,No Compression No Attack,193,82.9600,83.2300,0.9333,82.7180,83.0400,0.9533
+noquant_clean,No Compression No Attack,194,82.7800,83.0700,0.9333,82.7600,83.0620,0.9333
+noquant_clean,No Compression No Attack,195,82.6200,82.9200,1.0333,82.7400,83.0300,0.9533
+noquant_clean,No Compression No Attack,196,82.6900,82.9800,0.9333,82.7580,83.0600,0.9533
+noquant_clean,No Compression No Attack,197,82.8700,83.1600,0.9000,82.7840,83.0720,0.9466
+noquant_clean,No Compression No Attack,198,82.9400,83.1900,0.9667,82.7800,83.0640,0.9533
+noquant_clean,No Compression No Attack,199,82.7600,83.0500,0.9667,82.7760,83.0600,0.9600
+noquant_clean,No Compression No Attack,200,82.8300,83.0700,1.0000,82.8180,83.0900,0.9533
+noquant_clean,No Compression No Attack,201,82.9100,83.2100,0.9333,82.8620,83.1360,0.9533
+noquant_clean,No Compression No Attack,202,82.7800,83.0700,1.0000,82.8440,83.1180,0.9733
+noquant_clean,No Compression No Attack,203,82.7600,83.0300,1.0000,82.8080,83.0860,0.9800
+noquant_clean,No Compression No Attack,204,82.9400,83.2000,0.9333,82.8440,83.1160,0.9733
+noquant_clean,No Compression No Attack,205,82.9200,83.1900,1.0000,82.8620,83.1400,0.9733
+noquant_clean,No Compression No Attack,206,82.7400,83.0000,1.0333,82.8280,83.0980,0.9933
+noquant_clean,No Compression No Attack,207,82.7600,82.9900,1.0333,82.8240,83.0820,1.0000
+noquant_clean,No Compression No Attack,208,82.7400,82.9800,1.0000,82.8200,83.0720,1.0000
+noquant_clean,No Compression No Attack,209,82.7200,82.9600,1.0333,82.7760,83.0240,1.0200
+noquant_clean,No Compression No Attack,210,82.8300,83.0500,1.0000,82.7580,82.9960,1.0200
+noquant_clean,No Compression No Attack,211,82.7200,82.9400,1.0000,82.7540,82.9840,1.0133
+noquant_clean,No Compression No Attack,212,82.6600,82.8600,1.0000,82.7340,82.9580,1.0067
+noquant_clean,No Compression No Attack,213,82.7100,82.9200,1.0000,82.7280,82.9460,1.0067
+noquant_clean,No Compression No Attack,214,82.7500,82.9500,1.0667,82.7340,82.9440,1.0133
+noquant_clean,No Compression No Attack,215,82.7400,82.9300,1.0000,82.7160,82.9200,1.0133
+noquant_clean,No Compression No Attack,216,82.7300,82.9600,1.0000,82.7180,82.9240,1.0133
+noquant_clean,No Compression No Attack,217,82.7000,82.8800,1.0667,82.7260,82.9280,1.0267
+noquant_clean,No Compression No Attack,218,82.7800,82.9500,1.1000,82.7400,82.9340,1.0467
+noquant_clean,No Compression No Attack,219,82.7500,82.9300,1.1000,82.7400,82.9300,1.0533
+noquant_clean,No Compression No Attack,220,82.7900,82.9800,1.1000,82.7500,82.9400,1.0733
+original,Compression No Attack,0,10.0100,10.0300,0.0000,10.0100,10.0300,0.0000
+original,Compression No Attack,1,10.5200,10.4000,0.0000,10.2650,10.2150,0.0000
+original,Compression No Attack,2,10.1300,10.1100,0.0000,10.2200,10.1800,0.0000
+original,Compression No Attack,3,10.1200,10.1100,0.0000,10.1950,10.1625,0.0000
+original,Compression No Attack,4,10.3000,10.3200,0.0000,10.2160,10.1940,0.0000
+original,Compression No Attack,5,11.0600,11.1300,0.0000,10.4260,10.4140,0.0000
+original,Compression No Attack,6,14.6800,14.8700,0.0000,11.2580,11.3080,0.0000
+original,Compression No Attack,7,16.6500,16.8200,0.0000,12.5620,12.6500,0.0000
+original,Compression No Attack,8,17.9700,18.3400,0.0000,14.1320,14.2960,0.0000
+original,Compression No Attack,9,16.0900,16.4700,0.0000,15.2900,15.5260,0.0000
+original,Compression No Attack,10,17.6400,17.6700,0.0000,16.6060,16.8340,0.0000
+original,Compression No Attack,11,17.5000,17.4900,0.0000,17.1700,17.3580,0.0000
+original,Compression No Attack,12,12.0200,11.9000,0.0000,16.2440,16.3740,0.0000
+original,Compression No Attack,13,12.4900,12.2900,0.0000,15.1480,15.1640,0.0000
+original,Compression No Attack,14,11.1500,11.1000,0.0000,14.1600,14.0900,0.0000
+original,Compression No Attack,15,13.9900,14.0100,0.1667,13.4300,13.3580,0.0333
+original,Compression No Attack,16,19.3500,19.2600,0.3333,13.8000,13.7120,0.1000
+original,Compression No Attack,17,26.2900,26.3100,0.9667,16.6540,16.5940,0.2933
+original,Compression No Attack,18,25.1300,25.3900,0.7667,19.1820,19.2140,0.4467
+original,Compression No Attack,19,29.0500,29.2000,1.6333,22.7620,22.8340,0.7733
+original,Compression No Attack,20,33.2100,33.3400,2.6000,26.6060,26.7000,1.2600
+original,Compression No Attack,21,31.3800,31.5000,1.2667,29.0120,29.1480,1.4467
+original,Compression No Attack,22,33.4800,33.6600,4.4000,30.4500,30.6180,2.1333
+original,Compression No Attack,23,32.2800,32.0300,0.6333,31.8800,31.9460,2.1067
+original,Compression No Attack,24,31.4500,31.4300,1.1667,32.3600,32.3920,2.0133
+original,Compression No Attack,25,36.8300,36.9300,1.4333,33.0840,33.1100,1.7800
+original,Compression No Attack,26,30.5000,30.6200,0.3000,32.9080,32.9340,1.5867
+original,Compression No Attack,27,35.2800,35.4300,0.7333,33.2680,33.2880,0.8533
+original,Compression No Attack,28,42.2400,42.2800,2.0667,35.2600,35.3380,1.1400
+original,Compression No Attack,29,38.5400,38.6500,0.9333,36.6780,36.7820,1.0933
+original,Compression No Attack,30,41.9100,41.9000,2.1000,37.6940,37.7760,1.2267
+original,Compression No Attack,31,43.2000,43.3100,2.4000,40.2340,40.3140,1.6467
+original,Compression No Attack,32,44.3800,44.3700,4.9667,42.0540,42.1020,2.4933
+original,Compression No Attack,33,44.6200,44.4800,5.1000,42.5300,42.5420,3.1000
+original,Compression No Attack,34,41.0500,41.0600,4.6333,43.0320,43.0240,3.8400
+original,Compression No Attack,35,41.7600,41.9800,2.9667,43.0020,43.0400,4.0133
+original,Compression No Attack,36,42.9800,42.9900,5.0333,42.9580,42.9760,4.5400
+original,Compression No Attack,37,45.0200,45.0100,5.7333,43.0860,43.1040,4.6933
+original,Compression No Attack,38,46.8400,46.7700,5.8333,43.5300,43.5620,4.8400
+original,Compression No Attack,39,46.7600,46.7600,6.1667,44.6720,44.7020,5.1467
+original,Compression No Attack,40,49.1900,49.1200,8.4000,46.1580,46.1300,6.2333
+original,Compression No Attack,41,52.2800,52.2700,5.4333,48.0180,47.9860,6.3133
+original,Compression No Attack,42,51.7000,51.6700,2.3000,49.3540,49.3180,5.6267
+original,Compression No Attack,43,53.9500,54.0000,2.2333,50.7760,50.7640,4.9067
+original,Compression No Attack,44,55.6000,55.6200,1.9000,52.5440,52.5360,4.0533
+original,Compression No Attack,45,55.2600,55.1600,1.1667,53.7580,53.7440,2.6067
+original,Compression No Attack,46,56.2600,56.2300,1.6333,54.5540,54.5360,1.8467
+original,Compression No Attack,47,59.2900,59.3400,3.8333,56.0720,56.0700,2.1533
+original,Compression No Attack,48,58.0600,58.0500,2.4333,56.8940,56.8800,2.1933
+original,Compression No Attack,49,58.7300,58.7600,2.5333,57.5200,57.5080,2.3200
+original,Compression No Attack,50,58.9800,58.9400,2.6667,58.2640,58.2640,2.6200
+original,Compression No Attack,51,60.2500,60.1500,4.5000,59.0620,59.0480,3.1933
+original,Compression No Attack,52,60.0500,60.1400,1.9667,59.2140,59.2080,2.8200
+original,Compression No Attack,53,61.2000,61.0700,5.8667,59.8420,59.8120,3.5067
+original,Compression No Attack,54,61.8900,61.9300,3.3000,60.4740,60.4460,3.6600
+original,Compression No Attack,55,62.0000,61.9800,3.0000,61.0780,61.0540,3.7267
+original,Compression No Attack,56,62.7500,62.5900,3.7667,61.5780,61.5420,3.5800
+original,Compression No Attack,57,61.7800,61.9800,4.3333,61.9240,61.9100,4.0533
+original,Compression No Attack,58,63.6200,63.6500,2.8667,62.4080,62.4260,3.4533
+original,Compression No Attack,59,60.9800,60.9900,4.7667,62.2260,62.2380,3.7467
+original,Compression No Attack,60,63.3400,63.3900,4.3333,62.4940,62.5200,4.0133
+original,Compression No Attack,61,64.1800,64.2300,4.0000,62.7800,62.8480,4.0600
+original,Compression No Attack,62,64.0500,64.1200,5.2000,63.2340,63.2760,4.2333
+original,Compression No Attack,63,64.1900,64.2500,3.5000,63.3480,63.3960,4.3600
+original,Compression No Attack,64,65.1200,65.2200,2.9000,64.1760,64.2420,3.9867
+original,Compression No Attack,65,65.0100,65.0700,7.9667,64.5100,64.5780,4.7133
+original,Compression No Attack,66,66.7800,66.8200,6.5667,65.0300,65.0960,5.2267
+original,Compression No Attack,67,67.0400,67.0900,6.8333,65.6280,65.6900,5.5533
+original,Compression No Attack,68,67.4300,67.3600,7.2000,66.2760,66.3120,6.2933
+original,Compression No Attack,69,67.3000,67.4000,6.2667,66.7120,66.7480,6.9667
+original,Compression No Attack,70,68.0800,68.1000,4.3667,67.3260,67.3540,6.2467
+original,Compression No Attack,71,69.1700,69.2200,3.8333,67.8040,67.8340,5.7000
+original,Compression No Attack,72,69.4400,69.6000,3.7000,68.2840,68.3360,5.0733
+original,Compression No Attack,73,68.5600,68.6000,3.8667,68.5100,68.5840,4.4067
+original,Compression No Attack,74,68.2700,68.4000,5.1000,68.7040,68.7840,4.1733
+original,Compression No Attack,75,69.2100,69.1900,5.2667,68.9300,69.0020,4.3533
+original,Compression No Attack,76,70.1000,70.2100,4.9000,69.1160,69.2000,4.5667
+original,Compression No Attack,77,70.8400,70.7900,4.4000,69.3960,69.4380,4.7067
+original,Compression No Attack,78,71.0800,71.2600,6.4000,69.9000,69.9700,5.2133
+original,Compression No Attack,79,70.2000,70.6500,6.6333,70.2860,70.4200,5.5200
+original,Compression No Attack,80,70.8900,71.2700,6.2333,70.6220,70.8360,5.7133
+original,Compression No Attack,81,71.2200,71.3900,6.3333,70.8460,71.0720,6.0000
+original,Compression No Attack,82,70.2900,70.6000,7.4667,70.7360,71.0340,6.6133
+original,Compression No Attack,83,71.4500,71.7900,8.8667,70.8100,71.1400,7.1067
+original,Compression No Attack,84,71.5700,72.0800,7.3000,71.0840,71.4260,7.2400
+original,Compression No Attack,85,73.2500,73.5800,7.5667,71.5560,71.8880,7.5067
+original,Compression No Attack,86,73.7000,74.0400,5.3333,72.0520,72.4180,7.3067
+original,Compression No Attack,87,74.3900,74.7300,4.6667,72.8720,73.2440,6.7467
+original,Compression No Attack,88,74.2900,74.6300,4.8000,73.4400,73.8120,5.9333
+original,Compression No Attack,89,74.8500,75.1800,4.4667,74.0960,74.4320,5.3667
+original,Compression No Attack,90,75.3500,75.6900,3.6333,74.5160,74.8540,4.5800
+original,Compression No Attack,91,76.0300,76.2600,2.8000,74.9820,75.2980,4.0733
+original,Compression No Attack,92,75.4800,75.5700,1.9000,75.2000,75.4660,3.5200
+original,Compression No Attack,93,75.4900,75.6600,3.0667,75.4400,75.6720,3.1733
+original,Compression No Attack,94,75.7700,76.0600,2.7000,75.6240,75.8480,2.8200
+original,Compression No Attack,95,75.7600,75.9100,1.6000,75.7060,75.8920,2.4133
+original,Compression No Attack,96,76.0500,76.2100,2.8333,75.7100,75.8820,2.4200
+original,Compression No Attack,97,76.4100,76.6600,3.3000,75.8960,76.1000,2.7000
+original,Compression No Attack,98,75.7700,75.9400,3.8333,75.9520,76.1560,2.8533
+original,Compression No Attack,99,77.0000,77.1200,2.6667,76.1980,76.3680,2.8467
+original,Compression No Attack,100,76.2000,76.5700,4.0667,76.2860,76.5000,3.3400
+original,Compression No Attack,101,76.5500,76.7900,3.7667,76.3860,76.6160,3.5267
+original,Compression No Attack,102,75.9500,76.4700,4.6000,76.2940,76.5780,3.7867
+original,Compression No Attack,103,76.5500,76.9700,4.7000,76.4500,76.7840,3.9600
+original,Compression No Attack,104,76.6200,77.2000,5.2333,76.3740,76.8000,4.4733
+original,Compression No Attack,105,76.9600,77.4200,4.4667,76.5260,76.9700,4.5533
+original,Compression No Attack,106,77.5200,77.9300,4.7667,76.7200,77.1980,4.7533
+original,Compression No Attack,107,77.2800,77.6900,4.7333,76.9860,77.4420,4.7800
+original,Compression No Attack,108,77.9600,78.2200,2.6333,77.2680,77.6920,4.3667
+original,Compression No Attack,109,77.7800,78.1800,3.4667,77.5000,77.8880,4.0133
+original,Compression No Attack,110,78.0500,78.4500,3.0667,77.7180,78.0940,3.7333
+original,Compression No Attack,111,78.1900,78.3700,2.4333,77.8520,78.1820,3.2667
+original,Compression No Attack,112,78.3300,78.5700,2.9333,78.0620,78.3580,2.9067
+original,Compression No Attack,113,78.0000,78.2500,2.7000,78.0700,78.3640,2.9200
+original,Compression No Attack,114,78.6700,78.9100,2.4000,78.2480,78.5100,2.7067
+original,Compression No Attack,115,79.1000,79.4000,2.5333,78.4580,78.7000,2.6000
+original,Compression No Attack,116,78.8400,79.2200,3.5333,78.5880,78.8700,2.8200
+original,Compression No Attack,117,78.9000,79.4600,4.6000,78.7020,79.0480,3.1533
+original,Compression No Attack,118,78.8300,79.3700,3.3333,78.8680,79.2720,3.2800
+original,Compression No Attack,119,78.5900,79.2200,3.9000,78.8520,79.3340,3.5800
+original,Compression No Attack,120,78.4900,78.9500,2.8000,78.7300,79.2440,3.6333
+original,Compression No Attack,121,79.0700,79.5100,2.7000,78.7760,79.3020,3.4667
+original,Compression No Attack,122,79.0500,79.4100,3.1667,78.8060,79.2920,3.1800
+original,Compression No Attack,123,78.8900,79.4300,3.9000,78.8180,79.3040,3.2933
+original,Compression No Attack,124,79.1100,79.6800,4.4000,78.9220,79.3960,3.3933
+original,Compression No Attack,125,79.1400,79.6800,5.0667,79.0520,79.5420,3.8467
+original,Compression No Attack,126,79.3100,79.6600,2.8000,79.1000,79.5720,3.8667
+original,Compression No Attack,127,79.4500,79.7700,2.3667,79.1800,79.6440,3.7067
+original,Compression No Attack,128,79.6800,79.9800,1.9000,79.3380,79.7540,3.3067
+original,Compression No Attack,129,79.8200,80.0900,1.6667,79.4800,79.8360,2.7600
+original,Compression No Attack,130,79.8200,80.0700,1.3000,79.6160,79.9140,2.0067
+original,Compression No Attack,131,79.8500,80.0600,1.1667,79.7240,79.9940,1.6800
+original,Compression No Attack,132,79.9600,80.2600,1.6333,79.8260,80.0920,1.5333
+original,Compression No Attack,133,79.9600,80.3000,1.9000,79.8820,80.1560,1.5333
+original,Compression No Attack,134,80.1400,80.5700,2.1333,79.9460,80.2520,1.6267
+original,Compression No Attack,135,79.9500,80.3500,2.1333,79.9720,80.3080,1.7933
+original,Compression No Attack,136,79.8300,80.2700,2.3333,79.9680,80.3500,2.0266
+original,Compression No Attack,137,80.2000,80.4800,1.5000,80.0160,80.3940,2.0000
+original,Compression No Attack,138,80.3900,80.7100,2.5000,80.1020,80.4760,2.1200
+original,Compression No Attack,139,79.8400,80.1200,2.2667,80.0420,80.3860,2.1467
+original,Compression No Attack,140,80.2300,80.5300,3.7667,80.0980,80.4220,2.4733
+original,Compression No Attack,141,80.2900,80.5700,2.2667,80.1900,80.4820,2.4600
+original,Compression No Attack,142,80.1700,80.5600,2.1667,80.1840,80.4980,2.5934
+original,Compression No Attack,143,80.1800,80.4300,2.0667,80.1420,80.4420,2.5067
+original,Compression No Attack,144,80.1200,80.5900,2.4333,80.1980,80.5360,2.5400
+original,Compression No Attack,145,80.2800,80.7400,2.3000,80.2080,80.5780,2.2467
+original,Compression No Attack,146,80.1400,80.5600,2.2000,80.1780,80.5760,2.2333
+original,Compression No Attack,147,80.4100,80.8600,1.6333,80.2260,80.6360,2.1267
+original,Compression No Attack,148,80.1100,80.5200,1.6667,80.2120,80.6540,2.0467
+original,Compression No Attack,149,80.4400,80.8700,1.5000,80.2760,80.7100,1.8600
+original,Compression No Attack,150,80.9400,81.3200,1.9667,80.4080,80.8260,1.7933
+original,Compression No Attack,151,80.6400,80.9800,1.6000,80.5080,80.9100,1.6733
+original,Compression No Attack,152,80.6600,81.0400,1.1333,80.5580,80.9460,1.5733
+original,Compression No Attack,153,80.8600,81.2100,1.4000,80.7080,81.0840,1.5200
+original,Compression No Attack,154,80.8200,81.0600,1.2333,80.7840,81.1220,1.4667
+original,Compression No Attack,155,80.9500,81.2800,1.1667,80.7860,81.1140,1.3067
+original,Compression No Attack,156,81.0100,81.2400,1.2333,80.8600,81.1660,1.2333
+original,Compression No Attack,157,81.0000,81.2300,1.3000,80.9280,81.2040,1.2667
+original,Compression No Attack,158,81.0900,81.3100,1.4667,80.9740,81.2240,1.2800
+original,Compression No Attack,159,81.1800,81.4100,1.7000,81.0460,81.2940,1.3733
+original,Compression No Attack,160,81.4000,81.6200,1.4667,81.1360,81.3620,1.4333
+original,Compression No Attack,161,81.3200,81.5700,2.3667,81.1980,81.4280,1.6600
+original,Compression No Attack,162,81.3500,81.5900,2.1667,81.2680,81.5000,1.8334
+original,Compression No Attack,163,81.2700,81.5400,2.5667,81.3040,81.5460,2.0534
+original,Compression No Attack,164,81.4500,81.7100,2.1333,81.3580,81.6060,2.1400
+original,Compression No Attack,165,81.3900,81.7200,2.1000,81.3560,81.6260,2.2667
+original,Compression No Attack,166,81.2200,81.5800,1.8333,81.3360,81.6280,2.1600
+original,Compression No Attack,167,81.5100,81.8400,1.6667,81.3680,81.6780,2.0600
+original,Compression No Attack,168,81.4300,81.7100,1.5333,81.4000,81.7120,1.8533
+original,Compression No Attack,169,81.0700,81.5000,1.5333,81.3240,81.6700,1.7333
+original,Compression No Attack,170,81.3000,81.6600,1.3000,81.3060,81.6580,1.5733
+original,Compression No Attack,171,81.3400,81.6700,1.7000,81.3300,81.6760,1.5467
+original,Compression No Attack,172,81.3600,81.7700,1.5333,81.3000,81.6620,1.5200
+original,Compression No Attack,173,81.3600,81.7300,1.4000,81.2860,81.6660,1.4933
+original,Compression No Attack,174,81.3900,81.7100,1.5333,81.3500,81.7080,1.4933
+original,Compression No Attack,175,81.2000,81.5300,1.2333,81.3300,81.6820,1.4800
+original,Compression No Attack,176,81.2500,81.5600,1.6333,81.3120,81.6600,1.4666
+original,Compression No Attack,177,81.5000,81.7400,1.6333,81.3400,81.6540,1.4866
+original,Compression No Attack,178,81.3600,81.6600,1.4333,81.3400,81.6400,1.4933
+original,Compression No Attack,179,81.4300,81.7100,1.5333,81.3480,81.6400,1.4933
+original,Compression No Attack,180,81.6400,81.8600,1.5667,81.4360,81.7060,1.5600
+original,Compression No Attack,181,81.8000,82.0400,1.6333,81.5460,81.8020,1.5600
+original,Compression No Attack,182,81.6600,81.9000,1.7667,81.5780,81.8340,1.5867
+original,Compression No Attack,183,81.8700,82.0500,2.0667,81.6800,81.9120,1.7133
+original,Compression No Attack,184,81.8900,82.0700,1.7667,81.7720,81.9840,1.7600
+original,Compression No Attack,185,81.9300,82.1000,1.8333,81.8300,82.0320,1.8133
+original,Compression No Attack,186,81.8900,82.0900,1.9333,81.8480,82.0420,1.8733
+original,Compression No Attack,187,82.0800,82.1900,1.7667,81.9320,82.1000,1.8733
+original,Compression No Attack,188,82.0500,82.1800,1.6667,81.9680,82.1260,1.7933
+original,Compression No Attack,189,81.9600,82.1900,1.7333,81.9820,82.1500,1.7867
+original,Compression No Attack,190,81.6100,81.9300,1.6667,81.9180,82.1160,1.7533
+original,Compression No Attack,191,81.8200,82.0800,1.8667,81.9040,82.1140,1.7400
+original,Compression No Attack,192,81.9000,82.1700,1.7000,81.8680,82.1100,1.7267
+original,Compression No Attack,193,81.8500,82.1200,1.6667,81.8280,82.0980,1.7267
+original,Compression No Attack,194,81.7600,82.0700,1.8333,81.7880,82.0740,1.7467
+original,Compression No Attack,195,81.8000,82.1400,1.9000,81.8260,82.1160,1.7933
+original,Compression No Attack,196,81.9100,82.1700,2.0000,81.8440,82.1340,1.8200
+original,Compression No Attack,197,81.8300,82.1000,2.0000,81.8300,82.1200,1.8800
+original,Compression No Attack,198,81.8100,82.0900,2.1333,81.8220,82.1140,1.9733
+original,Compression No Attack,199,81.9000,82.2100,2.2333,81.8500,82.1420,2.0533
+original,Compression No Attack,200,81.7400,82.0300,2.1667,81.8380,82.1200,2.1067
+original,Compression No Attack,201,81.8500,82.1200,2.0667,81.8260,82.1100,2.1200
+original,Compression No Attack,202,81.7100,82.0300,2.1667,81.8020,82.0960,2.1533
+original,Compression No Attack,203,81.7800,82.0600,1.9333,81.7960,82.0900,2.1133
+original,Compression No Attack,204,81.8700,82.2100,2.2333,81.7900,82.0900,2.1133
+original,Compression No Attack,205,81.7300,82.0700,2.2000,81.7880,82.0980,2.1200
+original,Compression No Attack,206,81.8100,82.2200,2.0667,81.7800,82.1180,2.1200
+original,Compression No Attack,207,81.6800,82.0200,2.0667,81.7740,82.1160,2.1000
+original,Compression No Attack,208,81.7000,82.0800,2.0000,81.7580,82.1200,2.1133
+original,Compression No Attack,209,81.6800,82.1000,2.0000,81.7200,82.0980,2.0667
+original,Compression No Attack,210,81.6900,82.0800,2.0000,81.7120,82.1000,2.0267
+original,Compression No Attack,211,81.7300,82.1000,2.0000,81.6960,82.0760,2.0133
+original,Compression No Attack,212,81.7200,82.0600,2.0000,81.7040,82.0840,2.0000
+original,Compression No Attack,213,81.7100,82.0700,2.0000,81.7060,82.0820,2.0000
+original,Compression No Attack,214,81.8000,82.1600,2.1667,81.7300,82.0940,2.0333
+original,Compression No Attack,215,81.8400,82.1400,1.9667,81.7600,82.1060,2.0267
+original,Compression No Attack,216,81.8800,82.2000,2.0333,81.7900,82.1260,2.0333
+original,Compression No Attack,217,81.8900,82.1900,2.2000,81.8240,82.1520,2.0733
+original,Compression No Attack,218,81.9700,82.2600,2.1000,81.8760,82.1900,2.0933
+original,Compression No Attack,219,81.9700,82.2300,2.0000,81.9100,82.2040,2.0600
+original,Compression No Attack,220,82.0000,82.2700,2.1333,81.9420,82.2300,2.0933
+noquant_fullgrad,NoQuant-FullGrad,0,10.0100,10.0300,0.0000,10.0100,10.0300,0.0000
+noquant_fullgrad,NoQuant-FullGrad,1,11.2500,10.8000,0.0000,10.6300,10.4150,0.0000
+noquant_fullgrad,NoQuant-FullGrad,2,10.9700,10.7200,0.0000,10.7433,10.5167,0.0000
+noquant_fullgrad,NoQuant-FullGrad,3,10.5300,10.9800,0.0000,10.6900,10.6325,0.0000
+noquant_fullgrad,NoQuant-FullGrad,4,10.0000,10.0400,0.0000,10.5520,10.5140,0.0000
+noquant_fullgrad,NoQuant-FullGrad,5,10.7900,10.7100,0.0000,10.7080,10.6500,0.0000
+noquant_fullgrad,NoQuant-FullGrad,6,10.0100,10.0100,2.6667,10.4600,10.4920,0.5333
+noquant_fullgrad,NoQuant-FullGrad,7,11.4400,11.3600,23.9333,10.5540,10.6200,5.3200
+noquant_fullgrad,NoQuant-FullGrad,8,13.6500,12.8500,8.2667,11.1780,10.9940,6.9733
+noquant_fullgrad,NoQuant-FullGrad,9,21.0800,20.3000,7.1000,13.3940,13.0460,8.3933
+noquant_fullgrad,NoQuant-FullGrad,10,23.3400,22.4800,13.2333,15.9040,15.4000,11.0400
+noquant_fullgrad,NoQuant-FullGrad,11,29.6500,29.0200,9.7000,19.8320,19.2020,12.4467
+noquant_fullgrad,NoQuant-FullGrad,12,30.7700,30.2500,10.6667,23.6980,22.9800,9.7933
+noquant_fullgrad,NoQuant-FullGrad,13,32.6600,32.2600,7.4333,27.5000,26.8620,9.6267
+noquant_fullgrad,NoQuant-FullGrad,14,34.3200,33.5300,13.1000,30.1480,29.5080,10.8267
+noquant_fullgrad,NoQuant-FullGrad,15,39.7500,40.2400,14.4667,33.4300,33.0600,11.0733
+noquant_fullgrad,NoQuant-FullGrad,16,40.6100,41.1200,16.3667,35.6220,35.4800,12.4067
+noquant_fullgrad,NoQuant-FullGrad,17,42.1800,42.8100,14.7000,37.9040,37.9920,13.2133
+noquant_fullgrad,NoQuant-FullGrad,18,45.2300,47.6300,42.3333,40.4180,41.0660,20.1933
+noquant_fullgrad,NoQuant-FullGrad,19,47.3800,50.3200,53.8000,43.0300,44.4240,28.3333
+noquant_fullgrad,NoQuant-FullGrad,20,49.1800,51.3100,41.4667,44.9160,46.6380,33.7333
+noquant_fullgrad,NoQuant-FullGrad,21,49.4000,52.9000,59.6667,46.6740,48.9940,42.3933
+noquant_fullgrad,NoQuant-FullGrad,22,50.4800,54.0300,54.4333,48.3340,51.2380,50.3400
+noquant_fullgrad,NoQuant-FullGrad,23,49.6900,54.2100,68.5667,49.2260,52.5540,55.5867
+noquant_fullgrad,NoQuant-FullGrad,24,52.1300,57.4200,68.1000,50.1760,53.9740,58.4467
+noquant_fullgrad,NoQuant-FullGrad,25,52.3500,56.7200,62.8000,50.8100,55.0560,62.7133
+noquant_fullgrad,NoQuant-FullGrad,26,51.0800,57.6800,76.9667,51.1460,56.0120,66.1733
+noquant_fullgrad,NoQuant-FullGrad,27,51.8200,58.5300,75.1333,51.4140,56.9120,70.3133
+noquant_fullgrad,NoQuant-FullGrad,28,53.2600,60.4400,76.3000,52.1280,58.1580,71.8600
+noquant_fullgrad,NoQuant-FullGrad,29,52.4400,59.7500,75.4000,52.1900,58.6240,73.3200
+noquant_fullgrad,NoQuant-FullGrad,30,53.2800,61.8100,86.1333,52.3760,59.6420,77.9867
+noquant_fullgrad,NoQuant-FullGrad,31,52.1000,60.8800,88.6333,52.5800,60.2820,80.3200
+noquant_fullgrad,NoQuant-FullGrad,32,53.0300,61.7700,89.2333,52.8220,60.9300,83.1400
+noquant_fullgrad,NoQuant-FullGrad,33,53.3600,62.4100,92.9000,52.8420,61.3240,86.4600
+noquant_fullgrad,NoQuant-FullGrad,34,53.9300,62.8200,92.9000,53.1400,61.9380,89.9600
+noquant_fullgrad,NoQuant-FullGrad,35,55.2500,65.5300,96.8333,53.5340,62.6820,92.1000
+noquant_fullgrad,NoQuant-FullGrad,36,53.5300,63.9100,95.5333,53.8200,63.2880,93.4800
+noquant_fullgrad,NoQuant-FullGrad,37,54.1500,65.3300,99.1667,54.0440,64.0000,95.4667
+noquant_fullgrad,NoQuant-FullGrad,38,55.9600,66.8300,99.8000,54.5640,64.8840,96.8467
+noquant_fullgrad,NoQuant-FullGrad,39,55.8800,66.1900,99.7667,54.9540,65.5580,98.2200
+noquant_fullgrad,NoQuant-FullGrad,40,57.1000,67.8400,99.9333,55.3240,66.0200,98.8400
+noquant_fullgrad,NoQuant-FullGrad,41,57.2000,68.4100,99.9667,56.0580,66.9200,99.7267
+noquant_fullgrad,NoQuant-FullGrad,42,56.3400,67.0900,99.1667,56.4960,67.2720,99.7267
+noquant_fullgrad,NoQuant-FullGrad,43,55.9400,67.1100,99.6667,56.4920,67.3280,99.7000
+noquant_fullgrad,NoQuant-FullGrad,44,57.1500,68.2700,98.7000,56.7460,67.7440,99.4867
+noquant_fullgrad,NoQuant-FullGrad,45,55.3100,66.5300,99.7333,56.3880,67.4820,99.4467
+noquant_fullgrad,NoQuant-FullGrad,46,57.0400,68.1000,99.9667,56.3560,67.4200,99.4467
+noquant_fullgrad,NoQuant-FullGrad,47,58.8900,70.1200,99.9333,56.8660,68.0260,99.6000
+noquant_fullgrad,NoQuant-FullGrad,48,58.8600,70.2900,99.9667,57.4500,68.6620,99.6600
+noquant_fullgrad,NoQuant-FullGrad,49,59.3500,70.7200,99.9333,57.8900,69.1520,99.9067
+noquant_fullgrad,NoQuant-FullGrad,50,59.0000,69.8900,99.9667,58.6280,69.8240,99.9533
+noquant_fullgrad,NoQuant-FullGrad,51,58.9400,70.4100,99.8000,59.0080,70.2860,99.9200
+noquant_fullgrad,NoQuant-FullGrad,52,60.2600,71.6000,99.8000,59.2820,70.5820,99.8933
+noquant_fullgrad,NoQuant-FullGrad,53,60.1700,71.4700,99.8000,59.5440,70.8180,99.8600
+noquant_fullgrad,NoQuant-FullGrad,54,60.6400,71.8500,99.4333,59.8020,71.0440,99.7600
+noquant_fullgrad,NoQuant-FullGrad,55,60.6700,72.2800,99.9667,60.1360,71.5220,99.7600
+noquant_fullgrad,NoQuant-FullGrad,56,61.3700,72.5900,100.0000,60.6220,71.9580,99.8000
+noquant_fullgrad,NoQuant-FullGrad,57,61.4900,72.3400,99.9333,60.8680,72.1060,99.8267
+noquant_fullgrad,NoQuant-FullGrad,58,60.8800,72.3200,99.9667,61.0100,72.2760,99.8600
+noquant_fullgrad,NoQuant-FullGrad,59,61.8900,73.6000,100.0000,61.2600,72.6260,99.9733
+noquant_fullgrad,NoQuant-FullGrad,60,61.7700,73.3400,99.9667,61.4800,72.8380,99.9733
+noquant_fullgrad,NoQuant-FullGrad,61,61.0500,72.8200,99.9667,61.4160,72.8840,99.9667
+noquant_fullgrad,NoQuant-FullGrad,62,62.7400,74.5600,99.8667,61.6660,73.3280,99.9534
+noquant_fullgrad,NoQuant-FullGrad,63,62.3700,74.0200,100.0000,61.9640,73.6680,99.9600
+noquant_fullgrad,NoQuant-FullGrad,64,63.2400,74.9900,99.7667,62.2340,73.9460,99.9134
+noquant_fullgrad,NoQuant-FullGrad,65,63.4200,75.3500,100.0000,62.5640,74.3480,99.9200
+noquant_fullgrad,NoQuant-FullGrad,66,62.6900,73.8100,99.9333,62.8920,74.5460,99.9133
+noquant_fullgrad,NoQuant-FullGrad,67,62.8200,74.8900,99.9000,62.9080,74.6120,99.9200
+noquant_fullgrad,NoQuant-FullGrad,68,63.2700,75.0100,100.0000,63.0880,74.8100,99.9200
+noquant_fullgrad,NoQuant-FullGrad,69,63.2900,75.2900,100.0000,63.0980,74.8700,99.9667
+noquant_fullgrad,NoQuant-FullGrad,70,63.9400,75.4000,100.0000,63.2020,74.8800,99.9667
+noquant_fullgrad,NoQuant-FullGrad,71,64.4600,76.5200,100.0000,63.5560,75.4220,99.9800
+noquant_fullgrad,NoQuant-FullGrad,72,64.0800,75.9900,100.0000,63.8080,75.6420,100.0000
+noquant_fullgrad,NoQuant-FullGrad,73,63.8100,75.9300,100.0000,63.9160,75.8260,100.0000
+noquant_fullgrad,NoQuant-FullGrad,74,63.3700,75.3200,99.9667,63.9320,75.8320,99.9933
+noquant_fullgrad,NoQuant-FullGrad,75,64.9900,76.9200,100.0000,64.1420,76.1360,99.9933
+noquant_fullgrad,NoQuant-FullGrad,76,64.0200,76.2000,100.0000,64.0540,76.0720,99.9933
+noquant_fullgrad,NoQuant-FullGrad,77,65.1500,77.3000,99.9667,64.2680,76.3340,99.9867
+noquant_fullgrad,NoQuant-FullGrad,78,66.0000,77.9200,100.0000,64.7060,76.7320,99.9867
+noquant_fullgrad,NoQuant-FullGrad,79,64.7900,76.8900,99.9667,64.9900,77.0460,99.9867
+noquant_fullgrad,NoQuant-FullGrad,80,65.6100,77.6500,100.0000,65.1140,77.1920,99.9867
+noquant_fullgrad,NoQuant-FullGrad,81,65.2200,77.1800,100.0000,65.3540,77.3880,99.9867
+noquant_fullgrad,NoQuant-FullGrad,82,65.2200,77.6400,100.0000,65.3680,77.4560,99.9933
+noquant_fullgrad,NoQuant-FullGrad,83,65.3100,77.1600,100.0000,65.2300,77.3040,99.9933
+noquant_fullgrad,NoQuant-FullGrad,84,64.9400,76.9400,100.0000,65.2600,77.3140,100.0000
+noquant_fullgrad,NoQuant-FullGrad,85,66.8200,78.5600,100.0000,65.5020,77.4960,100.0000
+noquant_fullgrad,NoQuant-FullGrad,86,64.9600,77.2400,100.0000,65.4500,77.5080,100.0000
+noquant_fullgrad,NoQuant-FullGrad,87,66.5300,78.3500,100.0000,65.7120,77.6500,100.0000
+noquant_fullgrad,NoQuant-FullGrad,88,65.9000,77.9200,100.0000,65.8300,77.8020,100.0000
+noquant_fullgrad,NoQuant-FullGrad,89,66.6000,78.5700,100.0000,66.1620,78.1280,100.0000
+noquant_fullgrad,NoQuant-FullGrad,90,65.5600,78.1700,100.0000,65.9100,78.0500,100.0000
+noquant_fullgrad,NoQuant-FullGrad,91,66.4800,78.5700,100.0000,66.2140,78.3160,100.0000
+noquant_fullgrad,NoQuant-FullGrad,92,66.4000,78.9200,100.0000,66.1880,78.4300,100.0000
+noquant_fullgrad,NoQuant-FullGrad,93,65.9900,78.5300,100.0000,66.2060,78.5520,100.0000
+noquant_fullgrad,NoQuant-FullGrad,94,66.8700,78.8500,100.0000,66.2600,78.6080,100.0000
+noquant_fullgrad,NoQuant-FullGrad,95,67.3700,79.6500,100.0000,66.6220,78.9040,100.0000
+noquant_fullgrad,NoQuant-FullGrad,96,67.4600,79.5300,100.0000,66.8180,79.0960,100.0000
+noquant_fullgrad,NoQuant-FullGrad,97,67.1900,79.4100,100.0000,66.9760,79.1940,100.0000
+noquant_fullgrad,NoQuant-FullGrad,98,67.0200,79.1400,100.0000,67.1820,79.3160,100.0000
+noquant_fullgrad,NoQuant-FullGrad,99,67.4700,79.5300,100.0000,67.3020,79.4520,100.0000
+noquant_fullgrad,NoQuant-FullGrad,100,66.9500,78.9700,100.0000,67.2180,79.3160,100.0000
+noquant_fullgrad,NoQuant-FullGrad,101,66.7600,79.2100,100.0000,67.0780,79.2520,100.0000
+noquant_fullgrad,NoQuant-FullGrad,102,67.5300,79.6300,100.0000,67.1460,79.2960,100.0000
+noquant_fullgrad,NoQuant-FullGrad,103,67.0000,79.4300,100.0000,67.1420,79.3540,100.0000
+noquant_fullgrad,NoQuant-FullGrad,104,67.8700,80.1200,100.0000,67.2220,79.4720,100.0000
+noquant_fullgrad,NoQuant-FullGrad,105,67.6700,79.6900,100.0000,67.3660,79.6160,100.0000
+noquant_fullgrad,NoQuant-FullGrad,106,68.0100,80.0700,100.0000,67.6160,79.7880,100.0000
+noquant_fullgrad,NoQuant-FullGrad,107,67.5300,79.6100,100.0000,67.6160,79.7840,100.0000
+noquant_fullgrad,NoQuant-FullGrad,108,67.4900,79.9300,100.0000,67.7140,79.8840,100.0000
+noquant_fullgrad,NoQuant-FullGrad,109,67.4700,79.6000,100.0000,67.6340,79.7800,100.0000
+noquant_fullgrad,NoQuant-FullGrad,110,67.6300,80.2100,100.0000,67.6260,79.8840,100.0000
+noquant_fullgrad,NoQuant-FullGrad,111,68.2800,80.3800,100.0000,67.6800,79.9460,100.0000
+noquant_fullgrad,NoQuant-FullGrad,112,67.6500,80.0000,100.0000,67.7040,80.0240,100.0000
+noquant_fullgrad,NoQuant-FullGrad,113,67.0200,79.4400,100.0000,67.6100,79.9260,100.0000
+noquant_fullgrad,NoQuant-FullGrad,114,67.7700,80.0800,100.0000,67.6700,80.0220,100.0000
+noquant_fullgrad,NoQuant-FullGrad,115,68.1900,80.4600,100.0000,67.7820,80.0720,100.0000
+noquant_fullgrad,NoQuant-FullGrad,116,68.3500,80.4600,100.0000,67.7960,80.0880,100.0000
+noquant_fullgrad,NoQuant-FullGrad,117,67.5900,80.0500,100.0000,67.7840,80.0980,100.0000
+noquant_fullgrad,NoQuant-FullGrad,118,68.3200,80.6000,100.0000,68.0440,80.3300,100.0000
+noquant_fullgrad,NoQuant-FullGrad,119,68.7100,80.8300,100.0000,68.2320,80.4800,100.0000
+noquant_fullgrad,NoQuant-FullGrad,120,68.4300,80.7100,100.0000,68.2800,80.5300,100.0000
+noquant_fullgrad,NoQuant-FullGrad,121,67.7600,80.0900,100.0000,68.1620,80.4560,100.0000
+noquant_fullgrad,NoQuant-FullGrad,122,68.3200,80.3500,100.0000,68.3080,80.5160,100.0000
+noquant_fullgrad,NoQuant-FullGrad,123,68.4700,80.6800,100.0000,68.3380,80.5320,100.0000
+noquant_fullgrad,NoQuant-FullGrad,124,68.6300,80.9200,100.0000,68.3220,80.5500,100.0000
+noquant_fullgrad,NoQuant-FullGrad,125,68.5200,80.8100,100.0000,68.3400,80.5700,100.0000
+noquant_fullgrad,NoQuant-FullGrad,126,68.6700,80.9700,100.0000,68.5220,80.7460,100.0000
+noquant_fullgrad,NoQuant-FullGrad,127,68.7400,81.1600,100.0000,68.6060,80.9080,100.0000
+noquant_fullgrad,NoQuant-FullGrad,128,69.0100,81.2400,100.0000,68.7140,81.0200,100.0000
+noquant_fullgrad,NoQuant-FullGrad,129,68.3600,81.0200,100.0000,68.6600,81.0400,100.0000
+noquant_fullgrad,NoQuant-FullGrad,130,68.7100,81.0200,100.0000,68.6980,81.0820,100.0000
+noquant_fullgrad,NoQuant-FullGrad,131,69.3300,81.5100,100.0000,68.8300,81.1900,100.0000
+noquant_fullgrad,NoQuant-FullGrad,132,69.1100,81.3900,100.0000,68.9040,81.2360,100.0000
+noquant_fullgrad,NoQuant-FullGrad,133,67.8300,80.6200,100.0000,68.6680,81.1120,100.0000
+noquant_fullgrad,NoQuant-FullGrad,134,68.6900,80.9600,100.0000,68.7340,81.1000,100.0000
+noquant_fullgrad,NoQuant-FullGrad,135,69.1100,81.5400,100.0000,68.8140,81.2040,100.0000
+noquant_fullgrad,NoQuant-FullGrad,136,68.7600,81.1000,100.0000,68.7000,81.1220,100.0000
+noquant_fullgrad,NoQuant-FullGrad,137,69.0300,81.5600,100.0000,68.6840,81.1560,100.0000
+noquant_fullgrad,NoQuant-FullGrad,138,69.2900,81.4800,100.0000,68.9760,81.3280,100.0000
+noquant_fullgrad,NoQuant-FullGrad,139,69.0400,81.4600,100.0000,69.0460,81.4280,100.0000
+noquant_fullgrad,NoQuant-FullGrad,140,68.7200,81.1100,100.0000,68.9680,81.3420,100.0000
+noquant_fullgrad,NoQuant-FullGrad,141,69.0800,81.4900,100.0000,69.0320,81.4200,100.0000
+noquant_fullgrad,NoQuant-FullGrad,142,69.2800,81.4000,100.0000,69.0820,81.3880,100.0000
+noquant_fullgrad,NoQuant-FullGrad,143,69.2000,81.5800,100.0000,69.0640,81.4080,100.0000
+noquant_fullgrad,NoQuant-FullGrad,144,69.3200,81.5400,100.0000,69.1200,81.4240,100.0000
+noquant_fullgrad,NoQuant-FullGrad,145,69.3000,81.3900,100.0000,69.2360,81.4800,100.0000
+noquant_fullgrad,NoQuant-FullGrad,146,69.0500,81.2000,100.0000,69.2300,81.4220,100.0000
+noquant_fullgrad,NoQuant-FullGrad,147,69.0200,81.4200,100.0000,69.1780,81.4260,100.0000
+noquant_fullgrad,NoQuant-FullGrad,148,69.3000,81.5300,100.0000,69.1980,81.4160,100.0000
+noquant_fullgrad,NoQuant-FullGrad,149,69.6400,81.9400,100.0000,69.2620,81.4960,100.0000
+noquant_fullgrad,NoQuant-FullGrad,150,69.1900,81.5000,100.0000,69.2400,81.5180,100.0000
+noquant_fullgrad,NoQuant-FullGrad,151,69.3000,81.7100,100.0000,69.2900,81.6200,100.0000
+noquant_fullgrad,NoQuant-FullGrad,152,69.1000,81.8100,100.0000,69.3060,81.6980,100.0000
+noquant_fullgrad,NoQuant-FullGrad,153,69.3200,81.7000,100.0000,69.3100,81.7320,100.0000
+noquant_fullgrad,NoQuant-FullGrad,154,69.2700,81.6500,100.0000,69.2360,81.6740,100.0000
+noquant_fullgrad,NoQuant-FullGrad,155,69.6500,81.8600,100.0000,69.3280,81.7460,100.0000
+noquant_fullgrad,NoQuant-FullGrad,156,69.1200,81.5900,100.0000,69.2920,81.7220,100.0000
+noquant_fullgrad,NoQuant-FullGrad,157,69.5900,81.9600,100.0000,69.3900,81.7520,100.0000
+noquant_fullgrad,NoQuant-FullGrad,158,69.3800,81.6800,100.0000,69.4020,81.7480,100.0000
+noquant_fullgrad,NoQuant-FullGrad,159,69.2300,81.4500,100.0000,69.3940,81.7080,100.0000
+noquant_fullgrad,NoQuant-FullGrad,160,69.3500,81.6900,100.0000,69.3340,81.6740,100.0000
+noquant_fullgrad,NoQuant-FullGrad,161,69.6100,82.0900,100.0000,69.4320,81.7740,100.0000
+noquant_fullgrad,NoQuant-FullGrad,162,69.8300,81.9800,100.0000,69.4800,81.7780,100.0000
+noquant_fullgrad,NoQuant-FullGrad,163,69.1500,81.8100,100.0000,69.4340,81.8040,100.0000
+noquant_fullgrad,NoQuant-FullGrad,164,69.5000,81.9800,100.0000,69.4880,81.9100,100.0000
+noquant_fullgrad,NoQuant-FullGrad,165,69.4800,81.9200,100.0000,69.5140,81.9560,100.0000
+noquant_fullgrad,NoQuant-FullGrad,166,69.4100,81.7700,100.0000,69.4740,81.8920,100.0000
+noquant_fullgrad,NoQuant-FullGrad,167,69.6100,81.9200,100.0000,69.4300,81.8800,100.0000
+noquant_fullgrad,NoQuant-FullGrad,168,69.7700,82.0500,100.0000,69.5540,81.9280,100.0000
+noquant_fullgrad,NoQuant-FullGrad,169,69.7000,82.0000,100.0000,69.5940,81.9320,100.0000
+noquant_fullgrad,NoQuant-FullGrad,170,69.6700,81.9700,100.0000,69.6320,81.9420,100.0000
+noquant_fullgrad,NoQuant-FullGrad,171,69.7900,82.1400,100.0000,69.7080,82.0160,100.0000
+noquant_fullgrad,NoQuant-FullGrad,172,69.6200,81.9700,100.0000,69.7100,82.0260,100.0000
+noquant_fullgrad,NoQuant-FullGrad,173,69.5700,81.9500,100.0000,69.6700,82.0060,100.0000
+noquant_fullgrad,NoQuant-FullGrad,174,69.3900,81.8700,100.0000,69.6080,81.9800,100.0000
+noquant_fullgrad,NoQuant-FullGrad,175,69.7500,82.0900,100.0000,69.6240,82.0040,100.0000
+noquant_fullgrad,NoQuant-FullGrad,176,69.5000,81.8100,100.0000,69.5660,81.9380,100.0000
+noquant_fullgrad,NoQuant-FullGrad,177,69.4900,81.8000,100.0000,69.5400,81.9040,100.0000
+noquant_fullgrad,NoQuant-FullGrad,178,69.5600,81.9800,100.0000,69.5380,81.9100,100.0000
+noquant_fullgrad,NoQuant-FullGrad,179,69.7200,82.1000,100.0000,69.6040,81.9560,100.0000
+noquant_fullgrad,NoQuant-FullGrad,180,69.5600,82.0000,100.0000,69.5660,81.9380,100.0000
+noquant_fullgrad,NoQuant-FullGrad,181,69.7800,82.1900,100.0000,69.6220,82.0140,100.0000
+noquant_fullgrad,NoQuant-FullGrad,182,69.5400,82.0300,100.0000,69.6320,82.0600,100.0000
+noquant_fullgrad,NoQuant-FullGrad,183,69.5700,82.1100,100.0000,69.6340,82.0860,100.0000
+noquant_fullgrad,NoQuant-FullGrad,184,69.5800,81.9900,100.0000,69.6060,82.0640,100.0000
+noquant_fullgrad,NoQuant-FullGrad,185,69.6000,82.0600,100.0000,69.6140,82.0760,100.0000
+noquant_fullgrad,NoQuant-FullGrad,186,69.5400,82.0700,100.0000,69.5660,82.0520,100.0000
+noquant_fullgrad,NoQuant-FullGrad,187,69.6500,82.1100,100.0000,69.5880,82.0680,100.0000
+noquant_fullgrad,NoQuant-FullGrad,188,69.5500,81.9400,100.0000,69.5840,82.0340,100.0000
+noquant_fullgrad,NoQuant-FullGrad,189,69.3300,81.8000,100.0000,69.5340,81.9960,100.0000
+noquant_fullgrad,NoQuant-FullGrad,190,69.6400,82.0700,100.0000,69.5420,81.9980,100.0000
+noquant_fullgrad,NoQuant-FullGrad,191,69.5300,82.0500,100.0000,69.5400,81.9940,100.0000
+noquant_fullgrad,NoQuant-FullGrad,192,69.6700,82.1200,100.0000,69.5440,81.9960,100.0000
+noquant_fullgrad,NoQuant-FullGrad,193,69.7200,82.1400,100.0000,69.5780,82.0360,100.0000
+noquant_fullgrad,NoQuant-FullGrad,194,69.7600,82.2300,100.0000,69.6640,82.1220,100.0000
+noquant_fullgrad,NoQuant-FullGrad,195,69.5400,82.0200,100.0000,69.6440,82.1120,100.0000
+noquant_fullgrad,NoQuant-FullGrad,196,69.5200,82.0400,100.0000,69.6420,82.1100,100.0000
+noquant_fullgrad,NoQuant-FullGrad,197,69.6300,82.1400,100.0000,69.6340,82.1140,100.0000
+noquant_fullgrad,NoQuant-FullGrad,198,69.4400,81.9600,100.0000,69.5780,82.0780,100.0000
+noquant_fullgrad,NoQuant-FullGrad,199,69.5300,82.0500,100.0000,69.5320,82.0420,100.0000
+noquant_fullgrad,NoQuant-FullGrad,200,69.5000,82.0400,100.0000,69.5240,82.0460,100.0000
+noquant_fullgrad,NoQuant-FullGrad,201,69.5500,82.0400,100.0000,69.5300,82.0460,100.0000
+noquant_fullgrad,NoQuant-FullGrad,202,69.5300,82.0500,100.0000,69.5100,82.0280,100.0000
+noquant_fullgrad,NoQuant-FullGrad,203,69.6300,82.0900,100.0000,69.5480,82.0540,100.0000
+noquant_fullgrad,NoQuant-FullGrad,204,69.6100,82.0900,100.0000,69.5640,82.0620,100.0000
+noquant_fullgrad,NoQuant-FullGrad,205,69.6300,82.1600,100.0000,69.5900,82.0860,100.0000
+noquant_fullgrad,NoQuant-FullGrad,206,69.5900,82.1000,100.0000,69.5980,82.0980,100.0000
+noquant_fullgrad,NoQuant-FullGrad,207,69.5400,82.0300,100.0000,69.6000,82.0940,100.0000
+noquant_fullgrad,NoQuant-FullGrad,208,69.6500,82.1800,100.0000,69.6040,82.1120,100.0000
+noquant_fullgrad,NoQuant-FullGrad,209,69.5800,82.0800,100.0000,69.5980,82.1100,100.0000
+noquant_fullgrad,NoQuant-FullGrad,210,69.6200,82.1300,100.0000,69.5960,82.1040,100.0000
+noquant_fullgrad,NoQuant-FullGrad,211,69.6200,82.1400,100.0000,69.6020,82.1120,100.0000
+noquant_fullgrad,NoQuant-FullGrad,212,69.5600,82.0700,100.0000,69.6060,82.1200,100.0000
+noquant_fullgrad,NoQuant-FullGrad,213,69.6600,82.1800,100.0000,69.6080,82.1200,100.0000
+noquant_fullgrad,NoQuant-FullGrad,214,69.5900,82.0700,100.0000,69.6100,82.1180,100.0000
+noquant_fullgrad,NoQuant-FullGrad,215,69.6000,82.1400,100.0000,69.6060,82.1200,100.0000
+noquant_fullgrad,NoQuant-FullGrad,216,69.6100,82.1300,100.0000,69.6040,82.1180,100.0000
+noquant_fullgrad,NoQuant-FullGrad,217,69.5600,82.1000,100.0000,69.6040,82.1240,100.0000
+noquant_fullgrad,NoQuant-FullGrad,218,69.6000,82.0900,100.0000,69.5920,82.1060,100.0000
+noquant_fullgrad,NoQuant-FullGrad,219,69.6300,82.1400,100.0000,69.6000,82.1200,100.0000
+noquant_fullgrad,NoQuant-FullGrad,220,69.5600,82.1000,100.0000,69.5920,82.1120,100.0000
+signsgd_mv,SignSGD-MV,0,10.0100,10.0300,0.0000,10.0100,10.0300,0.0000
+signsgd_mv,SignSGD-MV,1,10.8000,10.8300,0.0000,10.4050,10.4300,0.0000
+signsgd_mv,SignSGD-MV,2,9.9900,10.5400,0.0000,10.2667,10.4667,0.0000
+signsgd_mv,SignSGD-MV,3,12.3500,12.6400,0.0000,10.7875,11.0100,0.0000
+signsgd_mv,SignSGD-MV,4,16.2200,16.5000,0.0000,11.8740,12.1080,0.0000
+signsgd_mv,SignSGD-MV,5,20.6900,21.4100,0.2667,14.0100,14.3840,0.0533
+signsgd_mv,SignSGD-MV,6,18.9600,19.4200,0.5667,15.6420,16.1020,0.1667
+signsgd_mv,SignSGD-MV,7,14.9600,15.5100,0.0667,16.6360,17.0960,0.1800
+signsgd_mv,SignSGD-MV,8,18.0700,16.9500,0.0000,17.7800,17.9580,0.1800
+signsgd_mv,SignSGD-MV,9,14.3100,14.2800,1.7667,17.3980,17.5140,0.5334
+signsgd_mv,SignSGD-MV,10,22.8600,21.7400,2.9000,17.8320,17.5800,1.0600
+signsgd_mv,SignSGD-MV,11,25.6800,26.9900,12.2333,19.1760,19.0940,3.3933
+signsgd_mv,SignSGD-MV,12,25.3400,28.1100,6.4333,21.2520,21.6140,4.6667
+signsgd_mv,SignSGD-MV,13,24.3700,26.2400,0.0000,22.5120,23.4720,4.6667
+signsgd_mv,SignSGD-MV,14,21.0400,21.8700,0.0000,23.8580,24.9900,4.3133
+signsgd_mv,SignSGD-MV,15,20.7400,21.0400,0.0000,23.4340,24.8500,3.7333
+signsgd_mv,SignSGD-MV,16,27.1100,29.0400,0.1000,23.7200,25.2600,1.3067
+signsgd_mv,SignSGD-MV,17,36.8000,38.0100,3.0000,26.0120,27.2400,0.6200
+signsgd_mv,SignSGD-MV,18,34.8900,34.0900,27.7667,28.1160,28.8100,6.1733
+signsgd_mv,SignSGD-MV,19,29.1500,29.9500,51.2333,29.7380,30.4260,16.4200
+signsgd_mv,SignSGD-MV,20,26.6300,27.1800,74.7667,30.9160,31.6540,31.3733
+signsgd_mv,SignSGD-MV,21,37.3400,38.4600,96.8667,32.9620,33.5380,50.7267
+signsgd_mv,SignSGD-MV,22,40.1900,41.5800,77.4667,33.6400,34.2520,65.6200
+signsgd_mv,SignSGD-MV,23,43.6300,44.8400,11.7667,35.3880,36.4020,62.4200
+signsgd_mv,SignSGD-MV,24,46.4200,50.0900,2.3333,38.8420,40.4300,52.6400
+signsgd_mv,SignSGD-MV,25,44.7700,49.9100,0.3667,42.4700,44.9760,37.7600
+signsgd_mv,SignSGD-MV,26,42.1300,49.9500,87.2000,43.4280,47.2740,35.8267
+signsgd_mv,SignSGD-MV,27,41.7600,48.8200,100.0000,43.7420,48.7220,40.3333
+signsgd_mv,SignSGD-MV,28,44.6500,51.4500,100.0000,43.9460,50.0440,57.9800
+signsgd_mv,SignSGD-MV,29,49.5500,55.8300,100.0000,44.5720,51.1920,77.5133
+signsgd_mv,SignSGD-MV,30,50.0200,55.5000,100.0000,45.6220,52.3100,97.4400
+signsgd_mv,SignSGD-MV,31,45.2400,49.7800,86.7333,46.2440,52.2760,97.3467
+signsgd_mv,SignSGD-MV,32,50.3500,57.9300,99.2333,47.9620,54.0980,97.1933
+signsgd_mv,SignSGD-MV,33,48.9600,56.8600,97.5333,48.8240,55.1800,96.7000
+signsgd_mv,SignSGD-MV,34,50.2400,56.2200,74.6667,48.9620,55.2580,91.6333
+signsgd_mv,SignSGD-MV,35,51.2700,61.9100,100.0000,49.2120,56.5400,91.6333
+signsgd_mv,SignSGD-MV,36,55.9900,66.0600,100.0000,51.3620,59.7960,94.2867
+signsgd_mv,SignSGD-MV,37,53.4600,62.7100,100.0000,51.9840,60.7520,94.4400
+signsgd_mv,SignSGD-MV,38,48.5200,56.2000,100.0000,51.8960,60.6200,94.9333
+signsgd_mv,SignSGD-MV,39,46.9300,55.5700,100.0000,51.2340,60.4900,100.0000
+signsgd_mv,SignSGD-MV,40,53.1100,61.4100,100.0000,51.6020,60.3900,100.0000
+signsgd_mv,SignSGD-MV,41,56.4700,65.3600,100.0000,51.6980,60.2500,100.0000
+signsgd_mv,SignSGD-MV,42,53.7200,61.3400,100.0000,51.7500,59.9760,100.0000
+signsgd_mv,SignSGD-MV,43,55.5100,64.5800,100.0000,53.1480,61.6520,100.0000
+signsgd_mv,SignSGD-MV,44,47.3900,53.6700,100.0000,53.2400,61.2720,100.0000
+signsgd_mv,SignSGD-MV,45,50.5000,58.9600,100.0000,52.7180,60.7820,100.0000
+signsgd_mv,SignSGD-MV,46,44.3400,53.2500,100.0000,50.2920,58.3600,100.0000
+signsgd_mv,SignSGD-MV,47,52.7000,63.7300,100.0000,50.0880,58.8380,100.0000
+signsgd_mv,SignSGD-MV,48,46.8200,57.1800,100.0000,48.3500,57.3580,100.0000
+signsgd_mv,SignSGD-MV,49,56.1700,66.2300,100.0000,50.1060,59.8700,100.0000
+signsgd_mv,SignSGD-MV,50,57.7500,67.9500,100.0000,51.5560,61.6680,100.0000
+signsgd_mv,SignSGD-MV,51,51.5300,59.6200,100.0000,52.9940,62.9420,100.0000
+signsgd_mv,SignSGD-MV,52,60.5100,69.7200,100.0000,54.5560,64.1400,100.0000
+signsgd_mv,SignSGD-MV,53,58.8900,67.5400,100.0000,56.9700,66.2120,100.0000
+signsgd_mv,SignSGD-MV,54,57.6300,68.2600,100.0000,57.2620,66.6180,100.0000
+signsgd_mv,SignSGD-MV,55,53.4100,64.1700,100.0000,56.3940,65.8620,100.0000
+signsgd_mv,SignSGD-MV,56,55.1100,65.6800,100.0000,57.1100,67.0740,100.0000
+signsgd_mv,SignSGD-MV,57,60.0300,71.5500,100.0000,57.0140,67.4400,100.0000
+signsgd_mv,SignSGD-MV,58,63.0600,74.1900,100.0000,57.8480,68.7700,100.0000
+signsgd_mv,SignSGD-MV,59,63.4800,73.6600,100.0000,59.0180,69.8500,100.0000
+signsgd_mv,SignSGD-MV,60,60.9700,68.4000,100.0000,60.5300,70.6960,100.0000
+signsgd_mv,SignSGD-MV,61,59.3700,66.9800,100.0000,61.3820,70.9560,100.0000
+signsgd_mv,SignSGD-MV,62,61.4200,71.4700,100.0000,61.6600,70.9400,100.0000
+signsgd_mv,SignSGD-MV,63,62.6800,74.3500,100.0000,61.5840,70.9720,100.0000
+signsgd_mv,SignSGD-MV,64,62.1700,73.8100,100.0000,61.3220,71.0020,100.0000
+signsgd_mv,SignSGD-MV,65,64.4300,75.6900,100.0000,62.0140,72.4600,100.0000
+signsgd_mv,SignSGD-MV,66,65.3900,76.5400,100.0000,63.2180,74.3720,100.0000
+signsgd_mv,SignSGD-MV,67,66.5200,77.1400,100.0000,64.2380,75.5060,100.0000
+signsgd_mv,SignSGD-MV,68,64.9900,76.0500,100.0000,64.7000,75.8460,100.0000
+signsgd_mv,SignSGD-MV,69,62.5300,73.3800,100.0000,64.7720,75.7600,100.0000
+signsgd_mv,SignSGD-MV,70,60.6800,71.5300,100.0000,64.0220,74.9280,100.0000
+signsgd_mv,SignSGD-MV,71,64.2500,75.3900,100.0000,63.7940,74.6980,100.0000
+signsgd_mv,SignSGD-MV,72,63.7200,73.8500,100.0000,63.2340,74.0400,100.0000
+signsgd_mv,SignSGD-MV,73,63.4000,73.5800,100.0000,62.9160,73.5460,100.0000
+signsgd_mv,SignSGD-MV,74,62.9000,73.3300,100.0000,62.9900,73.5360,100.0000
+signsgd_mv,SignSGD-MV,75,62.0100,74.1600,100.0000,63.2560,74.0620,100.0000
+signsgd_mv,SignSGD-MV,76,62.7500,73.7600,100.0000,62.9560,73.7360,100.0000
+signsgd_mv,SignSGD-MV,77,64.7100,75.3700,100.0000,63.1540,74.0400,100.0000
+signsgd_mv,SignSGD-MV,78,61.5700,71.6900,100.0000,62.7880,73.6620,100.0000
+signsgd_mv,SignSGD-MV,79,67.5200,79.4500,100.0000,63.7120,74.8860,100.0000
+signsgd_mv,SignSGD-MV,80,64.4400,74.8900,100.0000,64.1980,75.0320,100.0000
+signsgd_mv,SignSGD-MV,81,65.4900,77.0300,100.0000,64.7460,75.6860,100.0000
+signsgd_mv,SignSGD-MV,82,65.4500,77.5700,100.0000,64.8940,76.1260,100.0000
+signsgd_mv,SignSGD-MV,83,64.6800,77.3000,100.0000,65.5160,77.2480,100.0000
+signsgd_mv,SignSGD-MV,84,63.0600,76.0000,100.0000,64.6240,76.5580,100.0000
+signsgd_mv,SignSGD-MV,85,66.0400,79.0100,100.0000,64.9440,77.3820,100.0000
+signsgd_mv,SignSGD-MV,86,66.1400,77.9600,100.0000,65.0740,77.5680,100.0000
+signsgd_mv,SignSGD-MV,87,67.2600,78.3000,100.0000,65.4360,77.7140,100.0000
+signsgd_mv,SignSGD-MV,88,68.6200,79.9200,100.0000,66.2240,78.2380,100.0000
+signsgd_mv,SignSGD-MV,89,66.6600,77.3600,100.0000,66.9440,78.5100,100.0000
+signsgd_mv,SignSGD-MV,90,66.9300,79.0700,100.0000,67.1220,78.5220,100.0000
+signsgd_mv,SignSGD-MV,91,61.0800,73.1400,100.0000,66.1100,77.5580,100.0000
+signsgd_mv,SignSGD-MV,92,65.3000,77.7500,100.0000,65.7180,77.4480,100.0000
+signsgd_mv,SignSGD-MV,93,67.6600,80.3900,100.0000,65.5260,77.5420,100.0000
+signsgd_mv,SignSGD-MV,94,67.9900,79.6300,100.0000,65.7920,77.9960,100.0000
+signsgd_mv,SignSGD-MV,95,67.2100,79.6300,100.0000,65.8480,78.1080,100.0000
+signsgd_mv,SignSGD-MV,96,66.9100,77.9300,100.0000,67.0140,79.0660,100.0000
+signsgd_mv,SignSGD-MV,97,67.0200,77.9300,100.0000,67.3580,79.1020,100.0000
+signsgd_mv,SignSGD-MV,98,63.7000,74.7300,100.0000,66.5660,77.9700,100.0000
+signsgd_mv,SignSGD-MV,99,65.9100,78.3900,100.0000,66.1500,77.7220,100.0000
+signsgd_mv,SignSGD-MV,100,64.4000,76.4800,100.0000,65.5880,77.0920,100.0000
+signsgd_mv,SignSGD-MV,101,62.7300,75.9200,100.0000,64.7520,76.6900,100.0000
+signsgd_mv,SignSGD-MV,102,67.1600,80.1600,100.0000,64.7800,77.1360,100.0000
+signsgd_mv,SignSGD-MV,103,67.8600,78.9800,100.0000,65.6120,77.9860,100.0000
+signsgd_mv,SignSGD-MV,104,68.8900,78.7800,100.0000,66.2080,78.0640,100.0000
+signsgd_mv,SignSGD-MV,105,64.3500,73.5600,100.0000,66.1980,77.4800,100.0000
+signsgd_mv,SignSGD-MV,106,68.3700,79.6500,100.0000,67.3260,78.2260,100.0000
+signsgd_mv,SignSGD-MV,107,65.6400,78.6100,100.0000,67.0220,77.9160,100.0000
+signsgd_mv,SignSGD-MV,108,64.4200,77.5500,100.0000,66.3340,77.6300,100.0000
+signsgd_mv,SignSGD-MV,109,66.1200,79.0600,100.0000,65.7800,77.6860,100.0000
+signsgd_mv,SignSGD-MV,110,69.7400,81.6300,100.0000,66.8580,79.3000,100.0000
+signsgd_mv,SignSGD-MV,111,70.3900,82.1400,100.0000,67.2620,79.7980,100.0000
+signsgd_mv,SignSGD-MV,112,65.3100,75.4300,100.0000,67.1960,79.1620,100.0000
+signsgd_mv,SignSGD-MV,113,65.2400,75.6200,100.0000,67.3600,78.7760,100.0000
+signsgd_mv,SignSGD-MV,114,69.7300,81.5000,100.0000,68.0820,79.2640,100.0000
+signsgd_mv,SignSGD-MV,115,67.2300,79.0800,100.0000,67.5800,78.7540,100.0000
+signsgd_mv,SignSGD-MV,116,65.8400,77.4200,100.0000,66.6700,77.8100,100.0000
+signsgd_mv,SignSGD-MV,117,68.8600,81.9600,100.0000,67.3800,79.1160,100.0000
+signsgd_mv,SignSGD-MV,118,69.2100,81.2500,100.0000,68.1740,80.2420,100.0000
+signsgd_mv,SignSGD-MV,119,67.1800,78.2700,100.0000,67.6640,79.5960,100.0000
+signsgd_mv,SignSGD-MV,120,66.1000,76.6000,100.0000,67.4380,79.1000,100.0000
+signsgd_mv,SignSGD-MV,121,69.5500,81.4900,100.0000,68.1800,79.9140,100.0000
+signsgd_mv,SignSGD-MV,122,68.3500,80.6100,100.0000,68.0780,79.6440,100.0000
+signsgd_mv,SignSGD-MV,123,68.3900,81.5200,100.0000,67.9140,79.6980,100.0000
+signsgd_mv,SignSGD-MV,124,68.2600,81.5700,100.0000,68.1300,80.3580,100.0000
+signsgd_mv,SignSGD-MV,125,68.6500,81.6300,100.0000,68.6400,81.3640,100.0000
+signsgd_mv,SignSGD-MV,126,67.6900,79.8500,100.0000,68.2680,81.0360,100.0000
+signsgd_mv,SignSGD-MV,127,69.2200,80.1800,100.0000,68.4420,80.9500,100.0000
+signsgd_mv,SignSGD-MV,128,70.9500,83.1000,100.0000,68.9540,81.2660,100.0000
+signsgd_mv,SignSGD-MV,129,69.6100,81.5900,100.0000,69.2240,81.2700,100.0000
+signsgd_mv,SignSGD-MV,130,68.5000,81.0300,100.0000,69.1940,81.1500,100.0000
+signsgd_mv,SignSGD-MV,131,67.6500,81.1100,100.0000,69.1860,81.4020,100.0000
+signsgd_mv,SignSGD-MV,132,64.4500,77.6700,100.0000,68.2320,80.9000,100.0000
+signsgd_mv,SignSGD-MV,133,69.5100,82.4700,100.0000,67.9440,80.7740,100.0000
+signsgd_mv,SignSGD-MV,134,70.4300,82.5000,100.0000,68.1080,80.9560,100.0000
+signsgd_mv,SignSGD-MV,135,67.7500,78.2200,100.0000,67.9580,80.3940,100.0000
+signsgd_mv,SignSGD-MV,136,66.6100,76.6900,100.0000,67.7500,79.5100,100.0000
+signsgd_mv,SignSGD-MV,137,70.6800,83.2600,100.0000,68.9960,80.6280,100.0000
+signsgd_mv,SignSGD-MV,138,67.6900,80.6200,100.0000,68.6320,80.2580,100.0000
+signsgd_mv,SignSGD-MV,139,63.2900,76.6800,100.0000,67.2040,79.0940,100.0000
+signsgd_mv,SignSGD-MV,140,70.3500,83.2300,100.0000,67.7240,80.0960,100.0000
+signsgd_mv,SignSGD-MV,141,70.1000,82.4400,100.0000,68.4220,81.2460,100.0000
+signsgd_mv,SignSGD-MV,142,69.4100,81.1300,100.0000,68.1680,80.8200,100.0000
+signsgd_mv,SignSGD-MV,143,64.1400,72.8500,100.0000,67.4580,79.2660,100.0000
+signsgd_mv,SignSGD-MV,144,71.2700,82.8800,100.0000,69.0540,80.5060,100.0000
+signsgd_mv,SignSGD-MV,145,70.4700,82.9000,100.0000,69.0780,80.4400,100.0000
+signsgd_mv,SignSGD-MV,146,69.4300,81.9300,100.0000,68.9440,80.3380,100.0000
+signsgd_mv,SignSGD-MV,147,70.8500,83.3600,100.0000,69.2320,80.7840,100.0000
+signsgd_mv,SignSGD-MV,148,70.4600,83.5300,100.0000,70.4960,82.9200,100.0000
+signsgd_mv,SignSGD-MV,149,70.0600,83.2400,100.0000,70.2540,82.9920,100.0000
+signsgd_mv,SignSGD-MV,150,71.1500,83.7200,100.0000,70.3900,83.1560,100.0000
+signsgd_mv,SignSGD-MV,151,71.4800,83.3800,100.0000,70.8000,83.4460,100.0000
+signsgd_mv,SignSGD-MV,152,70.9700,82.6000,100.0000,70.8240,83.2940,100.0000
+signsgd_mv,SignSGD-MV,153,70.9500,83.1000,100.0000,70.9220,83.2080,100.0000
+signsgd_mv,SignSGD-MV,154,71.3300,83.3400,100.0000,71.1760,83.2280,100.0000
+signsgd_mv,SignSGD-MV,155,70.5200,83.5400,100.0000,71.0500,83.1920,100.0000
+signsgd_mv,SignSGD-MV,156,69.3400,82.4800,100.0000,70.6220,83.0120,100.0000
+signsgd_mv,SignSGD-MV,157,70.5900,83.0700,100.0000,70.5460,83.1060,100.0000
+signsgd_mv,SignSGD-MV,158,71.0200,82.4200,100.0000,70.5600,82.9700,100.0000
+signsgd_mv,SignSGD-MV,159,71.0100,82.8000,100.0000,70.4960,82.8620,100.0000
+signsgd_mv,SignSGD-MV,160,71.5600,83.9300,100.0000,70.7040,82.9400,100.0000
+signsgd_mv,SignSGD-MV,161,70.4600,83.0100,100.0000,70.9280,83.0460,100.0000
+signsgd_mv,SignSGD-MV,162,69.7100,82.4900,100.0000,70.7520,82.9300,100.0000
+signsgd_mv,SignSGD-MV,163,68.5400,81.3700,100.0000,70.2560,82.7200,100.0000
+signsgd_mv,SignSGD-MV,164,71.3300,82.9600,100.0000,70.3200,82.7520,100.0000
+signsgd_mv,SignSGD-MV,165,71.1200,81.5400,100.0000,70.2320,82.2740,100.0000
+signsgd_mv,SignSGD-MV,166,69.0700,78.9200,100.0000,69.9540,81.4560,100.0000
+signsgd_mv,SignSGD-MV,167,69.4800,80.6600,100.0000,69.9080,81.0900,100.0000
+signsgd_mv,SignSGD-MV,168,68.9400,82.0800,100.0000,69.9880,81.2320,100.0000
+signsgd_mv,SignSGD-MV,169,68.4700,81.6700,100.0000,69.4160,80.9740,100.0000
+signsgd_mv,SignSGD-MV,170,71.1800,84.0900,100.0000,69.4280,81.4840,100.0000
+signsgd_mv,SignSGD-MV,171,72.2400,84.3600,100.0000,70.0620,82.5720,100.0000
+signsgd_mv,SignSGD-MV,172,70.8600,82.1300,100.0000,70.3380,82.8660,100.0000
+signsgd_mv,SignSGD-MV,173,72.3100,84.0000,100.0000,71.0120,83.2500,100.0000
+signsgd_mv,SignSGD-MV,174,70.7600,83.1100,100.0000,71.4700,83.5380,100.0000
+signsgd_mv,SignSGD-MV,175,71.7000,84.1300,100.0000,71.5740,83.5460,100.0000
+signsgd_mv,SignSGD-MV,176,70.8600,83.2700,100.0000,71.2980,83.3280,100.0000
+signsgd_mv,SignSGD-MV,177,71.4300,84.1800,100.0000,71.4120,83.7380,100.0000
+signsgd_mv,SignSGD-MV,178,71.1400,83.3200,100.0000,71.1780,83.6020,100.0000
+signsgd_mv,SignSGD-MV,179,71.0900,83.7200,100.0000,71.2440,83.7240,100.0000
+signsgd_mv,SignSGD-MV,180,70.3000,82.8800,100.0000,70.9640,83.4740,100.0000
+signsgd_mv,SignSGD-MV,181,72.4200,84.7000,100.0000,71.2760,83.7600,100.0000
+signsgd_mv,SignSGD-MV,182,71.9600,84.4000,100.0000,71.3820,83.8040,100.0000
+signsgd_mv,SignSGD-MV,183,71.0700,83.5700,100.0000,71.3680,83.8540,100.0000
+signsgd_mv,SignSGD-MV,184,69.8500,82.6300,100.0000,71.1200,83.6360,100.0000
+signsgd_mv,SignSGD-MV,185,72.3700,84.9300,100.0000,71.5340,84.0460,100.0000
+signsgd_mv,SignSGD-MV,186,72.8900,85.3400,100.0000,71.6280,84.1740,100.0000
+signsgd_mv,SignSGD-MV,187,72.4900,84.7900,100.0000,71.7340,84.2520,100.0000
+signsgd_mv,SignSGD-MV,188,71.5500,83.5400,100.0000,71.8300,84.2460,100.0000
+signsgd_mv,SignSGD-MV,189,71.7800,83.1000,100.0000,72.2160,84.3400,100.0000
+signsgd_mv,SignSGD-MV,190,72.8000,85.1500,100.0000,72.3020,84.3840,100.0000
+signsgd_mv,SignSGD-MV,191,72.0100,84.6400,100.0000,72.1260,84.2440,100.0000
+signsgd_mv,SignSGD-MV,192,72.3800,84.8000,100.0000,72.1040,84.2460,100.0000
+signsgd_mv,SignSGD-MV,193,70.7500,84.1200,100.0000,71.9440,84.3620,100.0000
+signsgd_mv,SignSGD-MV,194,72.1100,84.9300,100.0000,72.0100,84.7280,100.0000
+signsgd_mv,SignSGD-MV,195,71.9100,84.3800,100.0000,71.8320,84.5740,100.0000
+signsgd_mv,SignSGD-MV,196,71.0500,83.5200,100.0000,71.6400,84.3500,100.0000
+signsgd_mv,SignSGD-MV,197,72.0200,84.4500,100.0000,71.5680,84.2800,100.0000
+signsgd_mv,SignSGD-MV,198,72.8100,85.2700,100.0000,71.9800,84.5100,100.0000
+signsgd_mv,SignSGD-MV,199,73.1600,85.4700,100.0000,72.1900,84.6180,100.0000
+signsgd_mv,SignSGD-MV,200,72.2600,84.6700,100.0000,72.2600,84.6760,100.0000
+signsgd_mv,SignSGD-MV,201,71.7200,84.5400,100.0000,72.3940,84.8800,100.0000
+signsgd_mv,SignSGD-MV,202,72.4000,85.2700,100.0000,72.4700,85.0440,100.0000
+signsgd_mv,SignSGD-MV,203,71.3900,84.3200,100.0000,72.1860,84.8540,100.0000
+signsgd_mv,SignSGD-MV,204,71.8800,84.9500,100.0000,71.9300,84.7500,100.0000
+signsgd_mv,SignSGD-MV,205,72.3300,84.9700,100.0000,71.9440,84.8100,100.0000
+signsgd_mv,SignSGD-MV,206,71.4400,82.8800,100.0000,71.8880,84.4780,100.0000
+signsgd_mv,SignSGD-MV,207,72.4800,84.2200,100.0000,71.9040,84.2680,100.0000
+signsgd_mv,SignSGD-MV,208,71.9800,83.6300,100.0000,72.0220,84.1300,100.0000
+signsgd_mv,SignSGD-MV,209,72.4200,84.3200,100.0000,72.1300,84.0040,100.0000
+signsgd_mv,SignSGD-MV,210,72.9400,85.5800,100.0000,72.2520,84.1260,100.0000
+signsgd_mv,SignSGD-MV,211,69.2000,82.3700,100.0000,71.8040,84.0240,100.0000
+signsgd_mv,SignSGD-MV,212,72.2300,85.2500,100.0000,71.7540,84.2300,100.0000
+signsgd_mv,SignSGD-MV,213,71.0900,84.4200,100.0000,71.5760,84.3880,100.0000
+signsgd_mv,SignSGD-MV,214,70.3500,83.6400,100.0000,71.1620,84.2520,100.0000
+signsgd_mv,SignSGD-MV,215,72.1700,84.9300,100.0000,71.0080,84.1220,100.0000
+signsgd_mv,SignSGD-MV,216,71.5200,83.6900,100.0000,71.4720,84.3860,100.0000
+signsgd_mv,SignSGD-MV,217,73.2000,84.9000,100.0000,71.6660,84.3160,100.0000
+signsgd_mv,SignSGD-MV,218,71.4800,83.2000,100.0000,71.7440,84.0720,100.0000
+signsgd_mv,SignSGD-MV,219,72.6800,84.4900,100.0000,72.2100,84.2420,100.0000
+signsgd_mv,SignSGD-MV,220,72.4600,85.0300,100.0000,72.2680,84.2620,100.0000
+signsgd_fd,SignSGD-FD,0,10.0100,10.0300,0.0000,10.0100,10.0300,0.0000
+signsgd_fd,SignSGD-FD,1,10.8600,10.7900,0.0000,10.4350,10.4100,0.0000
+signsgd_fd,SignSGD-FD,2,10.3000,10.5200,0.0000,10.3900,10.4467,0.0000
+signsgd_fd,SignSGD-FD,3,10.6600,10.7500,0.0000,10.4575,10.5225,0.0000
+signsgd_fd,SignSGD-FD,4,12.2900,12.3700,0.0000,10.8240,10.8920,0.0000
+signsgd_fd,SignSGD-FD,5,16.8100,17.1500,0.0000,12.1840,12.3160,0.0000
+signsgd_fd,SignSGD-FD,6,18.4800,18.7700,0.0000,13.7080,13.9120,0.0000
+signsgd_fd,SignSGD-FD,7,17.2100,18.7300,0.0000,15.0900,15.5540,0.0000
+signsgd_fd,SignSGD-FD,8,16.3600,17.3300,0.0000,16.2300,16.8700,0.0000
+signsgd_fd,SignSGD-FD,9,11.4200,11.4800,0.0000,16.0560,16.6920,0.0000
+signsgd_fd,SignSGD-FD,10,11.5400,11.7800,0.0333,15.0020,15.6180,0.0067
+signsgd_fd,SignSGD-FD,11,16.1800,16.4600,2.8000,14.5420,15.1560,0.5667
+signsgd_fd,SignSGD-FD,12,15.6200,16.7400,11.8000,14.2240,14.7580,2.9267
+signsgd_fd,SignSGD-FD,13,22.9400,25.7600,3.1000,15.5400,16.4440,3.5467
+signsgd_fd,SignSGD-FD,14,23.3000,26.2000,0.0000,17.9160,19.3880,3.5467
+signsgd_fd,SignSGD-FD,15,25.1500,27.8600,1.1000,20.6380,22.6040,3.7600
+signsgd_fd,SignSGD-FD,16,24.5400,26.4500,0.4000,22.3100,24.6020,3.2800
+signsgd_fd,SignSGD-FD,17,20.6500,20.5300,0.4000,23.3160,25.3600,1.0000
+signsgd_fd,SignSGD-FD,18,27.3500,25.6800,0.4333,24.1980,25.3440,0.4667
+signsgd_fd,SignSGD-FD,19,29.3100,28.6900,0.5667,25.4000,25.8420,0.5800
+signsgd_fd,SignSGD-FD,20,34.4700,33.8700,1.8000,27.2640,27.0440,0.7200
+signsgd_fd,SignSGD-FD,21,38.2100,39.5300,2.4667,29.9980,29.6600,1.1333
+signsgd_fd,SignSGD-FD,22,38.8000,38.8400,11.7667,33.6280,33.3220,3.4067
+signsgd_fd,SignSGD-FD,23,36.6300,37.4300,10.7667,35.4840,35.6720,5.4734
+signsgd_fd,SignSGD-FD,24,38.1600,40.1600,0.8000,37.2540,37.9660,5.5200
+signsgd_fd,SignSGD-FD,25,39.5000,39.6300,1.4333,38.2600,39.1180,5.4467
+signsgd_fd,SignSGD-FD,26,42.8100,43.7700,0.5333,39.1800,39.9660,5.0600
+signsgd_fd,SignSGD-FD,27,44.6000,45.9400,12.2333,40.3400,41.3860,5.1533
+signsgd_fd,SignSGD-FD,28,43.7000,43.8600,27.5000,41.7540,42.6720,8.5000
+signsgd_fd,SignSGD-FD,29,43.8600,48.6200,99.9333,42.8940,44.3640,28.3266
+signsgd_fd,SignSGD-FD,30,41.8300,45.8700,100.0000,43.3600,45.6120,48.0400
+signsgd_fd,SignSGD-FD,31,41.0600,44.6500,88.3000,43.0100,45.7880,65.5933
+signsgd_fd,SignSGD-FD,32,43.8400,47.7500,89.2000,42.8580,46.1500,80.9867
+signsgd_fd,SignSGD-FD,33,48.2800,50.4900,30.1000,43.7740,47.4760,81.5067
+signsgd_fd,SignSGD-FD,34,52.6100,55.7700,9.5333,45.5240,48.9060,63.4267
+signsgd_fd,SignSGD-FD,35,53.3000,56.9700,25.9667,47.8180,51.1260,48.6200
+signsgd_fd,SignSGD-FD,36,54.0500,57.8500,66.2000,50.4160,53.7660,44.2000
+signsgd_fd,SignSGD-FD,37,50.7400,59.1000,89.7333,51.7960,56.0360,44.3067
+signsgd_fd,SignSGD-FD,38,47.1700,55.7300,99.9667,51.5740,57.0840,58.2800
+signsgd_fd,SignSGD-FD,39,49.5700,59.0700,99.9333,50.9660,57.7440,76.3600
+signsgd_fd,SignSGD-FD,40,52.6500,61.1600,100.0000,50.8360,58.5820,91.1667
+signsgd_fd,SignSGD-FD,41,53.9600,62.8700,100.0000,50.8180,59.5860,97.9267
+signsgd_fd,SignSGD-FD,42,50.8100,58.8900,100.0000,50.8320,59.5440,99.9800
+signsgd_fd,SignSGD-FD,43,51.2600,59.7800,99.8333,51.6500,60.3540,99.9533
+signsgd_fd,SignSGD-FD,44,51.1700,58.5900,100.0000,51.9700,60.2580,99.9667
+signsgd_fd,SignSGD-FD,45,50.5700,59.7200,100.0000,51.5540,59.9700,99.9667
+signsgd_fd,SignSGD-FD,46,50.2400,60.0000,100.0000,50.8100,59.3960,99.9667
+signsgd_fd,SignSGD-FD,47,54.6700,65.5100,99.9000,51.5820,60.7200,99.9467
+signsgd_fd,SignSGD-FD,48,52.2800,63.5400,99.9000,51.7860,61.4720,99.9600
+signsgd_fd,SignSGD-FD,49,51.1800,60.8900,100.0000,51.7880,61.9320,99.9600
+signsgd_fd,SignSGD-FD,50,52.8000,63.2400,99.6667,52.2340,62.6360,99.8933
+signsgd_fd,SignSGD-FD,51,52.5500,62.7200,100.0000,52.6960,63.1800,99.8933
+signsgd_fd,SignSGD-FD,52,54.7100,65.2000,97.5333,52.7040,63.1180,99.4200
+signsgd_fd,SignSGD-FD,53,55.8700,65.6500,99.9333,53.4220,63.5400,99.4267
+signsgd_fd,SignSGD-FD,54,54.7900,64.6500,99.9333,54.1440,64.2920,99.4133
+signsgd_fd,SignSGD-FD,55,53.5400,62.7300,100.0000,54.2920,64.1900,99.4800
+signsgd_fd,SignSGD-FD,56,59.3500,69.8000,100.0000,55.6520,65.6060,99.4800
+signsgd_fd,SignSGD-FD,57,58.6400,70.1300,100.0000,56.4380,66.5920,99.9733
+signsgd_fd,SignSGD-FD,58,56.4900,68.5000,100.0000,56.5620,67.1620,99.9867
+signsgd_fd,SignSGD-FD,59,51.6800,63.0900,100.0000,55.9400,66.8500,100.0000
+signsgd_fd,SignSGD-FD,60,57.8200,69.3000,100.0000,56.7960,68.1640,100.0000
+signsgd_fd,SignSGD-FD,61,56.0400,67.1800,100.0000,56.1340,67.6400,100.0000
+signsgd_fd,SignSGD-FD,62,56.6200,67.5900,100.0000,55.7300,67.1320,100.0000
+signsgd_fd,SignSGD-FD,63,59.7400,71.1300,100.0000,56.3800,67.6580,100.0000
+signsgd_fd,SignSGD-FD,64,60.7900,71.5500,100.0000,58.2020,69.3500,100.0000
+signsgd_fd,SignSGD-FD,65,61.1100,70.9200,100.0000,58.8600,69.6740,100.0000
+signsgd_fd,SignSGD-FD,66,61.2600,71.5300,100.0000,59.9040,70.5440,100.0000
+signsgd_fd,SignSGD-FD,67,58.8200,68.4900,100.0000,60.3440,70.7240,100.0000
+signsgd_fd,SignSGD-FD,68,59.5900,70.8800,100.0000,60.3140,70.6740,100.0000
+signsgd_fd,SignSGD-FD,69,61.1800,73.0100,100.0000,60.3920,70.9660,100.0000
+signsgd_fd,SignSGD-FD,70,60.3300,73.0000,100.0000,60.2360,71.3820,100.0000
+signsgd_fd,SignSGD-FD,71,61.0200,73.5800,100.0000,60.1880,71.7920,100.0000
+signsgd_fd,SignSGD-FD,72,62.5700,74.8300,100.0000,60.9380,73.0600,100.0000
+signsgd_fd,SignSGD-FD,73,62.3000,73.6800,100.0000,61.4800,73.6200,100.0000
+signsgd_fd,SignSGD-FD,74,63.5800,74.5300,100.0000,61.9600,73.9240,100.0000
+signsgd_fd,SignSGD-FD,75,62.4200,74.3600,100.0000,62.3780,74.1960,100.0000
+signsgd_fd,SignSGD-FD,76,62.7600,73.1900,100.0000,62.7260,74.1180,100.0000
+signsgd_fd,SignSGD-FD,77,61.4800,71.2800,100.0000,62.5080,73.4080,100.0000
+signsgd_fd,SignSGD-FD,78,63.0700,74.0800,100.0000,62.6620,73.4880,100.0000
+signsgd_fd,SignSGD-FD,79,63.7700,75.0100,100.0000,62.7000,73.5840,100.0000
+signsgd_fd,SignSGD-FD,80,64.7100,75.4000,100.0000,63.1580,73.7920,100.0000
+signsgd_fd,SignSGD-FD,81,65.0300,76.8000,100.0000,63.6120,74.5140,100.0000
+signsgd_fd,SignSGD-FD,82,65.6000,77.7100,100.0000,64.4360,75.8000,100.0000
+signsgd_fd,SignSGD-FD,83,64.7900,76.4500,100.0000,64.7800,76.2740,100.0000
+signsgd_fd,SignSGD-FD,84,63.0100,75.5400,100.0000,64.6280,76.3800,100.0000
+signsgd_fd,SignSGD-FD,85,63.3600,76.1200,100.0000,64.3580,76.5240,100.0000
+signsgd_fd,SignSGD-FD,86,66.0300,78.1300,100.0000,64.5580,76.7900,100.0000
+signsgd_fd,SignSGD-FD,87,65.6600,77.3000,100.0000,64.5700,76.7080,100.0000
+signsgd_fd,SignSGD-FD,88,67.7500,80.0400,100.0000,65.1620,77.4260,100.0000
+signsgd_fd,SignSGD-FD,89,68.4400,80.1000,100.0000,66.2480,78.3380,100.0000
+signsgd_fd,SignSGD-FD,90,66.8900,77.7700,100.0000,66.9540,78.6680,100.0000
+signsgd_fd,SignSGD-FD,91,64.7700,76.7600,100.0000,66.7020,78.3940,100.0000
+signsgd_fd,SignSGD-FD,92,62.5200,72.8900,100.0000,66.0740,77.5120,100.0000
+signsgd_fd,SignSGD-FD,93,65.0300,76.3200,100.0000,65.5300,76.7680,100.0000
+signsgd_fd,SignSGD-FD,94,64.9700,76.6100,100.0000,64.8360,76.0700,100.0000
+signsgd_fd,SignSGD-FD,95,64.6700,77.1700,100.0000,64.3920,75.9500,100.0000
+signsgd_fd,SignSGD-FD,96,66.2900,78.9200,100.0000,64.6960,76.3820,100.0000
+signsgd_fd,SignSGD-FD,97,64.0100,76.1900,100.0000,64.9940,77.0420,100.0000
+signsgd_fd,SignSGD-FD,98,64.4000,76.2700,100.0000,64.8680,77.0320,100.0000
+signsgd_fd,SignSGD-FD,99,63.8900,75.8000,100.0000,64.6520,76.8700,100.0000
+signsgd_fd,SignSGD-FD,100,66.5400,78.0300,100.0000,65.0260,77.0420,100.0000
+signsgd_fd,SignSGD-FD,101,65.9600,78.0800,100.0000,64.9600,76.8740,100.0000
+signsgd_fd,SignSGD-FD,102,66.1300,77.5800,100.0000,65.3840,77.1520,100.0000
+signsgd_fd,SignSGD-FD,103,67.3700,79.7800,100.0000,65.9780,77.8540,100.0000
+signsgd_fd,SignSGD-FD,104,68.8700,80.5600,100.0000,66.9740,78.8060,100.0000
+signsgd_fd,SignSGD-FD,105,65.9600,77.0400,100.0000,66.8580,78.6080,100.0000
+signsgd_fd,SignSGD-FD,106,67.9700,78.7200,100.0000,67.2600,78.7360,100.0000
+signsgd_fd,SignSGD-FD,107,67.9400,79.5800,100.0000,67.6220,79.1360,100.0000
+signsgd_fd,SignSGD-FD,108,68.8600,80.5300,100.0000,67.9200,79.2860,100.0000
+signsgd_fd,SignSGD-FD,109,69.6800,81.5100,100.0000,68.0820,79.4760,100.0000
+signsgd_fd,SignSGD-FD,110,68.6800,80.7200,100.0000,68.6260,80.2120,100.0000
+signsgd_fd,SignSGD-FD,111,68.6700,81.1600,100.0000,68.7660,80.7000,100.0000
+signsgd_fd,SignSGD-FD,112,68.2900,80.7600,100.0000,68.8360,80.9360,100.0000
+signsgd_fd,SignSGD-FD,113,66.9400,79.3000,100.0000,68.4520,80.6900,100.0000
+signsgd_fd,SignSGD-FD,114,67.7400,80.1700,100.0000,68.0640,80.4220,100.0000
+signsgd_fd,SignSGD-FD,115,69.3800,81.8800,100.0000,68.2040,80.6540,100.0000
+signsgd_fd,SignSGD-FD,116,69.8600,81.5800,100.0000,68.4420,80.7380,100.0000
+signsgd_fd,SignSGD-FD,117,67.9800,80.2400,100.0000,68.3800,80.6340,100.0000
+signsgd_fd,SignSGD-FD,118,69.8600,81.9100,100.0000,68.9640,81.1560,100.0000
+signsgd_fd,SignSGD-FD,119,69.1000,81.3800,100.0000,69.2360,81.3980,100.0000
+signsgd_fd,SignSGD-FD,120,70.3700,82.2100,100.0000,69.4340,81.4640,100.0000
+signsgd_fd,SignSGD-FD,121,70.2100,82.6400,100.0000,69.5040,81.6760,100.0000
+signsgd_fd,SignSGD-FD,122,69.2800,80.4500,100.0000,69.7640,81.7180,100.0000
+signsgd_fd,SignSGD-FD,123,69.4700,81.1800,100.0000,69.6860,81.5720,100.0000
+signsgd_fd,SignSGD-FD,124,69.8600,81.8700,100.0000,69.8380,81.6700,100.0000
+signsgd_fd,SignSGD-FD,125,70.5700,82.8300,100.0000,69.8780,81.7940,100.0000
+signsgd_fd,SignSGD-FD,126,68.2300,81.0200,100.0000,69.4820,81.4700,100.0000
+signsgd_fd,SignSGD-FD,127,69.8800,82.4800,100.0000,69.6020,81.8760,100.0000
+signsgd_fd,SignSGD-FD,128,67.9600,81.1400,100.0000,69.3000,81.8680,100.0000
+signsgd_fd,SignSGD-FD,129,70.0000,82.6000,100.0000,69.3280,82.0140,100.0000
+signsgd_fd,SignSGD-FD,130,69.3200,81.2000,100.0000,69.0780,81.6880,100.0000
+signsgd_fd,SignSGD-FD,131,69.3300,81.4600,100.0000,69.2980,81.7760,100.0000
+signsgd_fd,SignSGD-FD,132,69.9900,82.5400,100.0000,69.3200,81.7880,100.0000
+signsgd_fd,SignSGD-FD,133,69.3700,81.8300,100.0000,69.6020,81.9260,100.0000
+signsgd_fd,SignSGD-FD,134,69.9200,82.5700,100.0000,69.5860,81.9200,100.0000
+signsgd_fd,SignSGD-FD,135,69.9100,82.5200,100.0000,69.7040,82.1840,100.0000
+signsgd_fd,SignSGD-FD,136,69.7100,81.6300,100.0000,69.7800,82.2180,100.0000
+signsgd_fd,SignSGD-FD,137,69.7300,81.7400,100.0000,69.7280,82.0580,100.0000
+signsgd_fd,SignSGD-FD,138,69.5900,81.3700,100.0000,69.7720,81.9660,100.0000
+signsgd_fd,SignSGD-FD,139,70.0700,82.7300,100.0000,69.8020,81.9980,100.0000
+signsgd_fd,SignSGD-FD,140,69.4600,81.1800,100.0000,69.7120,81.7300,100.0000
+signsgd_fd,SignSGD-FD,141,69.9600,81.8300,100.0000,69.7620,81.7700,100.0000
+signsgd_fd,SignSGD-FD,142,68.7500,81.5000,100.0000,69.5660,81.7220,100.0000
+signsgd_fd,SignSGD-FD,143,68.8500,81.1500,100.0000,69.4180,81.6780,100.0000
+signsgd_fd,SignSGD-FD,144,69.1100,81.6900,100.0000,69.2260,81.4700,100.0000
+signsgd_fd,SignSGD-FD,145,69.7200,82.1500,100.0000,69.2780,81.6640,100.0000
+signsgd_fd,SignSGD-FD,146,69.8000,82.3800,100.0000,69.2460,81.7740,100.0000
+signsgd_fd,SignSGD-FD,147,70.7300,82.1800,100.0000,69.6420,81.9100,100.0000
+signsgd_fd,SignSGD-FD,148,70.5600,82.1200,100.0000,69.9840,82.1040,100.0000
+signsgd_fd,SignSGD-FD,149,70.3700,82.1100,100.0000,70.2360,82.1880,100.0000
+signsgd_fd,SignSGD-FD,150,71.2800,83.0300,100.0000,70.5480,82.3640,100.0000
+signsgd_fd,SignSGD-FD,151,70.9400,82.9700,100.0000,70.7760,82.4820,100.0000
+signsgd_fd,SignSGD-FD,152,69.5300,81.8900,100.0000,70.5360,82.4240,100.0000
+signsgd_fd,SignSGD-FD,153,70.6500,83.3200,100.0000,70.5540,82.6640,100.0000
+signsgd_fd,SignSGD-FD,154,70.7900,82.7700,100.0000,70.6380,82.7960,100.0000
+signsgd_fd,SignSGD-FD,155,71.0900,83.4900,100.0000,70.6000,82.8880,100.0000
+signsgd_fd,SignSGD-FD,156,69.9100,82.9100,100.0000,70.3940,82.8760,100.0000
+signsgd_fd,SignSGD-FD,157,69.7100,82.4900,100.0000,70.4300,82.9960,100.0000
+signsgd_fd,SignSGD-FD,158,70.3200,82.7100,100.0000,70.3640,82.8740,100.0000
+signsgd_fd,SignSGD-FD,159,70.2800,82.8300,100.0000,70.2620,82.8860,100.0000
+signsgd_fd,SignSGD-FD,160,70.7900,83.1400,100.0000,70.2020,82.8160,100.0000
+signsgd_fd,SignSGD-FD,161,71.2400,83.1000,100.0000,70.4680,82.8540,100.0000
+signsgd_fd,SignSGD-FD,162,70.3100,82.1700,100.0000,70.5880,82.7900,100.0000
+signsgd_fd,SignSGD-FD,163,69.8200,82.3800,100.0000,70.4880,82.7240,100.0000
+signsgd_fd,SignSGD-FD,164,70.0400,82.8600,100.0000,70.4400,82.7300,100.0000
+signsgd_fd,SignSGD-FD,165,70.5700,83.4100,100.0000,70.3960,82.7840,100.0000
+signsgd_fd,SignSGD-FD,166,71.2400,83.3300,100.0000,70.3960,82.8300,100.0000
+signsgd_fd,SignSGD-FD,167,70.1600,82.0200,100.0000,70.3660,82.8000,100.0000
+signsgd_fd,SignSGD-FD,168,70.3800,82.8500,100.0000,70.4780,82.8940,100.0000
+signsgd_fd,SignSGD-FD,169,70.7800,83.1700,100.0000,70.6260,82.9560,100.0000
+signsgd_fd,SignSGD-FD,170,71.1200,83.5200,100.0000,70.7360,82.9780,100.0000
+signsgd_fd,SignSGD-FD,171,71.1500,83.3600,100.0000,70.7180,82.9840,100.0000
+signsgd_fd,SignSGD-FD,172,70.9000,82.9000,100.0000,70.8660,83.1600,100.0000
+signsgd_fd,SignSGD-FD,173,70.1000,81.6800,100.0000,70.8100,82.9260,100.0000
+signsgd_fd,SignSGD-FD,174,71.0200,83.5000,100.0000,70.8580,82.9920,100.0000
+signsgd_fd,SignSGD-FD,175,71.1300,83.2300,100.0000,70.8600,82.9340,100.0000
+signsgd_fd,SignSGD-FD,176,71.0600,82.8700,100.0000,70.8420,82.8360,100.0000
+signsgd_fd,SignSGD-FD,177,71.1500,83.3300,100.0000,70.8920,82.9220,100.0000
+signsgd_fd,SignSGD-FD,178,71.2100,82.5500,100.0000,71.1140,83.0960,100.0000
+signsgd_fd,SignSGD-FD,179,71.1800,83.1900,100.0000,71.1460,83.0340,100.0000
+signsgd_fd,SignSGD-FD,180,70.5200,83.0600,100.0000,71.0240,83.0000,100.0000
+signsgd_fd,SignSGD-FD,181,71.4000,83.3200,100.0000,71.0920,83.0900,100.0000
+signsgd_fd,SignSGD-FD,182,70.7000,83.0200,100.0000,71.0020,83.0280,100.0000
+signsgd_fd,SignSGD-FD,183,71.5800,83.6700,100.0000,71.0760,83.2520,100.0000
+signsgd_fd,SignSGD-FD,184,71.1700,83.7200,100.0000,71.0740,83.3580,100.0000
+signsgd_fd,SignSGD-FD,185,71.4000,83.6000,100.0000,71.2500,83.4660,100.0000
+signsgd_fd,SignSGD-FD,186,70.8500,83.1600,100.0000,71.1400,83.4340,100.0000
+signsgd_fd,SignSGD-FD,187,70.9400,83.7500,100.0000,71.1880,83.5800,100.0000
+signsgd_fd,SignSGD-FD,188,70.5600,83.4900,100.0000,70.9840,83.5440,100.0000
+signsgd_fd,SignSGD-FD,189,71.4900,83.6300,100.0000,71.0480,83.5260,100.0000
+signsgd_fd,SignSGD-FD,190,70.6700,83.0300,100.0000,70.9020,83.4120,100.0000
+signsgd_fd,SignSGD-FD,191,70.8200,83.2600,100.0000,70.8960,83.4320,100.0000
+signsgd_fd,SignSGD-FD,192,71.5700,83.5000,100.0000,71.0220,83.3820,100.0000
+signsgd_fd,SignSGD-FD,193,70.7100,83.3100,100.0000,71.0520,83.3460,100.0000
+signsgd_fd,SignSGD-FD,194,71.0000,83.2000,100.0000,70.9540,83.2600,100.0000
+signsgd_fd,SignSGD-FD,195,70.9000,83.1600,100.0000,71.0000,83.2860,100.0000
+signsgd_fd,SignSGD-FD,196,70.9800,83.7000,100.0000,71.0320,83.3740,100.0000
+signsgd_fd,SignSGD-FD,197,71.1500,83.4800,100.0000,70.9480,83.3700,100.0000
+signsgd_fd,SignSGD-FD,198,71.1300,83.4800,100.0000,71.0320,83.4040,100.0000
+signsgd_fd,SignSGD-FD,199,71.5100,83.7200,100.0000,71.1340,83.5080,100.0000
+signsgd_fd,SignSGD-FD,200,71.7500,83.8900,100.0000,71.3040,83.6540,100.0000
+signsgd_fd,SignSGD-FD,201,71.5600,83.8600,100.0000,71.4200,83.6860,100.0000
+signsgd_fd,SignSGD-FD,202,71.5100,83.7900,100.0000,71.4920,83.7480,100.0000
+signsgd_fd,SignSGD-FD,203,71.2000,83.7700,100.0000,71.5060,83.8060,100.0000
+signsgd_fd,SignSGD-FD,204,70.6300,83.2300,100.0000,71.3300,83.7080,100.0000
+signsgd_fd,SignSGD-FD,205,71.1900,83.8700,100.0000,71.2180,83.7040,100.0000
+signsgd_fd,SignSGD-FD,206,71.3400,84.0100,100.0000,71.1740,83.7340,100.0000
+signsgd_fd,SignSGD-FD,207,70.9200,83.3100,100.0000,71.0560,83.6380,100.0000
+signsgd_fd,SignSGD-FD,208,71.1800,83.7300,100.0000,71.0520,83.6300,100.0000
+signsgd_fd,SignSGD-FD,209,71.3600,83.6700,100.0000,71.1980,83.7180,100.0000
+signsgd_fd,SignSGD-FD,210,71.4200,83.7100,100.0000,71.2440,83.6860,100.0000
+signsgd_fd,SignSGD-FD,211,70.4900,82.9900,100.0000,71.0740,83.4820,100.0000
+signsgd_fd,SignSGD-FD,212,71.0200,83.1900,100.0000,71.0940,83.4580,100.0000
+signsgd_fd,SignSGD-FD,213,71.2600,83.6900,100.0000,71.1100,83.4500,100.0000
+signsgd_fd,SignSGD-FD,214,71.1000,83.7700,100.0000,71.0580,83.4700,100.0000
+signsgd_fd,SignSGD-FD,215,70.9100,83.3700,100.0000,70.9560,83.4020,100.0000
+signsgd_fd,SignSGD-FD,216,71.2600,83.8300,100.0000,71.1100,83.5700,100.0000
+signsgd_fd,SignSGD-FD,217,70.7700,83.1800,100.0000,71.0600,83.5680,100.0000
+signsgd_fd,SignSGD-FD,218,71.1000,83.5600,100.0000,71.0280,83.5420,100.0000
+signsgd_fd,SignSGD-FD,219,70.8200,83.2700,100.0000,70.9720,83.4420,100.0000
+signsgd_fd,SignSGD-FD,220,71.1700,83.7000,100.0000,71.0240,83.5080,100.0000
+saga_mv,SAGA+MV,0,10.0100,10.0300,0.0000,10.0100,10.0300,0.0000
+saga_mv,SAGA+MV,1,10.1700,10.1000,0.0000,10.0900,10.0650,0.0000
+saga_mv,SAGA+MV,2,10.3300,10.5100,0.0000,10.1700,10.2133,0.0000
+saga_mv,SAGA+MV,3,10.0400,10.0400,0.0000,10.1375,10.1700,0.0000
+saga_mv,SAGA+MV,4,10.2200,10.2200,0.0000,10.1540,10.1800,0.0000
+saga_mv,SAGA+MV,5,12.4500,12.5000,0.0000,10.6420,10.6740,0.0000
+saga_mv,SAGA+MV,6,13.7900,13.8300,0.0000,11.3660,11.4200,0.0000
+saga_mv,SAGA+MV,7,12.8500,12.8600,0.0000,11.8700,11.8900,0.0000
+saga_mv,SAGA+MV,8,12.7700,12.4000,0.0000,12.4160,12.3620,0.0000
+saga_mv,SAGA+MV,9,12.5900,12.1300,0.0000,12.8900,12.7440,0.0000
+saga_mv,SAGA+MV,10,12.2000,12.3900,0.4667,12.8400,12.7220,0.0933
+saga_mv,SAGA+MV,11,10.1800,10.1800,0.0000,12.1180,11.9920,0.0933
+saga_mv,SAGA+MV,12,11.9600,11.8400,0.0000,11.9400,11.7880,0.0933
+saga_mv,SAGA+MV,13,12.4600,13.1600,2.0333,11.8780,11.9400,0.5000
+saga_mv,SAGA+MV,14,12.9800,12.0500,0.0333,11.9560,11.9240,0.5067
+saga_mv,SAGA+MV,15,12.6700,11.6300,3.4333,12.0500,11.7720,1.1000
+saga_mv,SAGA+MV,16,10.8600,10.5900,3.3333,12.1860,11.8540,1.7666
+saga_mv,SAGA+MV,17,10.7600,10.5000,0.0000,11.9460,11.5860,1.7666
+saga_mv,SAGA+MV,18,11.8200,12.0200,0.1333,11.8180,11.3580,1.3866
+saga_mv,SAGA+MV,19,15.4200,16.4500,8.8667,12.3060,12.2380,3.1533
+saga_mv,SAGA+MV,20,13.2500,15.4000,15.2667,12.4220,12.9920,5.5200
+saga_mv,SAGA+MV,21,14.1200,15.1400,10.2333,13.0740,13.9020,6.9000
+saga_mv,SAGA+MV,22,15.9300,19.5400,22.9000,14.1080,15.7100,11.4800
+saga_mv,SAGA+MV,23,14.6500,18.3800,0.0333,14.6740,16.9820,11.4600
+saga_mv,SAGA+MV,24,14.1800,15.8400,19.4667,14.4260,16.8600,13.5800
+saga_mv,SAGA+MV,25,21.0600,24.4700,0.3667,15.9880,18.6740,10.6000
+saga_mv,SAGA+MV,26,18.2100,21.5900,62.7000,16.8060,19.9640,21.0933
+saga_mv,SAGA+MV,27,22.1800,25.2500,65.7333,18.0560,21.1060,29.6600
+saga_mv,SAGA+MV,28,23.8300,27.5500,60.6333,19.8920,22.9400,41.7800
+saga_mv,SAGA+MV,29,31.2500,35.8300,26.8667,23.3060,26.9380,43.2600
+saga_mv,SAGA+MV,30,29.3700,33.4400,2.5000,24.9680,28.7320,43.6867
+saga_mv,SAGA+MV,31,30.4000,33.5200,56.4000,27.4060,31.1180,42.4267
+saga_mv,SAGA+MV,32,31.9800,35.0600,64.2000,29.3660,33.0800,42.1200
+saga_mv,SAGA+MV,33,30.3400,33.5500,69.6667,30.6680,34.2800,43.9267
+saga_mv,SAGA+MV,34,33.8600,37.5000,73.8000,31.1900,34.6140,53.3133
+saga_mv,SAGA+MV,35,29.6600,33.2500,83.8333,31.2480,34.5760,69.5800
+saga_mv,SAGA+MV,36,31.7700,35.6000,98.9333,31.5220,34.9920,78.0867
+saga_mv,SAGA+MV,37,35.6200,39.7200,99.3333,32.2500,35.9240,85.1133
+saga_mv,SAGA+MV,38,40.4600,45.7700,97.9000,34.2740,38.3680,90.7600
+saga_mv,SAGA+MV,39,39.7400,44.8100,99.4000,35.4500,39.8300,95.8800
+saga_mv,SAGA+MV,40,42.9000,48.0700,92.0000,38.0980,42.7940,97.5133
+saga_mv,SAGA+MV,41,42.6900,47.4200,97.8000,40.2820,45.1580,97.2867
+saga_mv,SAGA+MV,42,43.2000,48.2300,98.5667,41.7980,46.8600,97.1333
+saga_mv,SAGA+MV,43,43.5600,48.7200,99.6667,42.4180,47.4500,97.4867
+saga_mv,SAGA+MV,44,45.4000,50.7200,99.9333,43.5500,48.6320,97.5933
+saga_mv,SAGA+MV,45,45.4000,51.2600,100.0000,44.0500,49.2700,99.1933
+saga_mv,SAGA+MV,46,45.6600,51.6100,100.0000,44.6440,50.1080,99.6333
+saga_mv,SAGA+MV,47,46.7400,51.9000,100.0000,45.3520,50.8420,99.9200
+saga_mv,SAGA+MV,48,45.9000,51.6500,99.8667,45.8200,51.4280,99.9600
+saga_mv,SAGA+MV,49,47.2400,53.9100,100.0000,46.1880,52.0660,99.9733
+saga_mv,SAGA+MV,50,47.0800,53.9100,99.8667,46.5240,52.5960,99.9467
+saga_mv,SAGA+MV,51,49.0300,56.3200,100.0000,47.1980,53.5380,99.9467
+saga_mv,SAGA+MV,52,50.3700,57.9400,100.0000,47.9240,54.7460,99.9467
+saga_mv,SAGA+MV,53,51.8500,60.1400,100.0000,49.1140,56.4440,99.9733
+saga_mv,SAGA+MV,54,51.1100,59.3800,100.0000,49.8880,57.5380,99.9733
+saga_mv,SAGA+MV,55,51.6500,59.3900,100.0000,50.8020,58.6340,100.0000
+saga_mv,SAGA+MV,56,51.1200,59.0600,99.9667,51.2200,59.1820,99.9933
+saga_mv,SAGA+MV,57,52.5500,61.1300,100.0000,51.6560,59.8200,99.9933
+saga_mv,SAGA+MV,58,53.8400,62.4600,100.0000,52.0540,60.2840,99.9933
+saga_mv,SAGA+MV,59,52.3900,60.6000,100.0000,52.3100,60.5280,99.9933
+saga_mv,SAGA+MV,60,55.5400,63.7700,100.0000,53.0880,61.4040,99.9933
+saga_mv,SAGA+MV,61,55.0600,63.5700,100.0000,53.8760,62.3060,100.0000
+saga_mv,SAGA+MV,62,57.9500,66.6700,100.0000,54.9560,63.4140,100.0000
+saga_mv,SAGA+MV,63,58.0600,67.1500,100.0000,55.8000,64.3520,100.0000
+saga_mv,SAGA+MV,64,56.7400,66.0300,100.0000,56.6700,65.4380,100.0000
+saga_mv,SAGA+MV,65,58.0800,67.7000,100.0000,57.1780,66.2240,100.0000
+saga_mv,SAGA+MV,66,57.3900,66.9900,100.0000,57.6440,66.9080,100.0000
+saga_mv,SAGA+MV,67,54.9700,64.4500,100.0000,57.0480,66.4640,100.0000
+saga_mv,SAGA+MV,68,56.2300,66.6600,100.0000,56.6820,66.3660,100.0000
+saga_mv,SAGA+MV,69,57.4700,67.2900,100.0000,56.8280,66.6180,100.0000
+saga_mv,SAGA+MV,70,58.2500,68.6000,100.0000,56.8620,66.7980,100.0000
+saga_mv,SAGA+MV,71,58.8600,68.8800,100.0000,57.1560,67.1760,100.0000
+saga_mv,SAGA+MV,72,60.6900,70.9400,100.0000,58.3000,68.4740,100.0000
+saga_mv,SAGA+MV,73,61.6200,72.4300,100.0000,59.3780,69.6280,100.0000
+saga_mv,SAGA+MV,74,62.6100,73.2400,100.0000,60.4060,70.8180,100.0000
+saga_mv,SAGA+MV,75,61.7700,72.0000,100.0000,61.1100,71.4980,100.0000
+saga_mv,SAGA+MV,76,62.1700,72.8700,100.0000,61.7720,72.2960,100.0000
+saga_mv,SAGA+MV,77,62.5500,73.6500,100.0000,62.1440,72.8380,100.0000
+saga_mv,SAGA+MV,78,60.4800,71.2500,100.0000,61.9160,72.6020,100.0000
+saga_mv,SAGA+MV,79,63.2000,74.3400,100.0000,62.0340,72.8220,100.0000
+saga_mv,SAGA+MV,80,62.6700,73.7200,100.0000,62.2140,73.1660,100.0000
+saga_mv,SAGA+MV,81,62.9500,73.9800,100.0000,62.3700,73.3880,100.0000
+saga_mv,SAGA+MV,82,63.3200,74.4500,100.0000,62.5240,73.5480,100.0000
+saga_mv,SAGA+MV,83,60.6400,72.5200,100.0000,62.5560,73.8020,100.0000
+saga_mv,SAGA+MV,84,61.2300,72.6700,100.0000,62.1620,73.4680,100.0000
+saga_mv,SAGA+MV,85,62.4300,73.8500,100.0000,62.1140,73.4940,100.0000
+saga_mv,SAGA+MV,86,62.6000,74.1000,100.0000,62.0440,73.5180,100.0000
+saga_mv,SAGA+MV,87,64.5300,75.3800,100.0000,62.2860,73.7040,100.0000
+saga_mv,SAGA+MV,88,64.9300,76.4900,100.0000,63.1440,74.4980,100.0000
+saga_mv,SAGA+MV,89,64.6800,75.7300,100.0000,63.8340,75.1100,100.0000
+saga_mv,SAGA+MV,90,65.4000,76.0200,100.0000,64.4280,75.5440,100.0000
+saga_mv,SAGA+MV,91,66.4100,77.2300,100.0000,65.1900,76.1700,100.0000
+saga_mv,SAGA+MV,92,64.9900,75.8700,100.0000,65.2820,76.2680,100.0000
+saga_mv,SAGA+MV,93,64.4300,76.2700,100.0000,65.1820,76.2240,100.0000
+saga_mv,SAGA+MV,94,64.9400,76.3400,100.0000,65.2340,76.3460,100.0000
+saga_mv,SAGA+MV,95,65.7100,76.6300,100.0000,65.2960,76.4680,100.0000
+saga_mv,SAGA+MV,96,65.4900,76.8400,100.0000,65.1120,76.3900,100.0000
+saga_mv,SAGA+MV,97,65.9900,76.9800,100.0000,65.3120,76.6120,100.0000
+saga_mv,SAGA+MV,98,65.3900,76.9900,100.0000,65.5040,76.7560,100.0000
+saga_mv,SAGA+MV,99,64.3700,76.3700,100.0000,65.3900,76.7620,100.0000
+saga_mv,SAGA+MV,100,65.6700,77.5700,100.0000,65.3820,76.9500,100.0000
+saga_mv,SAGA+MV,101,65.9500,78.0200,100.0000,65.4740,77.1860,100.0000
+saga_mv,SAGA+MV,102,65.9500,77.6000,100.0000,65.4660,77.3100,100.0000
+saga_mv,SAGA+MV,103,66.8600,78.5200,100.0000,65.7600,77.6160,100.0000
+saga_mv,SAGA+MV,104,66.5400,78.7000,100.0000,66.1940,78.0820,100.0000
+saga_mv,SAGA+MV,105,66.2800,77.8800,100.0000,66.3160,78.1440,100.0000
+saga_mv,SAGA+MV,106,65.4500,77.0400,100.0000,66.2160,77.9480,100.0000
+saga_mv,SAGA+MV,107,66.1000,77.8400,100.0000,66.2460,77.9960,100.0000
+saga_mv,SAGA+MV,108,67.0900,78.8500,100.0000,66.2920,78.0620,100.0000
+saga_mv,SAGA+MV,109,67.6200,79.4700,100.0000,66.5080,78.2160,100.0000
+saga_mv,SAGA+MV,110,67.5800,79.5400,100.0000,66.7680,78.5480,100.0000
+saga_mv,SAGA+MV,111,68.0500,79.8300,100.0000,67.2880,79.1060,100.0000
+saga_mv,SAGA+MV,112,67.2400,79.1800,100.0000,67.5160,79.3740,100.0000
+saga_mv,SAGA+MV,113,67.3000,79.5100,100.0000,67.5580,79.5060,100.0000
+saga_mv,SAGA+MV,114,67.0600,79.0200,100.0000,67.4460,79.4160,100.0000
+saga_mv,SAGA+MV,115,68.1100,79.9000,100.0000,67.5520,79.4880,100.0000
+saga_mv,SAGA+MV,116,68.6000,80.6800,100.0000,67.6620,79.6580,100.0000
+saga_mv,SAGA+MV,117,68.2700,80.2100,100.0000,67.8680,79.8640,100.0000
+saga_mv,SAGA+MV,118,68.7500,80.8800,100.0000,68.1580,80.1380,100.0000
+saga_mv,SAGA+MV,119,68.8600,80.8400,100.0000,68.5180,80.5020,100.0000
+saga_mv,SAGA+MV,120,68.5900,80.3200,100.0000,68.6140,80.5860,100.0000
+saga_mv,SAGA+MV,121,68.4200,80.5000,100.0000,68.5780,80.5500,100.0000
+saga_mv,SAGA+MV,122,68.2200,79.9600,100.0000,68.5680,80.5000,100.0000
+saga_mv,SAGA+MV,123,68.3800,80.4100,100.0000,68.4940,80.4060,100.0000
+saga_mv,SAGA+MV,124,67.6700,79.7900,100.0000,68.2560,80.1960,100.0000
+saga_mv,SAGA+MV,125,68.6300,80.9500,100.0000,68.2640,80.3220,100.0000
+saga_mv,SAGA+MV,126,68.5700,80.5700,100.0000,68.2940,80.3360,100.0000
+saga_mv,SAGA+MV,127,69.1500,81.4300,100.0000,68.4800,80.6300,100.0000
+saga_mv,SAGA+MV,128,69.0500,81.1600,100.0000,68.6140,80.7800,100.0000
+saga_mv,SAGA+MV,129,68.5600,80.6200,100.0000,68.7920,80.9460,100.0000
+saga_mv,SAGA+MV,130,68.9900,81.1000,100.0000,68.8640,80.9760,100.0000
+saga_mv,SAGA+MV,131,69.0600,80.8900,100.0000,68.9620,81.0400,100.0000
+saga_mv,SAGA+MV,132,69.0100,81.2300,100.0000,68.9340,81.0000,100.0000
+saga_mv,SAGA+MV,133,68.9500,80.9200,100.0000,68.9140,80.9520,100.0000
+saga_mv,SAGA+MV,134,69.4000,81.2500,100.0000,69.0820,81.0780,100.0000
+saga_mv,SAGA+MV,135,69.1100,81.2200,100.0000,69.1060,81.1020,100.0000
+saga_mv,SAGA+MV,136,68.8200,81.0000,100.0000,69.0580,81.1240,100.0000
+saga_mv,SAGA+MV,137,69.7800,81.8400,100.0000,69.2120,81.2460,100.0000
+saga_mv,SAGA+MV,138,69.3800,81.8000,100.0000,69.2980,81.4220,100.0000
+saga_mv,SAGA+MV,139,69.6600,81.9000,100.0000,69.3500,81.5520,100.0000
+saga_mv,SAGA+MV,140,69.9400,82.0900,100.0000,69.5160,81.7260,100.0000
+saga_mv,SAGA+MV,141,69.8700,81.8100,100.0000,69.7260,81.8880,100.0000
+saga_mv,SAGA+MV,142,69.5900,81.5500,100.0000,69.6880,81.8300,100.0000
+saga_mv,SAGA+MV,143,69.3900,81.5400,100.0000,69.6900,81.7780,100.0000
+saga_mv,SAGA+MV,144,69.1600,81.3000,100.0000,69.5900,81.6580,100.0000
+saga_mv,SAGA+MV,145,69.5200,81.5200,100.0000,69.5060,81.5440,100.0000
+saga_mv,SAGA+MV,146,69.7400,81.9700,100.0000,69.4800,81.5760,100.0000
+saga_mv,SAGA+MV,147,69.9600,82.1900,100.0000,69.5540,81.7040,100.0000
+saga_mv,SAGA+MV,148,69.5400,81.7700,100.0000,69.5840,81.7500,100.0000
+saga_mv,SAGA+MV,149,69.6300,82.1100,100.0000,69.6780,81.9120,100.0000
+saga_mv,SAGA+MV,150,69.8100,82.1100,100.0000,69.7360,82.0300,100.0000
+saga_mv,SAGA+MV,151,69.9100,81.9300,100.0000,69.7700,82.0220,100.0000
+saga_mv,SAGA+MV,152,69.9400,82.2200,100.0000,69.7660,82.0280,100.0000
+saga_mv,SAGA+MV,153,69.9300,81.8700,100.0000,69.8440,82.0480,100.0000
+saga_mv,SAGA+MV,154,70.0300,82.0800,100.0000,69.9240,82.0420,100.0000
+saga_mv,SAGA+MV,155,69.9300,82.0000,100.0000,69.9480,82.0200,100.0000
+saga_mv,SAGA+MV,156,69.5300,81.5500,100.0000,69.8720,81.9440,100.0000
+saga_mv,SAGA+MV,157,70.2100,82.2600,100.0000,69.9260,81.9520,100.0000
+saga_mv,SAGA+MV,158,70.1600,82.3000,100.0000,69.9720,82.0380,100.0000
+saga_mv,SAGA+MV,159,69.9600,82.2200,100.0000,69.9580,82.0660,100.0000
+saga_mv,SAGA+MV,160,70.0200,82.2700,100.0000,69.9760,82.1200,100.0000
+saga_mv,SAGA+MV,161,70.1400,82.0200,100.0000,70.0980,82.2140,100.0000
+saga_mv,SAGA+MV,162,69.9500,82.1900,100.0000,70.0460,82.2000,100.0000
+saga_mv,SAGA+MV,163,69.8400,82.0900,100.0000,69.9820,82.1580,100.0000
+saga_mv,SAGA+MV,164,70.1900,82.4100,100.0000,70.0280,82.1960,100.0000
+saga_mv,SAGA+MV,165,70.0600,82.0600,100.0000,70.0360,82.1540,100.0000
+saga_mv,SAGA+MV,166,69.9900,82.1100,100.0000,70.0060,82.1720,100.0000
+saga_mv,SAGA+MV,167,70.1300,82.1000,100.0000,70.0420,82.1540,100.0000
+saga_mv,SAGA+MV,168,69.9600,81.8500,100.0000,70.0660,82.1060,100.0000
+saga_mv,SAGA+MV,169,70.0600,82.3500,100.0000,70.0400,82.0940,100.0000
+saga_mv,SAGA+MV,170,70.3200,82.4700,100.0000,70.0920,82.1760,100.0000
+saga_mv,SAGA+MV,171,70.4100,82.5500,100.0000,70.1760,82.2640,100.0000
+saga_mv,SAGA+MV,172,70.5900,82.6400,100.0000,70.2680,82.3720,100.0000
+saga_mv,SAGA+MV,173,70.4200,82.5500,100.0000,70.3600,82.5120,100.0000
+saga_mv,SAGA+MV,174,70.5800,82.7400,100.0000,70.4640,82.5900,100.0000
+saga_mv,SAGA+MV,175,70.4000,82.5800,100.0000,70.4800,82.6120,100.0000
+saga_mv,SAGA+MV,176,70.4500,82.5500,100.0000,70.4880,82.6120,100.0000
+saga_mv,SAGA+MV,177,70.3600,82.5200,100.0000,70.4420,82.5880,100.0000
+saga_mv,SAGA+MV,178,70.1000,82.3300,100.0000,70.3780,82.5440,100.0000
+saga_mv,SAGA+MV,179,70.1400,82.3800,100.0000,70.2900,82.4720,100.0000
+saga_mv,SAGA+MV,180,70.1000,82.2800,100.0000,70.2300,82.4120,100.0000
+saga_mv,SAGA+MV,181,70.2500,82.3800,100.0000,70.1900,82.3780,100.0000
+saga_mv,SAGA+MV,182,70.2200,82.3800,100.0000,70.1620,82.3500,100.0000
+saga_mv,SAGA+MV,183,70.4200,82.4900,100.0000,70.2260,82.3820,100.0000
+saga_mv,SAGA+MV,184,70.4400,82.5400,100.0000,70.2860,82.4140,100.0000
+saga_mv,SAGA+MV,185,70.3100,82.5300,100.0000,70.3280,82.4640,100.0000
+saga_mv,SAGA+MV,186,70.4200,82.5500,100.0000,70.3620,82.4980,100.0000
+saga_mv,SAGA+MV,187,70.4900,82.5600,100.0000,70.4160,82.5340,100.0000
+saga_mv,SAGA+MV,188,70.5200,82.6400,100.0000,70.4360,82.5640,100.0000
+saga_mv,SAGA+MV,189,70.4200,82.6100,100.0000,70.4320,82.5780,100.0000
+saga_mv,SAGA+MV,190,70.5800,82.6700,100.0000,70.4860,82.6060,100.0000
+saga_mv,SAGA+MV,191,70.5300,82.7800,100.0000,70.5080,82.6520,100.0000
+saga_mv,SAGA+MV,192,70.4600,82.7500,100.0000,70.5020,82.6900,100.0000
+saga_mv,SAGA+MV,193,70.4700,82.7500,100.0000,70.4920,82.7120,100.0000
+saga_mv,SAGA+MV,194,70.4700,82.7200,100.0000,70.5020,82.7340,100.0000
+saga_mv,SAGA+MV,195,70.4000,82.6300,100.0000,70.4660,82.7260,100.0000
+saga_mv,SAGA+MV,196,70.4400,82.7000,100.0000,70.4480,82.7100,100.0000
+saga_mv,SAGA+MV,197,70.4000,82.7100,100.0000,70.4360,82.7020,100.0000
+saga_mv,SAGA+MV,198,70.3900,82.7000,100.0000,70.4200,82.6920,100.0000
+saga_mv,SAGA+MV,199,70.3400,82.6500,100.0000,70.3940,82.6780,100.0000
+saga_mv,SAGA+MV,200,70.5200,82.8300,100.0000,70.4180,82.7180,100.0000
+saga_mv,SAGA+MV,201,70.3200,82.6300,100.0000,70.3940,82.7040,100.0000
+saga_mv,SAGA+MV,202,70.4400,82.7800,100.0000,70.4020,82.7180,100.0000
+saga_mv,SAGA+MV,203,70.4400,82.8100,100.0000,70.4120,82.7400,100.0000
+saga_mv,SAGA+MV,204,70.4600,82.8200,100.0000,70.4360,82.7740,100.0000
+saga_mv,SAGA+MV,205,70.4500,82.7700,100.0000,70.4220,82.7620,100.0000
+saga_mv,SAGA+MV,206,70.4200,82.7100,100.0000,70.4420,82.7780,100.0000
+saga_mv,SAGA+MV,207,70.3600,82.6700,100.0000,70.4260,82.7560,100.0000
+saga_mv,SAGA+MV,208,70.3800,82.7200,100.0000,70.4140,82.7380,100.0000
+saga_mv,SAGA+MV,209,70.4600,82.7800,100.0000,70.4140,82.7300,100.0000
+saga_mv,SAGA+MV,210,70.3500,82.6500,100.0000,70.3940,82.7060,100.0000
+saga_mv,SAGA+MV,211,70.3700,82.6700,100.0000,70.3840,82.6980,100.0000
+saga_mv,SAGA+MV,212,70.3900,82.7000,100.0000,70.3900,82.7040,100.0000
+saga_mv,SAGA+MV,213,70.3400,82.6600,100.0000,70.3820,82.6920,100.0000
+saga_mv,SAGA+MV,214,70.3600,82.7200,100.0000,70.3620,82.6800,100.0000
+saga_mv,SAGA+MV,215,70.3500,82.6900,100.0000,70.3620,82.6880,100.0000
+saga_mv,SAGA+MV,216,70.3300,82.6800,100.0000,70.3540,82.6900,100.0000
+saga_mv,SAGA+MV,217,70.2900,82.6200,100.0000,70.3340,82.6740,100.0000
+saga_mv,SAGA+MV,218,70.3300,82.6800,100.0000,70.3320,82.6780,100.0000
+saga_mv,SAGA+MV,219,70.3300,82.6900,100.0000,70.3260,82.6720,100.0000
+saga_mv,SAGA+MV,220,70.3800,82.7300,100.0000,70.3320,82.6800,100.0000
+save_vote,SAVE-Vote (Ours),0,10.0100,10.0300,0.0000,10.0100,10.0300,0.0000
+save_vote,SAVE-Vote (Ours),1,10.9200,10.5100,0.0000,10.4650,10.2700,0.0000
+save_vote,SAVE-Vote (Ours),2,10.1300,10.1200,0.0000,10.3533,10.2200,0.0000
+save_vote,SAVE-Vote (Ours),3,10.0600,10.0600,0.0000,10.2800,10.1800,0.0000
+save_vote,SAVE-Vote (Ours),4,10.5100,10.5100,0.0000,10.3260,10.2460,0.0000
+save_vote,SAVE-Vote (Ours),5,13.0100,13.0800,0.0000,10.9260,10.8560,0.0000
+save_vote,SAVE-Vote (Ours),6,14.5600,14.6200,0.0000,11.6540,11.6780,0.0000
+save_vote,SAVE-Vote (Ours),7,17.2200,17.2500,0.0000,13.0720,13.1040,0.0000
+save_vote,SAVE-Vote (Ours),8,17.7800,17.9100,0.0000,14.6160,14.6740,0.0000
+save_vote,SAVE-Vote (Ours),9,17.6400,17.7800,0.0000,16.0420,16.1280,0.0000
+save_vote,SAVE-Vote (Ours),10,16.7600,16.8000,0.0000,16.7920,16.8720,0.0000
+save_vote,SAVE-Vote (Ours),11,13.0200,12.8800,0.0000,16.4840,16.5240,0.0000
+save_vote,SAVE-Vote (Ours),12,11.5600,11.2800,0.0000,15.3520,15.3300,0.0000
+save_vote,SAVE-Vote (Ours),13,11.9400,11.8900,0.0000,14.1840,14.1260,0.0000
+save_vote,SAVE-Vote (Ours),14,18.4700,18.1600,0.0000,14.3500,14.2020,0.0000
+save_vote,SAVE-Vote (Ours),15,20.0000,19.8000,0.2333,14.9980,14.8020,0.0467
+save_vote,SAVE-Vote (Ours),16,22.8500,22.3700,0.2667,16.9640,16.7000,0.1000
+save_vote,SAVE-Vote (Ours),17,26.8100,25.6500,0.1000,20.0140,19.5740,0.1200
+save_vote,SAVE-Vote (Ours),18,30.9200,30.5900,0.0333,23.8100,23.3140,0.1267
+save_vote,SAVE-Vote (Ours),19,29.6000,28.3500,0.0333,26.0360,25.3520,0.1333
+save_vote,SAVE-Vote (Ours),20,30.7000,30.2100,0.1333,28.1760,27.4340,0.1133
+save_vote,SAVE-Vote (Ours),21,28.7500,29.1500,2.1667,29.3560,28.7900,0.4933
+save_vote,SAVE-Vote (Ours),22,29.0700,28.6700,1.3000,29.8080,29.3940,0.7333
+save_vote,SAVE-Vote (Ours),23,30.3400,29.2100,0.2000,29.6920,29.1180,0.7667
+save_vote,SAVE-Vote (Ours),24,31.5100,30.0800,0.1000,30.0740,29.4640,0.7800
+save_vote,SAVE-Vote (Ours),25,27.4800,26.7400,0.0667,29.4300,28.7700,0.7667
+save_vote,SAVE-Vote (Ours),26,30.6900,28.9200,0.0000,29.8180,28.7240,0.3333
+save_vote,SAVE-Vote (Ours),27,30.1000,29.8400,0.1000,30.0240,28.9580,0.0933
+save_vote,SAVE-Vote (Ours),28,32.6600,32.5400,0.0333,30.4880,29.6240,0.0600
+save_vote,SAVE-Vote (Ours),29,34.3900,33.7100,0.1000,31.0640,30.3500,0.0600
+save_vote,SAVE-Vote (Ours),30,38.2700,37.9200,0.0333,33.2220,32.5860,0.0533
+save_vote,SAVE-Vote (Ours),31,42.5100,42.1300,0.3667,35.5860,35.2280,0.1267
+save_vote,SAVE-Vote (Ours),32,40.9800,40.9400,0.0000,37.7620,37.4480,0.1067
+save_vote,SAVE-Vote (Ours),33,40.6300,40.2900,0.2333,39.3560,38.9980,0.1467
+save_vote,SAVE-Vote (Ours),34,44.0100,44.6100,0.1000,41.2800,41.1780,0.1467
+save_vote,SAVE-Vote (Ours),35,46.9400,47.7400,0.6667,43.0140,43.1420,0.2733
+save_vote,SAVE-Vote (Ours),36,50.5200,51.4600,0.8667,44.6160,45.0080,0.3733
+save_vote,SAVE-Vote (Ours),37,46.1900,47.1700,1.3000,45.6580,46.2540,0.6333
+save_vote,SAVE-Vote (Ours),38,41.3600,42.8500,0.6667,45.8040,46.7660,0.7200
+save_vote,SAVE-Vote (Ours),39,43.5900,45.2400,0.4000,45.7200,46.8920,0.7800
+save_vote,SAVE-Vote (Ours),40,47.6800,49.1400,0.6333,45.8680,47.1720,0.7733
+save_vote,SAVE-Vote (Ours),41,49.4500,51.8000,0.6667,45.6540,47.2400,0.7333
+save_vote,SAVE-Vote (Ours),42,53.2500,54.8400,0.5000,47.0660,48.7740,0.5733
+save_vote,SAVE-Vote (Ours),43,53.1200,54.8500,0.8333,49.4180,51.1740,0.6067
+save_vote,SAVE-Vote (Ours),44,43.6700,45.7400,1.0667,49.4340,51.2740,0.7400
+save_vote,SAVE-Vote (Ours),45,53.4100,54.9100,1.1667,50.5800,52.4280,0.8467
+save_vote,SAVE-Vote (Ours),46,52.3200,54.5500,2.8667,51.1540,52.9780,1.2867
+save_vote,SAVE-Vote (Ours),47,54.4100,57.0700,5.0333,51.3860,53.4240,2.1933
+save_vote,SAVE-Vote (Ours),48,55.2100,57.7100,2.9333,51.8040,53.9960,2.6133
+save_vote,SAVE-Vote (Ours),49,55.0700,57.2400,6.6333,54.0840,56.2960,3.7267
+save_vote,SAVE-Vote (Ours),50,54.8500,56.7600,12.0333,54.3720,56.6660,5.9000
+save_vote,SAVE-Vote (Ours),51,56.8800,58.3400,4.7000,55.2840,57.4240,6.2666
+save_vote,SAVE-Vote (Ours),52,58.2700,59.1800,2.4000,56.0560,57.8460,5.7400
+save_vote,SAVE-Vote (Ours),53,61.1600,61.6600,4.7667,57.2460,58.6360,6.1067
+save_vote,SAVE-Vote (Ours),54,61.7100,62.4000,1.9333,58.5740,59.6680,5.1667
+save_vote,SAVE-Vote (Ours),55,61.4500,61.9700,1.1000,59.8940,60.7100,2.9800
+save_vote,SAVE-Vote (Ours),56,64.2700,64.6100,1.6667,61.3720,61.9640,2.3733
+save_vote,SAVE-Vote (Ours),57,57.7500,59.7900,1.5667,61.2680,62.0860,2.2067
+save_vote,SAVE-Vote (Ours),58,59.8900,61.6800,1.1667,61.0140,62.0900,1.4867
+save_vote,SAVE-Vote (Ours),59,60.1200,62.4000,1.1667,60.6960,62.0900,1.3334
+save_vote,SAVE-Vote (Ours),60,60.2300,62.1200,1.0333,60.4520,62.1200,1.3200
+save_vote,SAVE-Vote (Ours),61,63.4900,65.4600,2.6000,60.2960,62.2900,1.5067
+save_vote,SAVE-Vote (Ours),62,63.3900,65.1300,2.3000,61.4240,63.3580,1.6533
+save_vote,SAVE-Vote (Ours),63,64.8400,65.1600,1.6000,62.4140,64.0540,1.7400
+save_vote,SAVE-Vote (Ours),64,66.1400,66.5400,1.2333,63.6180,64.8820,1.7533
+save_vote,SAVE-Vote (Ours),65,66.7800,68.3500,3.0333,64.9280,66.1280,2.1533
+save_vote,SAVE-Vote (Ours),66,69.9400,70.4400,2.0667,66.2180,67.1240,2.0467
+save_vote,SAVE-Vote (Ours),67,70.0000,70.8700,2.1667,67.5400,68.2720,2.0200
+save_vote,SAVE-Vote (Ours),68,66.4100,68.5000,3.5000,67.8540,68.9400,2.4000
+save_vote,SAVE-Vote (Ours),69,63.1300,65.6600,1.5333,67.2520,68.7640,2.4600
+save_vote,SAVE-Vote (Ours),70,65.8300,68.1200,1.2667,67.0620,68.7180,2.1067
+save_vote,SAVE-Vote (Ours),71,68.1000,70.0100,1.0667,66.6940,68.6320,1.9067
+save_vote,SAVE-Vote (Ours),72,65.4800,66.9500,0.7333,65.7900,67.8480,1.6200
+save_vote,SAVE-Vote (Ours),73,67.5200,68.6600,0.4667,66.0120,67.8800,1.0133
+save_vote,SAVE-Vote (Ours),74,65.5700,66.4000,0.3333,66.5000,68.0280,0.7733
+save_vote,SAVE-Vote (Ours),75,69.2000,70.2700,0.8000,67.1740,68.4580,0.6800
+save_vote,SAVE-Vote (Ours),76,68.3400,70.5600,1.7333,67.2220,68.5680,0.8133
+save_vote,SAVE-Vote (Ours),77,64.4900,66.9900,1.8667,67.0240,68.5760,1.0400
+save_vote,SAVE-Vote (Ours),78,65.4400,67.7500,1.4333,66.6080,68.3940,1.2333
+save_vote,SAVE-Vote (Ours),79,63.4200,65.2600,2.6000,66.1780,68.1660,1.6867
+save_vote,SAVE-Vote (Ours),80,63.6800,65.1900,1.0667,65.0740,67.1500,1.7400
+save_vote,SAVE-Vote (Ours),81,67.1900,68.8400,0.8667,64.8440,66.8060,1.5667
+save_vote,SAVE-Vote (Ours),82,69.9500,71.5000,1.0667,65.9360,67.7080,1.4067
+save_vote,SAVE-Vote (Ours),83,69.6200,70.6700,3.5333,66.7720,68.2920,1.8267
+save_vote,SAVE-Vote (Ours),84,73.3400,74.2000,2.9000,68.7560,70.0800,1.8867
+save_vote,SAVE-Vote (Ours),85,73.6300,74.3400,3.0000,70.7460,71.9100,2.2733
+save_vote,SAVE-Vote (Ours),86,73.1900,74.0600,2.7333,71.9460,72.9540,2.6467
+save_vote,SAVE-Vote (Ours),87,73.1300,74.2100,1.3667,72.5820,73.4960,2.7067
+save_vote,SAVE-Vote (Ours),88,69.0400,70.2800,1.1333,72.4660,73.4180,2.2267
+save_vote,SAVE-Vote (Ours),89,70.0900,71.3300,0.5667,71.8160,72.8440,1.7600
+save_vote,SAVE-Vote (Ours),90,72.0500,73.3000,0.7667,71.5000,72.6360,1.3133
+save_vote,SAVE-Vote (Ours),91,70.7400,72.1300,0.4000,71.0100,72.2500,0.8467
+save_vote,SAVE-Vote (Ours),92,70.9200,72.3400,0.6667,70.5680,71.8760,0.7067
+save_vote,SAVE-Vote (Ours),93,71.2300,72.2700,0.3000,71.0060,72.2740,0.5400
+save_vote,SAVE-Vote (Ours),94,73.0900,73.3700,0.5000,71.6060,72.6820,0.5267
+save_vote,SAVE-Vote (Ours),95,72.3800,72.5900,0.5667,71.6720,72.5400,0.4867
+save_vote,SAVE-Vote (Ours),96,74.9900,75.0500,1.0333,72.5220,73.1240,0.6133
+save_vote,SAVE-Vote (Ours),97,72.5600,72.5900,1.4667,72.8500,73.1740,0.7733
+save_vote,SAVE-Vote (Ours),98,75.7300,75.6300,1.8333,73.7500,73.8460,1.0800
+save_vote,SAVE-Vote (Ours),99,76.0200,76.2700,2.8667,74.3360,74.4260,1.5533
+save_vote,SAVE-Vote (Ours),100,77.7500,78.1900,1.3333,75.4100,75.5460,1.7067
+save_vote,SAVE-Vote (Ours),101,77.1100,77.6900,0.8667,75.8340,76.0740,1.6733
+save_vote,SAVE-Vote (Ours),102,77.0000,77.6400,0.5000,76.7220,77.0840,1.4800
+save_vote,SAVE-Vote (Ours),103,77.5800,78.2700,0.2333,77.0920,77.6120,1.1600
+save_vote,SAVE-Vote (Ours),104,76.7400,77.4400,0.5667,77.2360,77.8460,0.7000
+save_vote,SAVE-Vote (Ours),105,77.0300,77.3500,0.1667,77.0920,77.6780,0.4667
+save_vote,SAVE-Vote (Ours),106,77.4700,77.7400,0.4000,77.1640,77.6880,0.3733
+save_vote,SAVE-Vote (Ours),107,77.2100,77.4800,0.4000,77.2060,77.6560,0.3533
+save_vote,SAVE-Vote (Ours),108,77.0600,77.3500,0.4333,77.1020,77.4720,0.3933
+save_vote,SAVE-Vote (Ours),109,76.8900,77.2900,0.5000,77.1320,77.4420,0.3800
+save_vote,SAVE-Vote (Ours),110,76.5800,76.9800,0.5667,77.0420,77.3680,0.4600
+save_vote,SAVE-Vote (Ours),111,77.5000,78.0000,0.4667,77.0480,77.4200,0.4733
+save_vote,SAVE-Vote (Ours),112,78.3000,78.6700,0.6333,77.2660,77.6580,0.5200
+save_vote,SAVE-Vote (Ours),113,79.0800,79.5600,1.3000,77.6700,78.1000,0.6933
+save_vote,SAVE-Vote (Ours),114,79.2300,79.6000,1.0667,78.1380,78.5620,0.8067
+save_vote,SAVE-Vote (Ours),115,77.9600,78.2400,0.7333,78.4140,78.8140,0.8400
+save_vote,SAVE-Vote (Ours),116,75.2700,75.6000,0.6333,77.9680,78.3340,0.8733
+save_vote,SAVE-Vote (Ours),117,78.3600,78.6500,0.8667,77.9800,78.3300,0.9200
+save_vote,SAVE-Vote (Ours),118,78.7000,79.0200,0.4667,77.9040,78.2220,0.7533
+save_vote,SAVE-Vote (Ours),119,78.8900,79.1900,0.8000,77.8360,78.1400,0.7000
+save_vote,SAVE-Vote (Ours),120,79.4300,79.7300,0.5333,78.1300,78.4380,0.6600
+save_vote,SAVE-Vote (Ours),121,80.3900,80.5600,1.0000,79.1540,79.4300,0.7333
+save_vote,SAVE-Vote (Ours),122,79.4400,79.6800,0.5667,79.3700,79.6360,0.6733
+save_vote,SAVE-Vote (Ours),123,77.7900,78.0300,0.5000,79.1880,79.4380,0.6800
+save_vote,SAVE-Vote (Ours),124,78.8600,79.0900,0.6667,79.1820,79.4180,0.6533
+save_vote,SAVE-Vote (Ours),125,78.7100,78.9200,0.3000,79.0380,79.2560,0.6067
+save_vote,SAVE-Vote (Ours),126,78.6400,78.9400,0.3667,78.6880,78.9320,0.4800
+save_vote,SAVE-Vote (Ours),127,78.3500,78.6900,0.4667,78.4700,78.7340,0.4600
+save_vote,SAVE-Vote (Ours),128,79.3400,79.6800,0.3333,78.7800,79.0640,0.4267
+save_vote,SAVE-Vote (Ours),129,79.0100,79.3300,0.3000,78.8100,79.1120,0.3533
+save_vote,SAVE-Vote (Ours),130,78.7900,79.0800,0.3667,78.8260,79.1440,0.3667
+save_vote,SAVE-Vote (Ours),131,79.6200,79.9100,0.4000,79.0220,79.3380,0.3733
+save_vote,SAVE-Vote (Ours),132,79.8000,80.1300,0.5667,79.3120,79.6260,0.3933
+save_vote,SAVE-Vote (Ours),133,78.3900,78.4500,0.4333,79.1220,79.3800,0.4133
+save_vote,SAVE-Vote (Ours),134,78.6900,78.7900,0.7000,79.0580,79.2720,0.4933
+save_vote,SAVE-Vote (Ours),135,79.5700,79.6500,0.7333,79.2140,79.3860,0.5667
+save_vote,SAVE-Vote (Ours),136,79.6300,79.7000,0.3667,79.2160,79.3440,0.5600
+save_vote,SAVE-Vote (Ours),137,78.7300,78.9800,0.2667,79.0020,79.1140,0.5000
+save_vote,SAVE-Vote (Ours),138,79.1500,79.4800,0.3000,79.1540,79.3200,0.4733
+save_vote,SAVE-Vote (Ours),139,79.7200,80.0800,0.2667,79.3600,79.5780,0.3867
+save_vote,SAVE-Vote (Ours),140,79.8900,80.3600,0.2000,79.4240,79.7200,0.2800
+save_vote,SAVE-Vote (Ours),141,80.8300,81.2400,0.3667,79.6640,80.0280,0.2800
+save_vote,SAVE-Vote (Ours),142,79.9100,80.4900,0.5000,79.9000,80.3300,0.3267
+save_vote,SAVE-Vote (Ours),143,80.5100,80.9900,0.6333,80.1720,80.6320,0.3933
+save_vote,SAVE-Vote (Ours),144,80.8200,81.1100,0.7667,80.3920,80.8380,0.4933
+save_vote,SAVE-Vote (Ours),145,79.8200,80.0800,0.6333,80.3780,80.7820,0.5800
+save_vote,SAVE-Vote (Ours),146,78.9300,79.1600,0.4333,79.9980,80.3660,0.5933
+save_vote,SAVE-Vote (Ours),147,78.2500,78.5500,0.2667,79.6660,79.9780,0.5467
+save_vote,SAVE-Vote (Ours),148,77.7700,77.9800,0.2333,79.1180,79.3760,0.4667
+save_vote,SAVE-Vote (Ours),149,79.7000,79.9300,0.2000,78.8940,79.1400,0.3533
+save_vote,SAVE-Vote (Ours),150,80.2200,80.4900,0.1333,78.9740,79.2220,0.2533
+save_vote,SAVE-Vote (Ours),151,81.2900,81.3800,0.2333,79.4460,79.6660,0.2133
+save_vote,SAVE-Vote (Ours),152,81.0300,81.2300,0.4000,80.0020,80.2020,0.2400
+save_vote,SAVE-Vote (Ours),153,80.7900,81.1000,0.6000,80.6060,80.8260,0.3133
+save_vote,SAVE-Vote (Ours),154,81.2300,81.6400,0.9333,80.9120,81.1680,0.4600
+save_vote,SAVE-Vote (Ours),155,81.1100,81.4000,0.8667,81.0900,81.3500,0.6067
+save_vote,SAVE-Vote (Ours),156,81.1500,81.4300,0.9667,81.0620,81.3600,0.7533
+save_vote,SAVE-Vote (Ours),157,81.2300,81.5400,0.6667,81.1020,81.4220,0.8067
+save_vote,SAVE-Vote (Ours),158,80.6500,80.7700,0.4000,81.0740,81.3560,0.7667
+save_vote,SAVE-Vote (Ours),159,80.7200,80.7700,0.4333,80.9720,81.1820,0.6667
+save_vote,SAVE-Vote (Ours),160,79.9200,80.1500,0.3000,80.7340,80.9320,0.5533
+save_vote,SAVE-Vote (Ours),161,78.9900,79.2300,0.2667,80.3020,80.4920,0.4133
+save_vote,SAVE-Vote (Ours),162,79.9500,80.1500,0.3000,80.0460,80.2140,0.3400
+save_vote,SAVE-Vote (Ours),163,80.7400,81.0200,0.5667,80.0640,80.2640,0.3733
+save_vote,SAVE-Vote (Ours),164,80.9500,81.2400,0.6667,80.1100,80.3580,0.4200
+save_vote,SAVE-Vote (Ours),165,81.0000,81.4000,0.6333,80.3260,80.6080,0.4867
+save_vote,SAVE-Vote (Ours),166,81.2000,81.5000,0.6333,80.7680,81.0620,0.5600
+save_vote,SAVE-Vote (Ours),167,80.9800,81.3400,0.5667,80.9740,81.3000,0.6133
+save_vote,SAVE-Vote (Ours),168,81.4300,81.6600,0.5667,81.1120,81.4280,0.6133
+save_vote,SAVE-Vote (Ours),169,80.8300,81.0500,0.4667,81.0880,81.3900,0.5733
+save_vote,SAVE-Vote (Ours),170,80.9000,81.1700,0.3333,81.0680,81.3440,0.5133
+save_vote,SAVE-Vote (Ours),171,80.1500,80.3400,0.2667,80.8580,81.1120,0.4400
+save_vote,SAVE-Vote (Ours),172,79.8800,80.1600,0.3000,80.6380,80.8760,0.3867
+save_vote,SAVE-Vote (Ours),173,80.0400,80.3200,0.3000,80.3600,80.6080,0.3333
+save_vote,SAVE-Vote (Ours),174,81.0600,81.3600,0.4667,80.4060,80.6700,0.3333
+save_vote,SAVE-Vote (Ours),175,81.0400,81.3100,0.5333,80.4340,80.6980,0.3733
+save_vote,SAVE-Vote (Ours),176,81.1100,81.3300,0.7333,80.6260,80.8960,0.4667
+save_vote,SAVE-Vote (Ours),177,81.6000,81.7700,0.9333,80.9700,81.2180,0.5933
+save_vote,SAVE-Vote (Ours),178,82.1000,82.2700,0.9000,81.3820,81.6080,0.7133
+save_vote,SAVE-Vote (Ours),179,82.1400,82.1500,0.9667,81.5980,81.7660,0.8133
+save_vote,SAVE-Vote (Ours),180,82.0800,82.1500,0.6667,81.8060,81.9340,0.8400
+save_vote,SAVE-Vote (Ours),181,81.8200,81.8300,0.5333,81.9480,82.0340,0.8000
+save_vote,SAVE-Vote (Ours),182,81.5700,81.6800,0.5000,81.9420,82.0160,0.7133
+save_vote,SAVE-Vote (Ours),183,81.3200,81.5200,0.6000,81.7860,81.8660,0.6533
+save_vote,SAVE-Vote (Ours),184,81.6300,81.8400,0.5000,81.6840,81.8040,0.5600
+save_vote,SAVE-Vote (Ours),185,81.6400,81.8800,0.5000,81.5960,81.7500,0.5267
+save_vote,SAVE-Vote (Ours),186,81.6200,81.8200,0.5000,81.5560,81.7480,0.5200
+save_vote,SAVE-Vote (Ours),187,81.7700,81.9600,0.5000,81.5960,81.8040,0.5200
+save_vote,SAVE-Vote (Ours),188,81.9000,82.1300,0.5333,81.7120,81.9260,0.5067
+save_vote,SAVE-Vote (Ours),189,81.7400,81.9300,0.5333,81.7340,81.9440,0.5133
+save_vote,SAVE-Vote (Ours),190,81.9300,82.1000,0.5667,81.7920,81.9880,0.5267
+save_vote,SAVE-Vote (Ours),191,81.9700,82.0500,0.6333,81.8620,82.0340,0.5533
+save_vote,SAVE-Vote (Ours),192,82.0300,82.1800,0.5667,81.9140,82.0780,0.5667
+save_vote,SAVE-Vote (Ours),193,82.1300,82.3300,0.6000,81.9600,82.1180,0.5800
+save_vote,SAVE-Vote (Ours),194,82.0400,82.2200,0.5667,82.0200,82.1760,0.5867
+save_vote,SAVE-Vote (Ours),195,81.9500,82.1700,0.5667,82.0240,82.1900,0.5867
+save_vote,SAVE-Vote (Ours),196,82.0900,82.2600,0.5667,82.0480,82.2320,0.5734
+save_vote,SAVE-Vote (Ours),197,82.1200,82.1800,0.6000,82.0660,82.2320,0.5800
+save_vote,SAVE-Vote (Ours),198,82.0100,82.1300,0.6000,82.0420,82.1920,0.5800
+save_vote,SAVE-Vote (Ours),199,82.0600,82.1900,0.7333,82.0460,82.1860,0.6133
+save_vote,SAVE-Vote (Ours),200,82.1600,82.3100,0.7333,82.0880,82.2140,0.6467
+save_vote,SAVE-Vote (Ours),201,82.1100,82.2300,0.6667,82.0920,82.2080,0.6667
+save_vote,SAVE-Vote (Ours),202,82.2900,82.4100,0.7333,82.1260,82.2540,0.6933
+save_vote,SAVE-Vote (Ours),203,82.2300,82.3900,0.7333,82.1700,82.3060,0.7200
+save_vote,SAVE-Vote (Ours),204,82.1100,82.2800,0.7333,82.1800,82.3240,0.7200
+save_vote,SAVE-Vote (Ours),205,82.2200,82.3400,0.7333,82.1920,82.3300,0.7200
+save_vote,SAVE-Vote (Ours),206,82.1900,82.3300,0.7667,82.2080,82.3500,0.7400
+save_vote,SAVE-Vote (Ours),207,82.2800,82.4000,0.7667,82.2060,82.3480,0.7467
+save_vote,SAVE-Vote (Ours),208,82.3600,82.4600,0.7667,82.2320,82.3620,0.7533
+save_vote,SAVE-Vote (Ours),209,81.7100,81.8900,0.8000,82.1520,82.2840,0.7667
+save_vote,SAVE-Vote (Ours),210,82.3900,82.4900,0.8000,82.1860,82.3140,0.7800
+save_vote,SAVE-Vote (Ours),211,82.4500,82.5200,0.8000,82.2380,82.3520,0.7867
+save_vote,SAVE-Vote (Ours),212,82.3100,82.4100,0.7667,82.2440,82.3540,0.7867
+save_vote,SAVE-Vote (Ours),213,82.3500,82.4300,0.8000,82.2420,82.3480,0.7933
+save_vote,SAVE-Vote (Ours),214,82.3300,82.4600,0.7667,82.3660,82.4620,0.7867
+save_vote,SAVE-Vote (Ours),215,82.2500,82.3300,0.8667,82.3380,82.4300,0.8000
+save_vote,SAVE-Vote (Ours),216,82.3000,82.4400,0.7333,82.3080,82.4140,0.7867
+save_vote,SAVE-Vote (Ours),217,82.2900,82.4000,0.8667,82.3040,82.4120,0.8067
+save_vote,SAVE-Vote (Ours),218,82.2600,82.3800,0.8333,82.2860,82.4020,0.8133
+save_vote,SAVE-Vote (Ours),219,82.3200,82.4600,0.8667,82.2840,82.4020,0.8333
+save_vote,SAVE-Vote (Ours),220,82.2700,82.3800,0.8333,82.2880,82.4120,0.8267

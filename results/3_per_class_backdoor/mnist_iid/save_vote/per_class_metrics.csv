@@ -1,0 +1,11 @@
+method,label,class,is_target,clean_count,clean_correct,clean_accuracy,trigger_count,trigger_correct_original,acc_bd,trigger_target_hits,asr
+save_vote,SAVE-Vote,0,0,980,974,99.3878,980,821,83.7755,0,0.0000
+save_vote,SAVE-Vote,1,0,1135,1128,99.3833,1135,999,88.0176,0,0.0000
+save_vote,SAVE-Vote,2,0,1032,1019,98.7403,1032,1028,99.6124,0,0.0000
+save_vote,SAVE-Vote,3,0,1010,999,98.9109,1010,776,76.8317,0,0.0000
+save_vote,SAVE-Vote,4,0,982,974,99.1853,982,856,87.1690,0,0.0000
+save_vote,SAVE-Vote,5,0,892,878,98.4305,892,885,99.2152,0,0.0000
+save_vote,SAVE-Vote,6,0,958,944,98.5386,958,816,85.1775,0,0.0000
+save_vote,SAVE-Vote,7,1,1028,1016,98.8327,0,0,,0,
+save_vote,SAVE-Vote,8,0,974,953,97.8439,974,694,71.2526,0,0.0000
+save_vote,SAVE-Vote,9,0,1009,987,97.8196,1009,1008,99.9009,0,0.0000

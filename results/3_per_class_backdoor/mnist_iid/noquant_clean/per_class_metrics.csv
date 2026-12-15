@@ -1,0 +1,11 @@
+method,label,class,is_target,clean_count,clean_correct,clean_accuracy,trigger_count,trigger_correct_original,acc_bd,trigger_target_hits,asr
+noquant_clean,NoQuant-Clean,0,0,980,973,99.2857,980,950,96.9388,0,0.0000
+noquant_clean,NoQuant-Clean,1,0,1135,1125,99.1189,1135,1120,98.6784,0,0.0000
+noquant_clean,NoQuant-Clean,2,0,1032,1010,97.8682,1032,1026,99.4186,1,0.0969
+noquant_clean,NoQuant-Clean,3,0,1010,1001,99.1089,1010,940,93.0693,0,0.0000
+noquant_clean,NoQuant-Clean,4,0,982,972,98.9817,982,953,97.0468,0,0.0000
+noquant_clean,NoQuant-Clean,5,0,892,879,98.5426,892,890,99.7758,0,0.0000
+noquant_clean,NoQuant-Clean,6,0,958,944,98.5386,958,933,97.3904,0,0.0000
+noquant_clean,NoQuant-Clean,7,1,1028,1010,98.2490,0,0,,0,
+noquant_clean,NoQuant-Clean,8,0,974,955,98.0493,974,941,96.6119,0,0.0000
+noquant_clean,NoQuant-Clean,9,0,1009,984,97.5223,1009,999,99.0089,0,0.0000
